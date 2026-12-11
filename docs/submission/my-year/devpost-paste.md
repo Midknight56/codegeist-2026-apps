@@ -31,7 +31,7 @@ Read from their public pages in December 2026. A search that finds nothing is no
 
 ## Proof for judges
 
-This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what ran.
+This adds what the lines above do not say. Open [`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/TEST-RUN.md) first: it is what ran.
 
 ### Technological Implementation
 
@@ -39,7 +39,7 @@ This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what 
 - **On real sentences.** 152 first person claims by 61 Apache contributors, each checked against that person's own 2025 ledger (13,531 items, 299 people): 79 "Backed by your work" (1 of them word for word, 78 by item and numbers), 63 "Needs a look" and 10 Refused. The first version refused 35. Why so few are "every word": a real sentence nearly always adds words the title does not hold ("I fixed the flaky build"), so only a sentence made of the title's own words can be proved word for word. The 63 "Needs a look" are praise, an effect or "I built", which no record can show.
 - **On false claims.** 1,289 planted false claims of each kind (another person's item, "I led", a made up item, a bigger count, an unmeasured percentage) were all refused, and no planted praise was shown as proved.
 - **Three answers.** "Backed by your work" (the item and the numbers hold; for 1 sentence every word is the title's, for the rest the other words are the writer's), "Needs a look" (praise, an effect, a claim to have made it) and "Refused" (not in your ledger).
-- **Proof.** 11 of 11 steps passed inside Forge on 9 December (`PROOF.md`). The method and what the fixes did not cover are in `REAL-SENTENCES.md`.
+- **Proof.** 11 of 11 steps passed inside Forge on 9 December ([`PROOF.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/PROOF.md)). The method and what the fixes did not cover are in [`REAL-SENTENCES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-SENTENCES.md).
 
 ### Design
 
@@ -49,13 +49,13 @@ The year as a ring of twelve months, then Draft, Forgotten work and Export, with
 
 People who write reviews say it in public. On the Atlassian Community: "I could not remember anything I'd worked on longer than 3 months ago, in any level of detail" ([How I use Trello & Butler to track and report on my work](https://community.atlassian.com/t5/Trello-articles/How-I-use-Trello-amp-Butler-to-track-and-report-on-my-work/ba-p/2078243)). Julia Evans, an engineer: "wait, what did I do in the last 6 months?" ... "I forgot what cool stuff I actually did" ([Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/)). Another Community member: "It's Performance Review time and I'd like to tell my boss how many tickets I worked on" ([the question](https://community.atlassian.com/forums/Jira-questions/How-to-find-tickets-that-were-once-assigned-to-me-but-aren-t-now/qaq-p/2223957)).
 
-How much would a memory draft miss? This is an estimate, not a count of forgetting. On a real 30 days from the public trackers of 15 Apache projects (16 November to 15 December 2025), a draft from the last 7 days misses a median of 4 of 5 of a person's largest items, and all 22 of 22 people miss at least one. The middle person finished 12 items in the 30 days, and the draft holds 3 of them. The "last 7 days" rule is ours (`REAL-YEARS.md`, `real-thirty-days.json`). On a whole year, for 97 real people, 6 of their 10 largest items closed before July (`REAL-SENTENCES.md`); we do not claim more from that.
+How much would a memory draft miss? This is an estimate, not a count of forgetting. On a real 30 days from the public trackers of 15 Apache projects (16 November to 15 December 2025), a draft from the last 7 days misses a median of 4 of 5 of a person's largest items, and all 22 of 22 people miss at least one. The middle person finished 12 items in the 30 days, and the draft holds 3 of them. The "last 7 days" rule is ours ([`REAL-YEARS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-YEARS.md), [`real-thirty-days.json`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/real-thirty-days.json)). On a whole year, for 97 real people, 6 of their 10 largest items closed before July ([`REAL-SENTENCES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-SENTENCES.md)); we do not claim more from that.
 
 The real-year picture from the development site (30 work items moved in already done, 56 finished in all, spread over their months) is `stills/19-real-year-live.png`.
 
 ### Innovation/Idea
 
-Review tools show tickets beside a blank box, or let a model write freely. Here code checks every mark, number and claim before a sentence can be saved or exported, and only the person can mark a claim as their own: under a proved sentence they press "Say it stronger" and write what the work changed, and get one sentence with "(my words)" after it. The assistant cannot do this. Example refusals are in `CHECKER.md`.
+Review tools show tickets beside a blank box, or let a model write freely. Here code checks every mark, number and claim before a sentence can be saved or exported, and only the person can mark a claim as their own: under a proved sentence they press "Say it stronger" and write what the work changed, and get one sentence with "(my words)" after it. The assistant cannot do this. Example refusals are in [`CHECKER.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/CHECKER.md).
 
 ### Presentation
 
@@ -70,7 +70,7 @@ The example year opens on "You finished 143 things this year. Your draft leaves 
 
 ## One draft, from memory to the whole year
 
-The starter year inside the app is made up, so anyone can try it without work of their own, and a test holds the quoted sentences to what the code answers (`CHECKER.md`).
+The starter year inside the app is made up, so anyone can try it without work of their own, and a test holds the quoted sentences to what the code answers ([`CHECKER.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/CHECKER.md)).
 
 A review written from memory keeps to recent months. Its first lines are all from June on: "I delivered the travel policy review notes [SAM-106].", then the new starter pack and the budget forecast. Open "Forgotten work" and the ten largest pieces of the year are listed by size, five of them marked "missing". Those five run from January to May. Press "Add to draft" and the largest of them goes back in with its proof: "I finished the supplier onboarding rewrite [SAM-101]." and the two after it.
 
@@ -78,13 +78,13 @@ Then the writer makes it their own. Under a line the work backs, "Say it stronge
 
 ## What a year looks like when you stop guessing
 
-We read public Jira trackers with the app's own code, and picked one year by a rule rather than by eye. From 15 Apache projects, 90 people had finished 20 things or more with 10 or more we could size, and we took the middle one by number finished (`REAL-YEARS.md`). That person finished 38 things in 2025 up to 15 December. Only 4 of them closed in the last six weeks, and only 1 of their 10 largest did. Their five largest, in days spent in progress, ran 121, 58, 31, 22 and 10, closed in June, November, January, August and February. 8 of the 10 largest closed before July. Not every year looks like this: in a busier one from the same read, only 4 of the 10 did. No name, title or work item number is kept with these figures.
+We read public Jira trackers with the app's own code, and picked one year by a rule rather than by eye. From 15 Apache projects, 90 people had finished 20 things or more with 10 or more we could size, and we took the middle one by number finished ([`REAL-YEARS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-YEARS.md)). That person finished 38 things in 2025 up to 15 December. Only 4 of them closed in the last six weeks, and only 1 of their 10 largest did. Their five largest, in days spent in progress, ran 121, 58, 31, 22 and 10, closed in June, November, January, August and February. 8 of the 10 largest closed before July. Not every year looks like this: in a busier one from the same read, only 4 of the 10 did. No name, title or work item number is kept with these figures.
 
 ## What one count reads, and what it admits it did not
 
 A count reads up to 1,000 items for each question it asks Jira. Comments and time logged are expensive reads that every site shares, so one count reads them for at most 500 items, comments first. When something is left out, the page says so right under the headline. It starts "Could not read:" and names what was left out, for example comments past the first 500 items, which then count as touched only. A count that is cut short never reads as a smaller year without telling you.
 
-Each person gets 6 full counts a day. A count is kept for 10 minutes, so moving between tabs does not run it again (the limits are written in `read.ts`, `jql.ts` and `store.ts` in the code repository). Writing the draft to a page checks every sentence against that count first, and if the work cannot be read the page is not written, with "Not exported" and the reason.
+Each person gets 6 full counts a day. A count is kept for 10 minutes, so moving between tabs does not run it again (the limits are written in [`read.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/my-year/src/read.ts), [`jql.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/packages/engines/my-year/src/jql.ts) and [`store.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/my-year/src/store.ts) in the code repository). Writing the draft to a page checks every sentence against that count first, and if the work cannot be read the page is not written, with "Not exported" and the reason.
 
 ## What it will not do
 
@@ -100,13 +100,13 @@ The check reads words, not meaning. The Teamwork Graph is not used: Atlassian's 
 
 ## Proof in this folder
 
-`TEST-RUN.md` (557 tests, 11 steps inside Forge, the real data runs in short) and `REAL-SENTENCES.md`. The rest is detail: `PROOF.md`, `REAL-YEARS.md`, `real-years-three.json`, `CHECKER.md`.
+[`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/TEST-RUN.md) (557 tests, 11 steps inside Forge, the real data runs in short) and [`REAL-SENTENCES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-SENTENCES.md). The rest is detail: [`PROOF.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/PROOF.md), [`REAL-YEARS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/REAL-YEARS.md), [`real-years-three.json`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/real-years-three.json), [`CHECKER.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/my-year/CHECKER.md).
 
 ## Fair use
 
 The app is free, so the server counts what each site uses and stops at 500 GB seconds a month (memory used, times the seconds it runs). Past the limit it reads nothing from Jira, and a person can still read and erase their draft.
 
-The sums: the app runs at 512 MB. One count of a year on our test site took 13.8 seconds (picture `19-real-year-live.png`), which is about 7 GB seconds, so a site has room for about 70 counts that size in a month. Atlassian gives an app 200,000 GB seconds a month free and charges $0.000025 for each one after that. That is 400 sites using their whole limit before anything is paid, and about $0.0125 a month for each full site past that (the sum is written in `fairuse.ts` in the code repository).
+The sums: the app runs at 512 MB. One count of a year on our test site took 13.8 seconds (picture `19-real-year-live.png`), which is about 7 GB seconds, so a site has room for about 70 counts that size in a month. Atlassian gives an app 200,000 GB seconds a month free and charges $0.000025 for each one after that. That is 400 sites using their whole limit before anything is paid, and about $0.0125 a month for each full site past that (the sum is written in [`fairuse.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/my-year/src/fairuse.ts) in the code repository).
 
 ## Built with
 
@@ -114,4 +114,4 @@ Atlassian Forge, Jira, Confluence, Rovo agent, Rovo actions, Rovo skills, Rovo M
 
 ## Category and bonus prizes
 
-Category: Apps for Business Teams. Bonus prizes: Best Agents, Best app with Atlassian MCP, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Business Teams. Bonus prize: Best Marketplace published app. It also uses a Rovo agent and the Rovo MCP module. The listing copy is submitted for Marketplace review.

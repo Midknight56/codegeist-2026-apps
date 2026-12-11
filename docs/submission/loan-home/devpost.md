@@ -120,7 +120,7 @@ Forge, Jira, Confluence, Rovo agent, Rovo actions, Rovo skills, Rovo MCP, Forge 
 
 ## Category and bonus prizes
 
-Apps for Specialized Industries. Bonus prizes: agents, Model Context Protocol, Teamwork Graph, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Specialized Industries. Bonus prize: Best Marketplace published app. It also uses a Rovo agent, the Rovo MCP module and the Teamwork Graph. The listing copy is submitted for Marketplace review: https://ecosystem.atlassian.net/browse/ECOHELP-194718
 
 ## Sources and build notes
 

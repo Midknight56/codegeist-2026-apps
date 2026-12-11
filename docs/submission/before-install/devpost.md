@@ -110,4 +110,6 @@ Atlassian Forge, Jira Cloud, Forge Custom UI, Forge resolvers, Forge key value s
 
 ## Category and bonus prizes
 
-Apps for Software Teams. Bonus prizes: agents, Model Context Protocol, Teamwork Graph, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Apps for Software Teams. Bonus prize: Best app with Atlassian MCP.
+
+It also uses a Rovo agent with actions and skills, and the Teamwork Graph to read the pull requests linked to a request.

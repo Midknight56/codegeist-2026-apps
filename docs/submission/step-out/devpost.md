@@ -130,7 +130,9 @@ Atlassian Forge, Jira, Jira Service Management, Rovo agent, Rovo actions, Rovo s
 
 ## Category and bonus prizes
 
-Category: Apps for Business Teams. Bonus prizes: Best Agents, Best app with Atlassian MCP, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Business Teams. Bonus prize: Best Agents.
+
+It also uses a rovo:mcp module that offers 4 tools to outside agents.
 
 ## Sources
 

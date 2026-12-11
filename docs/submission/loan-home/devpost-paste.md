@@ -21,13 +21,13 @@ Install: [Install Loan Home][install]. You need to be an organization admin. The
 
 ## Judging criteria at a glance
 
-**Technological Implementation.** Plain rules code that the server holds, so no screen can skip a gate, and only a Jira admin can open a closed loan again, with a reason; an agent summary that moves damage or claims none is refused. On a real site a loan was refused, then closed and locked once its follow up work item was done (`TEST-RUN.md`).
+**Technological Implementation.** Plain rules code that the server holds, so no screen can skip a gate, and only a Jira admin can open a closed loan again, with a reason; an agent summary that moves damage or claims none is refused. On a real site a loan was refused, then closed and locked once its follow up work item was done ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/TEST-RUN.md)).
 
 **Design.** One thing to do next on every screen, and two pictures side by side with a slider.
 
 **Potential Impact.** Indemnity guidance names dated condition reports as the key to any claim, and in the Boccioni case below a court found no condition report from departure or arrival. The user is a registrar whose parent body gives them Jira; the paper condition sheet and the loan folder are what it replaces.
 
-**Innovation/Idea.** When nobody looked between two points, the app says so: it names every stretch the mark could belong to and does not pick one. When somebody did look, it names the stretch, who looked and when. Articheck documents transit checks and a history "showing what is new and what has always been present"; Gallery Systems documents condition reports with marked damage on images. The pages we read do not say either one works out between which two checks a mark appeared, or says when no check was made (`REAL-DATA.md`; we tested neither product).
+**Innovation/Idea.** When nobody looked between two points, the app says so: it names every stretch the mark could belong to and does not pick one. When somebody did look, it names the stretch, who looked and when. Articheck documents transit checks and a history "showing what is new and what has always been present"; Gallery Systems documents condition reports with marked damage on images. The pages we read do not say either one works out between which two checks a mark appeared, or says when no check was made ([`REAL-DATA.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/REAL-DATA.md); we tested neither product).
 
 **Presentation.** In six steps a registrar sees whether any lent object came home changed, on which stretch it changed, and why the loan cannot close yet. The loan file is the record a claim or a borrower will ask for.
 
@@ -38,7 +38,7 @@ Install: [Install Loan Home][install]. You need to be an organization admin. The
 * Milan's city museums lent a Boccioni bronze to the Museum of Ixelles. A museum employee knocked its support and it fell. Milan claimed €900,000 for the loss in value, according to Art at Law; in 2017, after more than 6 years, the Milan court of first instance rejected the claim.
 * The judge found the lender "had failed to show the extent of the damage" and that "no condition report was available showing the condition of the sculpture when it left Milan or it arrived at the Belgian museum" (Pierre Valentin, Art at Law, 6 June 2017). The court also gave a second ground: under Italian law the work had no market value. Milan appealed, and Il Giornale reported on 31 January 2020 that the city was then to receive about €280,000. We use one lawyer's summary and one newspaper report, not the court papers.
 * UK Government Indemnity Scheme guidelines (Arts Council England, January 2016, 2.28): "Agreed, timed and dated condition reports are a crucial factor in establishing the time, place, cause and extent of any loss or damage." The scheme saves museums and galleries around £15 million a year (GOV.UK).
-* Leeds Museums and Galleries' published list "Museums loans" (Data Mill North, Open Government Licence v3.0) shows 805 objects out on short term loans in 2017, about 1,600 condition checks, and no column for condition (`REAL-DATA.md`, section 1).
+* Leeds Museums and Galleries' published list "Museums loans" (Data Mill North, Open Government Licence v3.0) shows 805 objects out on short term loans in 2017, about 1,600 condition checks, and no column for condition ([`REAL-DATA.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/REAL-DATA.md), section 1).
 
 ### A worked case
 
@@ -97,22 +97,22 @@ A loan that moves on to a second venue gets the stretch between the two venues a
 ## What it refuses, and why
 
 * **A summary that is not the record.** A return summary written by the chat assistant is checked before it is saved. It is refused for a count that differs from the record, a number that does not say what it counts, a size in millimetres that no mark has, a mark or object that is not on the loan, a date that is not on the record, damage placed on a stretch the looks do not allow, and "no new damage" while new or changed marks are on record.
-* **A signature a screen made up.** When a look is recorded under a Jira account, the server takes the name from the site, never from the screen. It refuses an account the site does not know, a date out of order and a closed loan (the test files are listed in `TEST-RUN.md`).
+* **A signature a screen made up.** When a look is recorded under a Jira account, the server takes the name from the site, never from the screen. It refuses an account the site does not know, a date out of order and a closed loan (the test files are listed in [`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/TEST-RUN.md)).
 * **A letter that sends itself.** The letter to the borrower is a draft. The registrar reads it and sends it.
 * **A field filled by a guess.** Loan fields proposed from a pasted request letter wait for a person to accept them, and an end date before the begin date is refused.
 * **A quiet change to a closed record.** Only a Jira admin opens a closed loan again, with a reason that stays on the record, and a closed loan cannot be removed.
 
 ## What we ran
 
-* On 10 December 2026, 397 of 397 tests passed in 50 files, and 17 of 17 browser walks. A walk runs the real screens and server code, with the answers of the Jira site stood in (`TEST-RUN.md`).
-* We gave the object import 2,784 real records from the start of the open access list of the Metropolitan Museum of Art (CC0). The first list was refused, because it calls its columns Object Number and Title. 255 of the records, 9.2%, also hold a line break inside a cell, which would have cut them in pieces. With both mended, all 2,784 went in, 200 at a time, with no problems. Sizes are not read from that list, because it writes them as free text, so a person types them (`REAL-DATA.md`, section 2).
-* The Leeds lists show what a loan usually is. In 2017, 38 of 87 short term loans held a single object, the median was 2, and the largest held 214. At the survey's median minutes, their 805 objects come to about 470 hours of loan paperwork in that year. That is our arithmetic from the two sources, not a figure Leeds reports (`REAL-DATA.md`, section 1).
+* On 10 December 2026, 397 of 397 tests passed in 50 files, and 17 of 17 browser walks. A walk runs the real screens and server code, with the answers of the Jira site stood in ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/TEST-RUN.md)).
+* We gave the object import 2,784 real records from the start of the open access list of the Metropolitan Museum of Art (CC0). The first list was refused, because it calls its columns Object Number and Title. 255 of the records, 9.2%, also hold a line break inside a cell, which would have cut them in pieces. With both mended, all 2,784 went in, 200 at a time, with no problems. Sizes are not read from that list, because it writes them as free text, so a person types them ([`REAL-DATA.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/REAL-DATA.md), section 2).
+* The Leeds lists show what a loan usually is. In 2017, 38 of 87 short term loans held a single object, the median was 2, and the largest held 214. At the survey's median minutes, their 805 objects come to about 470 hours of loan paperwork in that year. That is our arithmetic from the two sources, not a figure Leeds reports ([`REAL-DATA.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/REAL-DATA.md), section 1).
 
 ## What it keeps, and what it costs
 
-* Loans, marks, names and photographs stay in Atlassian's app storage for your site. The app sends nothing to us or to an outside service; an outside AI client that your own people connect can read through a few tools, names included. Only Jira admins and the people an admin named see the borrower's contact and address, or change a loan. Each week the app asks Atlassian which stored accounts have closed (`privacy.md`).
-* Forge, Atlassian's app platform, gives each app 200,000 GB seconds of server time a month free and then asks $0.000025 for each. At 500 a site, 400 sites at their full limit cost nothing, and each full site after that costs about $0.0125 a month (`COST.md`).
-* In the seven days to 10 December, our own testing used 28 GB seconds on the live copy. That is about 120 a month, or 24% of one site's limit (`COST.md`).
+* Loans, marks, names and photographs stay in Atlassian's app storage for your site. The app sends nothing to us or to an outside service; an outside AI client that your own people connect can read through a few tools, names included. Only Jira admins and the people an admin named see the borrower's contact and address, or change a loan. Each week the app asks Atlassian which stored accounts have closed ([`privacy.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/privacy.md)).
+* Forge, Atlassian's app platform, gives each app 200,000 GB seconds of server time a month free and then asks $0.000025 for each. At 500 a site, 400 sites at their full limit cost nothing, and each full site after that costs about $0.0125 a month ([`COST.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/COST.md)).
+* In the seven days to 10 December, our own testing used 28 GB seconds on the live copy. That is about 120 a month, or 24% of one site's limit ([`COST.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/COST.md)).
 
 ## Built with
 
@@ -120,12 +120,12 @@ Forge, Jira, Confluence, Rovo agent, Rovo actions, Rovo skills, Rovo MCP, Forge 
 
 ## Category and bonus prizes
 
-Apps for Specialized Industries. Bonus prizes: agents, Model Context Protocol, Teamwork Graph, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Specialized Industries. Bonus prize: Best Marketplace published app. It also uses a Rovo agent, the Rovo MCP module and the Teamwork Graph. The listing copy is submitted for Marketplace review: https://ecosystem.atlassian.net/browse/ECOHELP-194718
 
 ## Sources and build notes
 
 * Install role: "Installing apps with the Teamwork Graph scopes requires organization administrator permissions due to the organization-wide data access these scopes provide." (developer.atlassian.com/platform/teamwork-graph/limitations-and-considerations/, read 10 December 2026)
 * "You must have Rovo activated": developer.atlassian.com/platform/forge/build-a-hello-world-rovo-agent/ and build-a-hello-world-rovo-mcp/; "External MCP exposure is disabled by default": manifest-reference/modules/rovo-mcp/ (read 10 December 2026).
-Sources, with the scale figures and how the real lists were read, are in `REAL-DATA.md` in the submission folder. Tests are in `TEST-RUN.md`.
+Sources, with the scale figures and how the real lists were read, are in [`REAL-DATA.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/REAL-DATA.md) in the submission folder. Tests are in [`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/loan-home/TEST-RUN.md).
 
 [install]: https://developer.atlassian.com/console/install/f39719a0-481d-4362-a09c-dd3b9453b7dc?signature=AYABeF8Mw0nZaVOD8RdQfAgaZcEAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBFfch8YpzRvBQy3984T%2BccQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDBUgyztO7wwdcxAz8AIBEIA7lsaSvLnE2GEA0tixGUPOM0fcDpzyBiH41tsIMFNb%2F7mAVa6Kz1PVqabHkhGX%2Fz%2F8EC%2FJ7u6Exg6VevEAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgG9%2FIP%2BtZoTBkSw8ej9kFv9AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMDEm5LfEmZFP2bVPLAgEQgDunlz%2FsEu5frMZZZ9%2FBvumsr5zz285ONqhLG4%2FetbX05QcnuHHV1e40VHCXW9ceykz%2BMHI4feSHG6701wAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAaKxHYpQzzxrMYuMmVmKJooAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAwHMmQFCk81V8J4RLcCARCAO%2B5vHkH09pBSV10Jr0ntAajoFeCuAcBjFg6C22agUUwlmg%2BHmzOXOvx6557CohHmJsvvhf1zwUkdtolLAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOqEcJzt3zR7MBWjOIaYq8T%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIoqPPk3dPhEiQKk3ha5nSqUrvkeofhKAfHgs2oytPhVo1QWQiA9GLIJvNisTrQL8nZMQ7WeL4oyEFWHJjjbOdUjAs%3D&product=jira&product=confluence

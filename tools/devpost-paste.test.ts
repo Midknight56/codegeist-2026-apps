@@ -60,7 +60,8 @@ describe('the Devpost paste copies, with no public repository', () => {
     expect(position).toBeGreaterThan(7);
     expect(source('between-queues')).toContain('(gallery 07)');
     expect(read('between-queues')).toContain(`(gallery picture ${position})`);
-    expect(read('between-queues')).toContain('(gallery pictures 1 and 2)'); // gallery 00 and 00b
+    const zero = rows.findIndex((l) => /^\|\s*00-/.test(l)) + 1; // gallery 00, the 13th of the 15 uploaded
+    expect(read('between-queues')).toContain(`(gallery picture ${zero})`);
     for (const a of APPS) expect(noCode(read(a)), a).not.toMatch(/\bgallery (?:pictures? )?0\d/i);
   });
 });

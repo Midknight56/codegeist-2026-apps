@@ -31,7 +31,7 @@ Read from their public pages in December 2026. A search that finds nothing is no
 
 ## Proof for judges
 
-This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what ran.
+This adds what the lines above do not say. Open [`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/TEST-RUN.md) first: it is what ran.
 
 - **Keeper**: the person who looks after the register of declared interests.
 - **Hand over**: the button that moves the approval to someone without an interest.
@@ -41,9 +41,9 @@ This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what 
 
 ### Technological Implementation
 
-- **The rule.** A close name is only a question to that person and the keeper, because a look alike match would be a guess about a person. One press in Settings puts two rules on every step into Done of a project's own workflow, and taking the rule off puts the project back (`TEST-RUN.md`). The screen says "Enforced" or "Not enforced".
-- **On real lists.** Five English NHS bodies' registers against their published payments (2,183 declared interests, 176,982 payment rows) (`REAL-REGISTERS.md`).
-- **Close names.** On a body no rule was made from, the two steps caught 14 of 22 names of the same firm and every close name was worth asking (6 of 6). That score is from before two rules we added after reading its misses (a short form such as "St" for "Saint", and names that differ only in words such as "NHS" or "Foundation Trust"), and it is the one score on unseen names that we claim. One reader, two bodies, so the number is rough. Later rules and the other figures are in `REAL-REGISTERS-HELDOUT.md`.
+- **The rule.** A close name is only a question to that person and the keeper, because a look alike match would be a guess about a person. One press in Settings puts two rules on every step into Done of a project's own workflow, and taking the rule off puts the project back ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/TEST-RUN.md)). The screen says "Enforced" or "Not enforced".
+- **On real lists.** Five English NHS bodies' registers against their published payments (2,183 declared interests, 176,982 payment rows) ([`REAL-REGISTERS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/REAL-REGISTERS.md)).
+- **Close names.** On a body no rule was made from, the two steps caught 14 of 22 names of the same firm and every close name was worth asking (6 of 6). That score is from before two rules we added after reading its misses (a short form such as "St" for "Saint", and names that differ only in words such as "NHS" or "Foundation Trust"), and it is the one score on unseen names that we claim. One reader, two bodies, so the number is rough. Later rules and the other figures are in [`REAL-REGISTERS-HELDOUT.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/REAL-REGISTERS-HELDOUT.md).
 
 ### Design
 
@@ -82,17 +82,17 @@ The story runs on one work item: the vendor "Northwind Ltd" and two approvers, D
 3. Runs a yearly round that shows who has not answered, because an interest nobody declares cannot be found.
 4. Looks back at this quarter's approvals and keeps a log to copy into an audit file. In the starter firm the look back counts 3 of 41 approvals; the firm is made up, so that is not a measured rate.
 
-A person who is not the keeper gets a view built from the work item and their own list (4 ways a colleague's declaration could show through were found in review, and each became a test). The Rovo agent has 7 actions and 3 skills. It writes a person's own declaration from a plain sentence, after they confirm, and has no action that returns anyone else's. The picture 20-rovo-chat in the stills folder of the code repository is its answer on a live site. A Rovo MCP module offers 4 tools (`manifest.yml`, rovo:mcp).
+A person who is not the keeper gets a view built from the work item and their own list (4 ways a colleague's declaration could show through were found in review, and each became a test). The Rovo agent has 7 actions and 3 skills. It writes a person's own declaration from a plain sentence, after they confirm, and has no action that returns anyone else's. The picture [20-rovo-chat](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/stills/20-rovo-chat.png) in the stills folder of the code repository is its answer on a live site. A Rovo MCP module offers 4 tools ([`manifest.yml`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/step-out/manifest.yml), rovo:mcp).
 
 ## What it refuses to do, and why
 
-The register holds who has an interest in what, so what the app will not say matters as much as what it says. The first four came back from their own check inside Forge (`TEST-RUN.md`). Where a line rests on a test or on the manifest instead, it names it.
+The register holds who has an interest in what, so what the app will not say matters as much as what it says. The first four came back from their own check inside Forge ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/TEST-RUN.md)). Where a line rests on a test or on the manifest instead, it names it.
 
 - **A kind of interest it does not know.** The save is turned down, nothing is stored, and the answer lists the six kinds it takes: ownership, a relative, a former employer, being paid by the firm, an outside business, or other.
-- **One firm out of two names, for other people.** Only the keeper may say that two names are one firm for everyone. A person can say it about their own declaration only, for a name close to one they declared (`near-names-and-reminders.test.ts`).
+- **One firm out of two names, for other people.** Only the keeper may say that two names are one firm for everyone. A person can say it about their own declaration only, for a name close to one they declared ([`near-names-and-reminders.test.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/step-out/test/near-names-and-reminders.test.ts)).
 - **A question from someone who is not affected.** They get one line and no more. After a person's own hand over it is "An approver stepped out. The person who decides is set by the register keeper." After a hand over by the keeper or by the app, the line names who decides instead, such as "An approver stepped out. Omar decides instead." (gallery picture 3).
 - **A reason on the work item.** The note the app writes there names no reason, because everyone who can open the item can read it.
-- **Clearing a person.** The agent will not clear anyone or approve anything. None of its 7 actions approves or clears, and its instructions tell it to say it cannot (`manifest.yml`). Code decides every match.
+- **Clearing a person.** The agent will not clear anyone or approve anything. None of its 7 actions approves or clears, and its instructions tell it to say it cannot ([`manifest.yml`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/step-out/manifest.yml)). Code decides every match.
 
 ## What is not built
 
@@ -104,7 +104,7 @@ Send the yearly round by message as well as on the work item, and see a warning 
 
 ## Proof in this folder
 
-`TEST-RUN.md` (every test run fresh, the 21 steps inside Forge, the NHS runs in short), `PROOF.md`, `REAL-REGISTERS.md`, `REAL-REGISTERS-HELDOUT.md`.
+[`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/TEST-RUN.md) (every test run fresh, the 21 steps inside Forge, the NHS runs in short), [`PROOF.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/PROOF.md), [`REAL-REGISTERS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/REAL-REGISTERS.md), [`REAL-REGISTERS-HELDOUT.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/REAL-REGISTERS-HELDOUT.md).
 
 ## Fair use
 
@@ -112,11 +112,11 @@ The app is free, so the server counts what each site uses and stops at 500 GB se
 
 ## What it costs to run
 
-The sum behind that limit (`fairuse.ts` in the code repository): Atlassian gives each Forge app 200,000 GB seconds of server time a month, all sites together, and charges $0.000025 for each one after that.
+The sum behind that limit ([`fairuse.ts`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/step-out/src/fairuse.ts) in the code repository): Atlassian gives each Forge app 200,000 GB seconds of server time a month, all sites together, and charges $0.000025 for each one after that.
 
 | What | The sum |
 | --- | --- |
-| One automatic check of a new work item, measured on our own site | about 0.65 GB seconds, between 0.43 and 0.88 (`check-cost-metrics.json`) |
+| One automatic check of a new work item, measured on our own site | about 0.65 GB seconds, between 0.43 and 0.88 ([`check-cost-metrics.json`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/step-out/check-cost-metrics.json)) |
 | Automatic checks in a month, if nothing else used server time | 400 / 0.65, about 600 |
 | Sites that can use their whole limit at no cost to us | 200,000 / 500 = 400 |
 | Cost of each full site after that | 500 x $0.000025 = $0.0125 a month |
@@ -127,7 +127,9 @@ Atlassian Forge, Jira, Jira Service Management, Rovo agent, Rovo actions, Rovo s
 
 ## Category and bonus prizes
 
-Category: Apps for Business Teams. Bonus prizes: Best Agents, Best app with Atlassian MCP, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Business Teams. Bonus prize: Best Agents.
+
+It also uses a rovo:mcp module that offers 4 tools to outside agents.
 
 ## Sources
 

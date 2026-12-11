@@ -115,7 +115,7 @@ Atlassian Forge, Jira Cloud, Forge Custom UI, Forge resolvers, Forge key value s
 
 ## Category and bonus prizes
 
-Apps for Software Teams. Bonus prizes: agents, Model Context Protocol, Best Marketplace published app.
+Apps for Software Teams. Bonus prize: Best Agents (Rovo agents). It also uses the Model Context Protocol: a coding agent can call 4 of the app's tools once a site administrator turns them on under Connected apps.
 
 ## Evidence
 

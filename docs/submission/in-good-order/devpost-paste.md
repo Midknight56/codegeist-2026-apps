@@ -40,12 +40,12 @@ Read from their public pages in December 2026. A search that finds nothing is no
 
 ## Proof for judges
 
-This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what ran.
+This adds what the lines above do not say. Open [`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/TEST-RUN.md) first: it is what ran.
 
 ### Technological Implementation
 
-- **Tests.** 547 tests pass, and the 8 steps run inside Forge passed on 10 December, UTC (`TEST-RUN.md`).
-- **Real files.** 9 checks can fail a file and 1 only tells the agent ("saved again"). On 484 real public PDFs, 23 were refused for a blank page and 13 were "cannot tell"; one blank page holds only a background colour and was marked "cannot tell". The blur check lets 19 of 109 unreadable phone photos through: it refuses 75 and sends 15 to a person as "cannot tell", and a sharp pass reads "sharp enough by score" (`REAL-PDFS.md`, `REAL-PHOTOS.md`).
+- **Tests.** 547 tests pass, and the 8 steps run inside Forge passed on 10 December, UTC ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/TEST-RUN.md)).
+- **Real files.** 9 checks can fail a file and 1 only tells the agent ("saved again"). On 484 real public PDFs, 23 were refused for a blank page and 13 were "cannot tell"; one blank page holds only a background colour and was marked "cannot tell". The blur check lets 19 of 109 unreadable phone photos through: it refuses 75 and sends 15 to a person as "cannot tell", and a sharp pass reads "sharp enough by score" ([`REAL-PDFS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PDFS.md), [`REAL-PHOTOS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PHOTOS.md)).
 - **The message guard.** It stops a reworded message from saying that all is fine when a file failed.
   1. A list of phrases that say all is fine, then a rule on sentence shape: every sentence must name a finding, ask to send again, or be a short courtesy.
   2. Two sets of reassuring sentences were added to a complete message. Set A, 61 sentences: 0 got through. Set B, 40 sentences written later in other voices: 1 got through on its first run ("All five other pages are sharp."). We fixed the rule, and the test now checks that 0 do. Honest rewords are not blocked: 0 of 60 refused after the mend (36 of 60 were refused before it).
@@ -62,7 +62,7 @@ This adds what the lines above do not say. Open `TEST-RUN.md` first: it is what 
 
 ### Potential Impact
 
-A proxy, not a document desk: on MongoDB's public Jira, 312 waits for the reporter to send what was asked (222 work items, 16 December 2024 to 15 December 2025) took a median of 2.3 days, and a quarter took 13.8 days or more ([MongoDB Jira](https://jira.mongodb.org), `real-chase-days.json`). Each wait is also one more handled contact: HDI's benchmark column gives $10 to $25 for a 10-minute service desk ticket ([Rumburg, HDI, 2017](https://www.thinkhdi.com/library/supportworld/2017/metric-of-month-service-desk-cost-per-ticket)). With 6 documents and 3 that cannot be used, found days later that is up to 3 chases, about 7 days of waiting at the median. Found on the day, it is one message that names all 3. Counting one chase as one contact is our assumption.
+A proxy, not a document desk: on MongoDB's public Jira, 312 waits for the reporter to send what was asked (222 work items, 16 December 2024 to 15 December 2025) took a median of 2.3 days, and a quarter took 13.8 days or more ([MongoDB Jira](https://jira.mongodb.org), [`real-chase-days.json`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/real-chase-days.json)). Each wait is also one more handled contact: HDI's benchmark column gives $10 to $25 for a 10-minute service desk ticket ([Rumburg, HDI, 2017](https://www.thinkhdi.com/library/supportworld/2017/metric-of-month-service-desk-cost-per-ticket)). With 6 documents and 3 that cannot be used, found days later that is up to 3 chases, about 7 days of waiting at the median. Found on the day, it is one message that names all 3. Counting one chase as one contact is our assumption.
 
 ### Innovation/Idea
 
@@ -86,11 +86,11 @@ The nearest Marketplace app says it can "require attachments with per-issue-type
 
 ### Presentation
 
-`JUDGES.md` walks the portal, "seen before", the workflow rule, your own file and the clean up, each with its expected result. Six offered messages and the nine reasons the code gave for the first are in `ANSWERS.md`.
+[`JUDGES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/apps/in-good-order/JUDGES.md) walks the portal, "seen before", the workflow rule, your own file and the clean up, each with its expected result. Six offered messages and the nine reasons the code gave for the first are in [`ANSWERS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/ANSWERS.md).
 
 ## The ten checks, in the words the agent reads
 
-Each file gets the checks for its kind. Every one has its tests by name in `PROOF.md`, and every default is listed in `SOURCES.md`.
+Each file gets the checks for its kind. Every one has its tests by name in [`PROOF.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/PROOF.md), and every default is listed in [`SOURCES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/SOURCES.md).
 
 | What is checked | What a failed file says |
 | --- | --- |
@@ -124,19 +124,19 @@ The app does not edit or delete a customer's file, and it posts no message by it
 
 ## More from the saved runs
 
-- **Speed.** On the 484 public PDFs, 12,789 pages in all, the app's own code took a median of 44 ms a file, 375 ms or less for 95 files in 100, and 2.6 seconds at most (`REAL-PDFS.md`).
-- **Good photos.** Of 20 phone photos that a text reader program could read well, the blur check passed 13, sent 6 to a person as "cannot tell" and refused 1 (`REAL-PHOTOS.md`).
+- **Speed.** On the 484 public PDFs, 12,789 pages in all, the app's own code took a median of 44 ms a file, 375 ms or less for 95 files in 100, and 2.6 seconds at most ([`REAL-PDFS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PDFS.md)).
+- **Good photos.** Of 20 phone photos that a text reader program could read well, the blur check passed 13, sent 6 to a person as "cannot tell" and refused 1 ([`REAL-PHOTOS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PHOTOS.md)).
 
 ## What it costs, and where the limits are
 
 - Each site has 300 newly checked files and 500 GB seconds of server time a month.
-- Forge, Atlassian's app platform, gives each app 200,000 GB seconds a month free and then asks $0.000025 for each. So 400 sites can use all 500 for nothing, and each full site past that costs about $0.0125 a month (`COST.md`).
-- A check of the six file starter request took 4.5 seconds of work inside Forge at 1,024 MB, which is about 4.5 GB seconds. The 500 would cover about 110 such checks, and the 300 file limit stops at 50, so files run out first when the screens are used little (`COST.md`).
-- The function that only queues a check when a file arrives opens no file, so it runs at 256 MB: 0.117 GB seconds a run in place of 0.576, measured on the same 24 files (`COST.md`).
+- Forge, Atlassian's app platform, gives each app 200,000 GB seconds a month free and then asks $0.000025 for each. So 400 sites can use all 500 for nothing, and each full site past that costs about $0.0125 a month ([`COST.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/COST.md)).
+- A check of the six file starter request took 4.5 seconds of work inside Forge at 1,024 MB, which is about 4.5 GB seconds. The 500 would cover about 110 such checks, and the 300 file limit stops at 50, so files run out first when the screens are used little ([`COST.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/COST.md)).
+- The function that only queues a check when a file arrives opens no file, so it runs at 256 MB: 0.117 GB seconds a run in place of 0.576, measured on the same 24 files ([`COST.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/COST.md)).
 
 ## What is not built
 
-- **The workflow rule in your own project:** the starter project has it from the start. In your own project a site admin presses "Add the workflow rule"; on a workflow other projects share, the app leaves it alone and says how to do it by hand. On our test site none of the 10 service projects shares a workflow scheme (2 of 29 projects do, both software), because a service project gets its own; other sites may differ. The press was run live on an existing project and Jira refused Done afterwards (`TEST-RUN.md`; gallery pictures 10 and 11).
+- **The workflow rule in your own project:** the starter project has it from the start. In your own project a site admin presses "Add the workflow rule"; on a workflow other projects share, the app leaves it alone and says how to do it by hand. On our test site none of the 10 service projects shares a workflow scheme (2 of 29 projects do, both software), because a service project gets its own; other sites may differ. The press was run live on an existing project and Jira refused Done afterwards ([`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/TEST-RUN.md); gallery pictures 10 and 11).
 - **The Teamwork Graph is not used.** Atlassian's gateway refused every query on the live site ("DataFetchingException: Permission checks are temporarily unavailable. Please retry after a short delay."), so it is off, no Graph permission is asked, and we do not enter that prize.
 
 ## Privacy
@@ -145,7 +145,7 @@ No file and no file content is stored, and no model is given a file. Results sta
 
 ## Proof in this folder
 
-`TEST-RUN.md` (every test run fresh: 547 pass, the 8 steps run inside Forge on 10 December, the real data runs in short), `PROOF.md` (every test by name), `ANSWERS.md`, `REAL-PDFS.md`, `REAL-PHOTOS.md` and `REAL-INCOMPLETE-FILES.md`.
+[`TEST-RUN.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/TEST-RUN.md) (every test run fresh: 547 pass, the 8 steps run inside Forge on 10 December, the real data runs in short), [`PROOF.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/PROOF.md) (every test by name), [`ANSWERS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/ANSWERS.md), [`REAL-PDFS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PDFS.md), [`REAL-PHOTOS.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-PHOTOS.md) and [`REAL-INCOMPLETE-FILES.md`](https://github.com/Midknight56/codegeist-2026-apps/blob/main/docs/submission/in-good-order/REAL-INCOMPLETE-FILES.md).
 
 ## Built with
 
@@ -153,4 +153,4 @@ Atlassian Forge, Jira, Jira Service Management, Rovo agent, Rovo actions, Rovo s
 
 ## Category and bonus prizes
 
-Category: Apps for Business Teams. Bonus prizes: Best Agents, Best app with Atlassian MCP, Best Marketplace published app. The listing copy is submitted for Marketplace review.
+Category: Apps for Business Teams. Bonus prize: Best Marketplace published app. It also uses a Rovo agent and the Rovo MCP module. The listing copy is submitted for Marketplace review: https://ecosystem.atlassian.net/browse/ECOHELP-194713
