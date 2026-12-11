@@ -1,0 +1,12 @@
+{
+ "site": "our development site (Jira Cloud), project BQ made by \"Create a sample project\"",
+ "read": "2026-12-09 15:56 UTC",
+ "how": "GET /rest/api/3/search/jql as the signed in person, on project BQ (the component sample), at 15:56 UTC. Still 24 shows a later run on project BQL: its record is live-first-screen-jira-labels-2026-12-09.json",
+ "answers": {
+  "project = BQ": ["BQ-1", "BQ-2", "BQ-3", "BQ-4", "BQ-5", "BQ-6", "BQ-7", "BQ-8", "BQ-9", "BQ-10", "BQ-11"],
+  "project = BQ AND component = common": ["BQ-6", "BQ-8"],
+  "project = BQ AND component != common": ["BQ-4", "BQ-7", "BQ-9", "BQ-10"],
+  "project = BQ AND component is EMPTY": ["BQ-1", "BQ-2", "BQ-3", "BQ-5", "BQ-11"]
+ },
+ "app showed": "11 tickets. 5 missing. 0 in both queues. BQ common 2 (BQ-8, BQ-6), BQ every other component 4 (BQ-10, BQ-9, BQ-7, BQ-4), between queues BQ-11, BQ-5, BQ-3, BQ-2, BQ-1"
+}

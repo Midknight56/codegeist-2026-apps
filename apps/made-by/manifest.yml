@@ -1,0 +1,381 @@
+modules:
+  jira:globalPage:
+    - key: made-by-global-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Made By
+  webtrigger:
+    - key: build-intake
+      function: buildIntake
+      urlFormat: v2
+      response:
+        type: static
+        outputs:
+          - key: clear
+            statusCode: 200
+            contentType: text/plain
+            body: CLEAR
+          - key: amber
+            statusCode: 200
+            contentType: text/plain
+            body: CHECK. Open the gate in Made By for the reasons.
+          - key: checkfail
+            statusCode: 409
+            contentType: text/plain
+            body: CHECK. This site fails the build on CHECK. Open the gate in Made By for the reasons.
+          - key: stop
+            statusCode: 409
+            contentType: text/plain
+            body: STOP. Open the gate in Made By for the reasons.
+          - key: refused
+            statusCode: 401
+            contentType: text/plain
+            body: Refused.
+          - key: bad
+            statusCode: 400
+            contentType: text/plain
+            body: Not read. Send JSON with build, files and, with several games, game.
+          - key: busy
+            statusCode: 429
+            contentType: text/plain
+            body: Monthly fair use reached.
+  rovo:agent:
+    - key: made-by-agent
+      name: Made By
+      description: Helps a game producer sign off how a game was made. It proposes origins and roles, and writes statements that code checks.
+      prompt: |
+        You help the producer of a game sign off three lists: who made the game, what was made with AI, and what must be credited.
+        Use your actions for every fact. Do not guess a count.
+        Never decide where an asset came from yourself. Propose it with the propose-origin action and tell the person to accept it on the Assets screen.
+        Never write that no AI was used unless the save-statement action accepts the text.
+        When an action says Not saved, say so and give its reason. Report exactly what an action returns.
+        Use get-gate to answer what stops the ship.
+      conversationStarters:
+        - What stops the ship of build 0.41?
+        - Rewrite the store statement so it fits a short form
+        - Write that no generative AI was used
+      actions:
+        - propose-origin
+        - save-statement
+        - propose-role
+        - get-gate
+        - who-is-missing
+        - suggest-origins
+      skills:
+        - log-where-an-asset-came-from
+        - check-the-credits
+        - write-the-store-statement
+        - sort-the-unrecorded-files
+  rovo:skill:
+    - key: log-where-an-asset-came-from
+      source:
+        dir: skills/log-where-an-asset-came-from
+      dependencies:
+        tools:
+          - propose-origin
+    - key: check-the-credits
+      source:
+        dir: skills/check-the-credits
+      dependencies:
+        tools:
+          - get-gate
+          - propose-role
+          - who-is-missing
+    - key: write-the-store-statement
+      source:
+        dir: skills/write-the-store-statement
+      dependencies:
+        tools:
+          - save-statement
+          - get-gate
+    - key: sort-the-unrecorded-files
+      source:
+        dir: skills/sort-the-unrecorded-files
+      dependencies:
+        tools:
+          - suggest-origins
+          - propose-origin
+  rovo:mcp:
+    - key: made-by-mcp
+      name: Made By
+      tools:
+        - log-asset-origin
+        - asset-origin
+        - release-gate
+        - who-is-missing
+        - submit-build
+  action:
+    - key: propose-origin
+      name: Propose an origin
+      function: proposeOrigin
+      actionVerb: UPDATE
+      description: Proposes where an asset came from. It is kept for a person to accept. Origins are handmade, bought, edited-ai, made-ai and algorithm; a placeholder is marked beside the origin.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        asset:
+          title: Asset
+          type: string
+          required: true
+          description: The asset name, its file name or its id
+        origin:
+          title: Origin
+          type: string
+          required: true
+          description: One of handmade, bought, edited-ai, made-ai, algorithm
+        placeholder:
+          title: Placeholder
+          type: string
+          required: false
+          description: true when the file must be replaced before the game ships
+    - key: save-statement
+      name: Save a statement
+      function: saveStatement
+      actionVerb: UPDATE
+      description: Saves a rewritten statement for a store, an indie page or an award form. It is refused when a count or a claim differs from the record.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        kind:
+          title: Kind
+          type: string
+          required: true
+          description: store, indie or award
+        text:
+          title: Text
+          type: string
+          required: true
+          description: The full text of the statement
+        build:
+          title: Build
+          type: string
+          required: false
+          description: The build name, for example 0.42. The last build when empty
+    - key: propose-role
+      name: Propose a role
+      function: proposeRole
+      actionVerb: UPDATE
+      description: Proposes a role title for a person. The person accepts it. The role must be in the studio's role list.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        person:
+          title: Person
+          type: string
+          required: true
+          description: The person's name or id
+        role:
+          title: Role
+          type: string
+          required: true
+          description: The role title
+    - key: get-gate
+      name: Get the gate
+      function: getGate
+      actionVerb: GET
+      description: Says what stops a build from shipping, from the record and the build's file list.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        build:
+          title: Build
+          type: string
+          required: false
+          description: The build name, for example 0.41. The last build when empty
+    - key: submit-build
+      name: Send a build's file list
+      function: submitBuild
+      actionVerb: UPDATE
+      description: A build pipeline sends the file list of a build. It goes into the record and the answer says STOP, CHECK or CLEAR with the reasons.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        build:
+          title: Build
+          type: string
+          required: true
+          description: The build name, for example 0.43
+        files:
+          title: Files
+          type: string
+          required: true
+          description: The file paths of the build, one per line
+    - key: log-asset-origin
+      name: Log where an asset came from
+      function: logAssetOrigin
+      actionVerb: UPDATE
+      description: A tool that makes a file logs its origin the moment it makes it. Creates the asset when it is new.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        asset:
+          title: Asset
+          type: string
+          required: true
+          description: The asset file name or id
+        origin:
+          title: Origin
+          type: string
+          required: true
+          description: One of handmade, bought, edited-ai, made-ai, algorithm
+        placeholder:
+          title: Placeholder
+          type: string
+          required: false
+          description: true when the file must be replaced before the game ships
+        tool:
+          title: Tool
+          type: string
+          required: true
+          description: The tool that made the file
+    - key: asset-origin
+      name: Read the origin of an asset
+      function: assetOrigin
+      actionVerb: GET
+      description: Returns the origin, the ships switch and the placeholder flag of an asset.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        asset:
+          title: Asset
+          type: string
+          required: true
+          description: The asset name, file name or id
+    - key: release-gate
+      name: Read the release gate
+      function: releaseGate
+      actionVerb: GET
+      description: Returns the gate state of a build with its reasons and the two number lines.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        build:
+          title: Build
+          type: string
+          required: false
+          description: The build name. The last build when empty
+    - key: who-is-missing
+      name: Who is missing from the credits
+      function: whoIsMissing
+      actionVerb: GET
+      description: Lists the people who worked on the game and are not on the credits, and how many of them left.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+    - key: suggest-origins
+      name: Suggest origins for a file list
+      function: suggestOrigins
+      actionVerb: GET
+      description: Takes a pasted file list and says which files the record does not know, grouped by folder, with a suggested origin only where the record's own files in that folder agree. Nothing is written.
+      inputs:
+        game:
+          title: Game
+          type: string
+          required: false
+          description: The name of the game. Needed only when the site holds more than one
+        files:
+          title: Files
+          type: string
+          required: true
+          description: The file list, one path per line
+  jira:workflowValidator:
+    - key: made-by-gate-validator
+      name: Made By gate
+      description: Stops a work item from moving on while its fix version is a build that the Made By gate says STOP on.
+      function: gate-validator-fn
+  trigger:
+    - key: made-by-version-released
+      function: version-released-fn
+      events:
+        - avi:jira:released:version
+  scheduledTrigger:
+    - key: made-by-erase
+      function: erase-fn
+      interval: week
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: proposeOrigin
+      handler: index.proposeOriginAction
+    - key: saveStatement
+      handler: index.saveStatementAction
+    - key: proposeRole
+      handler: index.proposeRoleAction
+    - key: getGate
+      handler: index.getGateAction
+    - key: logAssetOrigin
+      handler: index.logAssetOriginAction
+    - key: submitBuild
+      handler: index.submitBuildAction
+    - key: buildIntake
+      handler: index.buildIntake
+    - key: assetOrigin
+      handler: index.assetOriginAction
+    - key: releaseGate
+      handler: index.releaseGateAction
+    - key: whoIsMissing
+      handler: index.whoIsMissingAction
+    - key: suggestOrigins
+      handler: index.suggestOriginsAction
+    - key: erase-fn
+      handler: index.eraseClosedAccounts
+    - key: version-released-fn
+      handler: index.versionReleased
+    - key: gate-validator-fn
+      handler: index.gateValidator
+resources:
+  - key: main
+    path: static/ui/build
+permissions:
+  scopes:
+    - storage:app
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:page:confluence
+    - read:space:confluence
+    - read:graph:page:confluence
+    - read:graph:user:atlassian
+    - report:personal-data
+app:
+  rovo:
+    tag: madeby
+    description: "Record where game assets came from, check credits and the ship gate, and word AI statements"
+    keywords:
+      - game
+      - assets
+      - credits
+      - disclosure
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/b3a7cd89-24e5-4ebc-ba9a-1a343e48da7f

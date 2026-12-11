@@ -1,0 +1,4556 @@
+{
+ "asked": "https://github.com/aio-libs/aiohttp/pull/13830",
+ "readAt": "2026-12-09T17:18:51.836Z",
+ "answers": {
+  "https://api.github.com/repos/aio-libs/aiohttp/issues/13830": {
+   "status": 200,
+   "json": {
+    "number": 13830,
+    "state": "closed",
+    "state_reason": null,
+    "html_url": "https://github.com/aio-libs/aiohttp/pull/13830",
+    "title": "Fix secure shared cookie",
+    "created_at": "2026-09-27T18:15:03Z",
+    "closed_at": "2026-09-27T19:36:59Z",
+    "comments": 6,
+    "pull_request": {
+     "merged_at": "2026-09-27T19:36:59Z"
+    },
+    "reactions": {
+     "total_count": 1
+    }
+   }
+  },
+  "https://api.github.com/repos/aio-libs/aiohttp/pulls/13830": {
+   "status": 200,
+   "json": {
+    "number": 13830,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-09-27T19:36:59Z",
+    "merge_commit_sha": "e11d2836203a21bec59095498e578d37801027e7",
+    "html_url": "https://github.com/aio-libs/aiohttp/pull/13830",
+    "title": "Fix secure shared cookie",
+    "created_at": "2026-09-27T18:15:03Z",
+    "closed_at": "2026-09-27T19:36:59Z",
+    "base": {
+     "ref": "master"
+    }
+   }
+  },
+  "https://api.github.com/repos/aio-libs/aiohttp/releases?per_page=100&page=1": {
+   "status": 200,
+   "json": [
+    {
+     "tag_name": "v3.14.5",
+     "name": "3.14.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-11T00:56:08Z",
+     "created_at": "2026-10-11T00:03:40Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.5",
+     "refs": [
+      14007,
+      13964
+     ]
+    },
+    {
+     "tag_name": "v3.14.4",
+     "name": "3.14.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-05T17:34:36Z",
+     "created_at": "2026-10-05T16:08:26Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.4",
+     "refs": [
+      13579,
+      13738,
+      13886,
+      6547,
+      13203,
+      13249,
+      13212,
+      13246,
+      13274,
+      13329,
+      13330,
+      13346,
+      13348,
+      13352,
+      13488,
+      13356,
+      13362,
+      13393,
+      13415,
+      13426,
+      13501,
+      13509,
+      13520,
+      13553,
+      13580,
+      13581,
+      13637,
+      13655,
+      13743,
+      13671,
+      13674,
+      13677,
+      13681,
+      13693,
+      13716,
+      13756,
+      13757,
+      13758,
+      13760,
+      13800,
+      13821,
+      13830,
+      13833,
+      13841,
+      13855,
+      13858,
+      13870,
+      13894,
+      13930,
+      13943,
+      13436,
+      13734,
+      11324,
+      13781,
+      13295,
+      13336,
+      13658,
+      13686,
+      13752,
+      7632,
+      13388,
+      13457,
+      13891,
+      12620,
+      12621,
+      12788,
+      13363,
+      13422,
+      13489,
+      13561,
+      13717,
+      13718,
+      13721,
+      13861,
+      13299,
+      13887
+     ]
+    },
+    {
+     "tag_name": "v3.14.3",
+     "name": "3.14.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-22T23:07:47Z",
+     "created_at": "2026-07-22T22:15:52Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.3",
+     "refs": [
+      13180,
+      13222
+     ]
+    },
+    {
+     "tag_name": "v3.14.2",
+     "name": "3.14.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-20T19:47:24Z",
+     "created_at": "2026-07-20T18:51:49Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.2",
+     "refs": [
+      5303,
+      5357,
+      12794,
+      12879,
+      12931,
+      12948,
+      12953,
+      12954,
+      12976,
+      12983,
+      12984,
+      12985,
+      12988,
+      12996,
+      13001,
+      13002,
+      13016,
+      13042,
+      13054,
+      13136,
+      13171,
+      13174,
+      12956,
+      12914
+     ]
+    },
+    {
+     "tag_name": "v3.14.1",
+     "name": "3.14.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-07T20:37:20Z",
+     "created_at": "2026-06-07T19:37:31Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.1",
+     "refs": [
+      12497,
+      12795,
+      12817,
+      12824,
+      12825,
+      12826,
+      12827,
+      12828,
+      12830,
+      12831,
+      12832,
+      12835
+     ]
+    },
+    {
+     "tag_name": "v3.14.0",
+     "name": "3.14.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-01T19:31:54Z",
+     "created_at": "2026-06-01T18:22:26Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.0",
+     "refs": [
+      11766,
+      12499,
+      11681,
+      3951,
+      10665,
+      11763,
+      11764,
+      11966,
+      11989,
+      12452,
+      7157,
+      10142,
+      10587,
+      10600,
+      10683,
+      11761,
+      12011,
+      12030,
+      12091,
+      12195,
+      12234,
+      12281,
+      12312,
+      12395,
+      12436,
+      12493,
+      12550,
+      12719,
+      12721,
+      12723,
+      10785,
+      9308,
+      12597,
+      11601,
+      12689,
+      10795,
+      12549,
+      12726,
+      12727,
+      11750,
+      12576,
+      12678,
+      12681,
+      11826,
+      12173,
+      12349,
+      12364,
+      12406,
+      12562,
+      12571,
+      12589,
+      12592,
+      12595,
+      12603,
+      12606,
+      12624,
+      12629,
+      12641,
+      12651,
+      12655,
+      11937,
+      12321,
+      12358,
+      12512,
+      12569,
+      12753
+     ]
+    },
+    {
+     "tag_name": "v3.13.5",
+     "name": "3.13.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-31T21:54:22Z",
+     "created_at": "2026-03-31T20:43:45Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.5",
+     "refs": [
+      12302
+     ]
+    },
+    {
+     "tag_name": "v3.13.4",
+     "name": "3.13.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-28T17:12:26Z",
+     "created_at": "2026-03-28T16:09:26Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.4",
+     "refs": [
+      11955,
+      12106,
+      10596,
+      11283,
+      11701,
+      11859,
+      11898,
+      11972,
+      12096,
+      12097,
+      12136,
+      12231,
+      12240,
+      12249,
+      12042,
+      12069,
+      11737,
+      11992,
+      12027,
+      12170
+     ]
+    },
+    {
+     "tag_name": "v3.13.3",
+     "name": "3.13.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-01-03T17:27:27Z",
+     "created_at": "2026-01-03T16:26:21Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.3",
+     "refs": [
+      2596,
+      11857,
+      11862,
+      11898,
+      11643,
+      11689,
+      10713,
+      11778
+     ]
+    },
+    {
+     "tag_name": "v3.13.2",
+     "name": "3.13.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-10-28T20:53:36Z",
+     "created_at": "2025-10-28T19:11:56Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.2",
+     "refs": [
+      11632,
+      11713,
+      11714,
+      11725
+     ]
+    },
+    {
+     "tag_name": "v3.13.1",
+     "name": "3.13.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-10-17T13:56:44Z",
+     "created_at": "2025-10-17T12:51:07Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.1",
+     "refs": [
+      11633,
+      11623,
+      10889,
+      11603,
+      11634,
+      11673,
+      9951
+     ]
+    },
+    {
+     "tag_name": "v3.13.0",
+     "name": "3.13.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-10-06T19:52:33Z",
+     "created_at": "2025-10-06T19:07:56Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.13.0",
+     "refs": [
+      10851,
+      10872,
+      11466,
+      11464,
+      11161,
+      11483,
+      11243,
+      11523,
+      11233,
+      11363,
+      11425,
+      11546
+     ]
+    },
+    {
+     "tag_name": "v3.12.15",
+     "name": "3.12.15",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-07-29T05:48:14Z",
+     "created_at": "2025-07-29T04:40:00Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.15",
+     "refs": [
+      11352,
+      11347,
+      11226,
+      11271
+     ]
+    },
+    {
+     "tag_name": "v3.12.14",
+     "name": "3.12.14",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-07-10T13:01:07Z",
+     "created_at": "2025-07-10T12:09:28Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.14",
+     "refs": [
+      11270,
+      11273,
+      11280,
+      11269,
+      11234
+     ]
+    },
+    {
+     "tag_name": "v3.12.13",
+     "name": "3.12.13",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-14T15:11:43Z",
+     "created_at": "2025-06-14T13:41:45Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.13",
+     "refs": [
+      11147
+     ]
+    },
+    {
+     "tag_name": "v3.12.12",
+     "name": "3.12.12",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-10T05:16:43Z",
+     "created_at": "2025-06-10T04:39:28Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.12",
+     "refs": [
+      11173,
+      11178
+     ]
+    },
+    {
+     "tag_name": "v3.12.11",
+     "name": "3.12.11",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-07T15:49:07Z",
+     "created_at": "2025-06-07T15:09:05Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.11",
+     "refs": [
+      11148
+     ]
+    },
+    {
+     "tag_name": "v3.12.10",
+     "name": "3.12.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-07T12:23:12Z",
+     "created_at": "2025-06-07T11:38:27Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.10",
+     "refs": [
+      11150
+     ]
+    },
+    {
+     "tag_name": "v3.12.9",
+     "name": "3.12.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-04T16:21:33Z",
+     "created_at": "2025-06-04T15:46:18Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.9",
+     "refs": [
+      11138
+     ]
+    },
+    {
+     "tag_name": "v3.12.8",
+     "name": "3.12.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-04T10:01:47Z",
+     "created_at": "2025-06-04T09:12:15Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.8",
+     "refs": [
+      11128,
+      11129
+     ]
+    },
+    {
+     "tag_name": "v3.12.7",
+     "name": "3.12.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-02T16:29:37Z",
+     "created_at": "2025-06-02T15:46:07Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.7",
+     "refs": [
+      2683,
+      5397,
+      7993,
+      11112,
+      4486,
+      11105,
+      11106,
+      11107,
+      11114
+     ]
+    },
+    {
+     "tag_name": "v3.12.7rc0",
+     "name": "3.12.7rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-06-02T10:11:37Z",
+     "created_at": "2025-06-02T09:28:58Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.7rc0",
+     "refs": [
+      2683,
+      5397,
+      7993,
+      11112,
+      4486,
+      11105,
+      11106,
+      11107,
+      11114
+     ]
+    },
+    {
+     "tag_name": "v3.12.6",
+     "name": "3.12.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-31T05:53:17Z",
+     "created_at": "2025-05-31T05:16:41Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.6",
+     "refs": [
+      11100
+     ]
+    },
+    {
+     "tag_name": "v3.12.5",
+     "name": "3.12.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-31T04:05:45Z",
+     "created_at": "2025-05-31T03:28:02Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.5",
+     "refs": [
+      11091,
+      11094,
+      11085,
+      11088
+     ]
+    },
+    {
+     "tag_name": "v3.12.4",
+     "name": "3.12.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-29T01:32:30Z",
+     "created_at": "2025-05-29T00:55:22Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.4",
+     "refs": [
+      1925,
+      11074
+     ]
+    },
+    {
+     "tag_name": "v3.12.3",
+     "name": "3.12.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-28T23:01:17Z",
+     "created_at": "2025-05-28T22:20:28Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.3",
+     "refs": [
+      11052,
+      11054
+     ]
+    },
+    {
+     "tag_name": "v3.12.2",
+     "name": "3.12.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-26T23:59:39Z",
+     "created_at": "2025-05-26T23:21:43Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.2",
+     "refs": [
+      11035
+     ]
+    },
+    {
+     "tag_name": "v3.12.1",
+     "name": "3.12.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-26T16:19:24Z",
+     "created_at": "2025-05-26T15:46:21Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.1",
+     "refs": [
+      5530,
+      5577,
+      9201,
+      11017
+     ]
+    },
+    {
+     "tag_name": "v3.12.1rc0",
+     "name": "3.12.1rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-26T15:23:01Z",
+     "created_at": "2025-05-26T14:47:39Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.1rc0",
+     "refs": [
+      5530,
+      5577,
+      9201,
+      11017
+     ]
+    },
+    {
+     "tag_name": "v3.12.0",
+     "name": "3.12.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-24T22:28:46Z",
+     "created_at": "2025-05-24T21:54:12Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0",
+     "refs": [
+      6009,
+      10988,
+      10119,
+      10325,
+      10915,
+      10941,
+      10943,
+      10851,
+      10951,
+      2213,
+      10725,
+      9732,
+      10902,
+      10945,
+      10952,
+      10959,
+      10968,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10961,
+      10962,
+      10797,
+      10847,
+      10923,
+      10946,
+      10972,
+      10991,
+      2914,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0rc1",
+     "name": "3.12.0rc1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-24T19:41:43Z",
+     "created_at": "2025-05-24T17:53:06Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0rc1",
+     "refs": [
+      6009,
+      10988,
+      10119,
+      10325,
+      10915,
+      10941,
+      10943,
+      10851,
+      10951,
+      2213,
+      10725,
+      9732,
+      10902,
+      10945,
+      10952,
+      10959,
+      10968,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10961,
+      10962,
+      10797,
+      10847,
+      10923,
+      10946,
+      10972,
+      10991,
+      2914,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0rc0",
+     "name": "3.12.0rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-24T00:10:36Z",
+     "created_at": "2025-05-23T23:33:06Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0rc0",
+     "refs": [
+      6009,
+      10988,
+      10119,
+      10325,
+      10915,
+      10941,
+      10943,
+      10851,
+      10951,
+      2213,
+      10725,
+      9732,
+      10902,
+      10945,
+      10952,
+      10959,
+      10968,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10961,
+      10962,
+      10797,
+      10847,
+      10923,
+      10946,
+      10972,
+      2914,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0b3",
+     "name": "3.12.0b3",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-22T23:40:57Z",
+     "created_at": "2025-05-22T23:06:37Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0b3",
+     "refs": [
+      10119,
+      10325,
+      10915,
+      10941,
+      10943,
+      10851,
+      10951,
+      2213,
+      10725,
+      9732,
+      10902,
+      10952,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10797,
+      10847,
+      10923,
+      10946,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0b2",
+     "name": "3.12.0b2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-22T20:49:19Z",
+     "created_at": "2025-05-22T20:13:50Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0b2",
+     "refs": [
+      10119,
+      10325,
+      10915,
+      10941,
+      10943,
+      10851,
+      2213,
+      10725,
+      9732,
+      10902,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10797,
+      10847,
+      10923,
+      10946,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0b1",
+     "name": "3.12.0b1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-22T18:44:19Z",
+     "created_at": "2025-05-22T17:48:44Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0b1",
+     "refs": [
+      10119,
+      10325,
+      10915,
+      10851,
+      2213,
+      10725,
+      9732,
+      10902,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10797,
+      10847,
+      10923,
+      10662,
+      10759,
+      10823,
+      10877,
+      9705,
+      10761,
+      10922,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.12.0b0",
+     "name": "3.12.0b0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2025-05-20T23:24:33Z",
+     "created_at": "2025-05-20T22:02:03Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.12.0b0",
+     "refs": [
+      10119,
+      10851,
+      2213,
+      10725,
+      9732,
+      10902,
+      9798,
+      10074,
+      10120,
+      10433,
+      10474,
+      10520,
+      10797,
+      10847,
+      10662,
+      10823,
+      10877,
+      9705,
+      10761,
+      9870,
+      10146
+     ]
+    },
+    {
+     "tag_name": "v3.11.18",
+     "name": "3.11.18",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-21T09:39:14Z",
+     "created_at": "2025-04-21T08:58:47Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.18",
+     "refs": [
+      7686,
+      10764
+     ]
+    },
+    {
+     "tag_name": "v3.11.17",
+     "name": "3.11.17",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-19T21:37:16Z",
+     "created_at": "2025-04-19T20:55:03Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.17",
+     "refs": [
+      10713,
+      10714,
+      10740,
+      10744
+     ]
+    },
+    {
+     "tag_name": "v3.11.16",
+     "name": "3.11.16",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-02T02:14:04Z",
+     "created_at": "2025-04-02T00:37:10Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.16",
+     "refs": [
+      10634,
+      10672
+     ]
+    },
+    {
+     "tag_name": "v3.11.15",
+     "name": "3.11.15",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-01T04:47:08Z",
+     "created_at": "2025-04-01T03:55:11Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.15",
+     "refs": [
+      10464,
+      10617,
+      10656,
+      10601,
+      10625
+     ]
+    },
+    {
+     "tag_name": "v3.11.14",
+     "name": "3.11.14",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-03-17T02:41:31Z",
+     "created_at": "2025-03-17T00:46:35Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.14",
+     "refs": [
+      10529,
+      10542,
+      10551,
+      10556,
+      10569,
+      10564,
+      10552
+     ]
+    },
+    {
+     "tag_name": "v3.11.13",
+     "name": "3.11.13",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-02-24T15:57:37Z",
+     "created_at": "2025-02-24T15:04:55Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.13",
+     "refs": [
+      10434,
+      10464,
+      10423,
+      10422
+     ]
+    },
+    {
+     "tag_name": "v3.11.12",
+     "name": "3.11.12",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-02-06T00:24:12Z",
+     "created_at": "2025-02-05T23:42:06Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.12",
+     "refs": [
+      10270,
+      10387,
+      10300,
+      10332,
+      10304,
+      10366,
+      10404,
+      10281,
+      10137
+     ]
+    },
+    {
+     "tag_name": "v3.11.11",
+     "name": "3.11.11",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-12-18T21:16:16Z",
+     "created_at": "2024-12-18T19:35:28Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.11",
+     "refs": [
+      10093,
+      10099,
+      10154,
+      10169,
+      10156,
+      10149
+     ]
+    },
+    {
+     "tag_name": "v3.11.10",
+     "name": "3.11.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-12-05T23:49:55Z",
+     "created_at": "2024-12-05T22:45:18Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.10",
+     "refs": [
+      10101,
+      10113,
+      10102,
+      10125
+     ]
+    },
+    {
+     "tag_name": "v3.11.9",
+     "name": "3.11.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-12-01T23:25:29Z",
+     "created_at": "2024-12-01T22:18:56Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.9",
+     "refs": [
+      10055,
+      10076,
+      10073
+     ]
+    },
+    {
+     "tag_name": "v3.11.8",
+     "name": "3.11.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-27T18:49:58Z",
+     "created_at": "2024-11-27T17:34:47Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.8",
+     "refs": [
+      10029,
+      10030,
+      10037,
+      10043,
+      10049,
+      10055
+     ]
+    },
+    {
+     "tag_name": "v3.11.7",
+     "name": "3.11.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-21T15:41:10Z",
+     "created_at": "2024-11-21T14:29:42Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.7",
+     "refs": [
+      10003,
+      10014
+     ]
+    },
+    {
+     "tag_name": "v3.11.6",
+     "name": "3.11.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-19T20:08:26Z",
+     "created_at": "2024-11-19T19:05:06Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.6",
+     "refs": [
+      9997
+     ]
+    },
+    {
+     "tag_name": "v3.11.5",
+     "name": "3.11.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-19T15:52:03Z",
+     "created_at": "2024-11-19T14:48:04Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.5",
+     "refs": [
+      9899,
+      9987
+     ]
+    },
+    {
+     "tag_name": "v3.11.4",
+     "name": "3.11.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-19T06:58:35Z",
+     "created_at": "2024-11-19T05:57:16Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.4",
+     "refs": [
+      9972,
+      9975,
+      9976,
+      9895
+     ]
+    },
+    {
+     "tag_name": "v3.11.3",
+     "name": "3.11.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-19T01:19:27Z",
+     "created_at": "2024-11-19T00:10:35Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.3",
+     "refs": [
+      9918,
+      9963,
+      9899
+     ]
+    },
+    {
+     "tag_name": "v3.11.2",
+     "name": "3.11.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-14T23:29:04Z",
+     "created_at": "2024-11-14T22:24:23Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.2",
+     "refs": [
+      9883
+     ]
+    },
+    {
+     "tag_name": "v3.11.1",
+     "name": "3.11.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-14T16:36:49Z",
+     "created_at": "2024-11-14T15:31:34Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.1",
+     "refs": [
+      9873
+     ]
+    },
+    {
+     "tag_name": "v3.11.0",
+     "name": "3.11.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-13T17:30:06Z",
+     "created_at": "2024-11-13T16:03:57Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9672,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9781,
+      9572,
+      9822,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9685,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9659,
+      9679,
+      9722,
+      9756,
+      9757,
+      9796,
+      9839
+     ]
+    },
+    {
+     "tag_name": "v3.11.0rc2",
+     "name": "3.11.0rc2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-13T02:55:31Z",
+     "created_at": "2024-11-13T01:52:36Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0rc2",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9506,
+      9670,
+      9671,
+      9672,
+      9686,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9781,
+      9572,
+      9822,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9685,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679,
+      9722,
+      9726,
+      9736,
+      9756,
+      9757,
+      9796,
+      9839
+     ]
+    },
+    {
+     "tag_name": "v3.10.11",
+     "name": "3.10.11",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-13T16:35:05Z",
+     "created_at": "2024-11-13T15:18:35Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.11",
+     "refs": [
+      9436,
+      9506,
+      9670,
+      9671,
+      9686,
+      9851,
+      9852,
+      9600,
+      9470,
+      9485,
+      9603,
+      9726,
+      9736
+     ]
+    },
+    {
+     "tag_name": "v3.10.11rc0",
+     "name": "3.10.11rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-13T02:36:54Z",
+     "created_at": "2024-11-13T01:31:02Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.11rc0",
+     "refs": [
+      9436,
+      9506,
+      9670,
+      9671,
+      9686,
+      9600,
+      9470,
+      9485,
+      9603,
+      9726,
+      9736
+     ]
+    },
+    {
+     "tag_name": "v3.11.0rc1",
+     "name": "3.11.0rc1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-11T03:34:13Z",
+     "created_at": "2024-11-11T02:20:11Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0rc1",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9506,
+      9670,
+      9671,
+      9672,
+      9686,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9781,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9685,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679,
+      9722,
+      9726,
+      9736,
+      9756,
+      9757
+     ]
+    },
+    {
+     "tag_name": "v3.11.0rc0",
+     "name": "3.11.0rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-10T12:55:53Z",
+     "created_at": "2024-11-10T11:44:12Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0rc0",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9506,
+      9670,
+      9671,
+      9672,
+      9686,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679,
+      9722,
+      9726,
+      9736,
+      9756,
+      9757
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b5",
+     "name": "3.11.0b5",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-10T02:15:14Z",
+     "created_at": "2024-11-10T01:18:04Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b5",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9506,
+      9670,
+      9671,
+      9672,
+      9686,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679,
+      9722,
+      9726,
+      9736,
+      9756,
+      9757
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b4",
+     "name": "3.11.0b4",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-08T00:42:19Z",
+     "created_at": "2024-11-07T23:35:43Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b4",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9506,
+      9670,
+      9671,
+      9672,
+      9686,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9692,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b3",
+     "name": "3.11.0b3",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-06T00:08:57Z",
+     "created_at": "2024-11-05T22:24:40Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b3",
+     "refs": [
+      6652,
+      6800,
+      8977,
+      9436,
+      9670,
+      9671,
+      9672,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603,
+      9659,
+      9679
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b2",
+     "name": "3.11.0b2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-03T20:24:22Z",
+     "created_at": "2024-11-03T19:01:54Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b2",
+     "refs": [
+      6652,
+      8977,
+      9436,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9636,
+      9649,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b1",
+     "name": "3.11.0b1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-11-02T20:30:25Z",
+     "created_at": "2024-11-02T18:34:44Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b1",
+     "refs": [
+      6652,
+      8977,
+      9436,
+      6257,
+      7941,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9530,
+      9543,
+      9554,
+      9556,
+      9558,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9600,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485,
+      9603
+     ]
+    },
+    {
+     "tag_name": "v3.11.0b0",
+     "name": "3.11.0b0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-10-29T00:47:29Z",
+     "created_at": "2024-10-28T23:34:50Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.11.0b0",
+     "refs": [
+      6652,
+      8977,
+      9436,
+      6257,
+      8612,
+      8956,
+      8966,
+      9466,
+      9207,
+      9335,
+      9348,
+      9543,
+      9554,
+      9556,
+      9558,
+      9572,
+      3945,
+      8797,
+      8909,
+      9079,
+      9305,
+      9574,
+      9344,
+      9365,
+      9394,
+      9542,
+      9552,
+      9359,
+      7731,
+      8920,
+      9033,
+      9141,
+      9285,
+      9407,
+      9470,
+      9485
+     ]
+    },
+    {
+     "tag_name": "v3.10.10",
+     "name": "3.10.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-10-10T21:50:37Z",
+     "created_at": "2024-10-10T20:44:13Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.10",
+     "refs": [
+      9451,
+      9455,
+      8455,
+      9454
+     ]
+    },
+    {
+     "tag_name": "v3.10.9",
+     "name": "3.10.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-10-04T18:31:18Z",
+     "created_at": "2024-10-04T16:28:37Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.9",
+     "refs": [
+      9368,
+      9397,
+      7342,
+      9342,
+      9406
+     ]
+    },
+    {
+     "tag_name": "v3.10.8",
+     "name": "3.10.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-09-28T21:40:01Z",
+     "created_at": "2024-09-28T20:08:18Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.8",
+     "refs": [
+      9326
+     ]
+    },
+    {
+     "tag_name": "v3.10.7",
+     "name": "3.10.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-09-27T22:23:04Z",
+     "created_at": "2024-09-27T19:48:59Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.7",
+     "refs": [
+      9309,
+      9171,
+      9301
+     ]
+    },
+    {
+     "tag_name": "v3.10.6",
+     "name": "3.10.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-09-24T20:03:11Z",
+     "created_at": "2024-09-24T18:41:18Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.6",
+     "refs": [
+      9137,
+      8875,
+      8967,
+      6732,
+      8898,
+      9267,
+      8998,
+      6485,
+      9108,
+      8992,
+      9140,
+      8823,
+      8876,
+      8858,
+      6494,
+      6807,
+      4650,
+      9032,
+      5343,
+      7167,
+      8768,
+      8845,
+      8878,
+      8908,
+      8990,
+      8929,
+      9018,
+      9029,
+      9030,
+      9052,
+      9063,
+      9160,
+      9167,
+      9239,
+      8564,
+      8748,
+      9200,
+      4414,
+      6764,
+      8968,
+      8991,
+      9004,
+      8847,
+      8947,
+      9031,
+      9054,
+      9068,
+      9095,
+      9158,
+      9170,
+      9168,
+      9169,
+      9172,
+      9174,
+      9175,
+      9241,
+      9173,
+      9203,
+      9204
+     ]
+    },
+    {
+     "tag_name": "v3.10.6rc2",
+     "name": "3.10.6rc2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-09-24T02:40:27Z",
+     "created_at": "2024-09-24T01:24:44Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.6rc2",
+     "refs": []
+    },
+    {
+     "tag_name": "v3.10.6rc1",
+     "name": "3.10.6rc1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-09-23T23:23:14Z",
+     "created_at": "2024-09-23T22:15:54Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.6rc1",
+     "refs": [
+      9267
+     ]
+    },
+    {
+     "tag_name": "v3.10.6rc0",
+     "name": "3.10.6rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-09-23T03:56:55Z",
+     "created_at": "2024-09-23T02:36:10Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.6rc0",
+     "refs": [
+      4650,
+      5343,
+      6485,
+      6494,
+      6732,
+      6807,
+      7167,
+      8768,
+      8823,
+      8845,
+      8858,
+      8875,
+      8876,
+      8878,
+      8898,
+      8908,
+      8929,
+      8967,
+      8990,
+      8992,
+      8998,
+      9018,
+      9029,
+      9030,
+      9032,
+      9052,
+      9063,
+      9108,
+      9137,
+      9140,
+      9160,
+      9167,
+      9239,
+      8564,
+      9200,
+      4414,
+      6764,
+      8968,
+      8991,
+      9004,
+      8847,
+      8947,
+      9031,
+      9054,
+      9068,
+      9095,
+      9158,
+      9170,
+      9168,
+      9169,
+      9172,
+      9174,
+      9175,
+      9241,
+      9173,
+      9203,
+      9204
+     ]
+    },
+    {
+     "tag_name": "v3.10.5",
+     "name": "3.10.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-19T20:07:21Z",
+     "created_at": "2024-08-19T18:56:24Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.5",
+     "refs": [
+      8742,
+      8736,
+      8747
+     ]
+    },
+    {
+     "tag_name": "v3.10.4",
+     "name": "3.10.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-17T20:08:54Z",
+     "created_at": "2024-08-17T16:45:53Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.4",
+     "refs": [
+      3867,
+      8680,
+      8685,
+      8720,
+      8700,
+      8661,
+      8681
+     ]
+    },
+    {
+     "tag_name": "v3.10.3",
+     "name": "3.10.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-10T18:19:43Z",
+     "created_at": "2024-08-10T17:08:37Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.3",
+     "refs": [
+      8653,
+      8672,
+      8660,
+      8661,
+      8662,
+      8667
+     ]
+    },
+    {
+     "tag_name": "v3.10.2",
+     "name": "3.10.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-08T18:27:31Z",
+     "created_at": "2024-08-08T17:24:30Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.2",
+     "refs": [
+      8565,
+      8597,
+      8611,
+      8632,
+      8641,
+      8652,
+      8636,
+      8551,
+      8608,
+      8634
+     ]
+    },
+    {
+     "tag_name": "v3.10.1",
+     "name": "3.10.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-04T22:33:08Z",
+     "created_at": "2024-08-04T21:18:31Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.1",
+     "refs": [
+      8540,
+      8566,
+      3372,
+      6378,
+      8555,
+      8583
+     ]
+    },
+    {
+     "tag_name": "v3.10.0",
+     "name": "3.10.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-07-30T20:48:56Z",
+     "created_at": "2024-07-30T19:25:02Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.0",
+     "refs": [
+      4462,
+      7784,
+      8182,
+      8270,
+      8444,
+      8507,
+      2492,
+      2507,
+      3315,
+      6722,
+      8481,
+      8482,
+      7297,
+      7583,
+      8535,
+      7801,
+      7954,
+      8062,
+      8495,
+      3958,
+      8403,
+      8088,
+      7829,
+      8346,
+      8364,
+      8463,
+      8491,
+      8498,
+      8501,
+      8510,
+      8522
+     ]
+    },
+    {
+     "tag_name": "v3.10.0rc0",
+     "name": "3.10.0rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-07-29T15:34:42Z",
+     "created_at": "2024-07-29T13:47:11Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.0rc0",
+     "refs": [
+      8182,
+      8495,
+      7583,
+      8535
+     ]
+    },
+    {
+     "tag_name": "v3.10.0b1",
+     "name": "3.10.0b1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-07-22T18:24:42Z",
+     "created_at": "2024-07-22T17:16:16Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.10.0b1",
+     "refs": [
+      4462,
+      7784,
+      8270,
+      8444,
+      8507,
+      2492,
+      2507,
+      3315,
+      6722,
+      8481,
+      8482,
+      7297,
+      7583,
+      7801,
+      7954,
+      8062,
+      3958,
+      8403,
+      8088,
+      7829,
+      8346,
+      8364,
+      8463,
+      8491,
+      8498,
+      8501,
+      8510,
+      8522
+     ]
+    },
+    {
+     "tag_name": "v3.9.5",
+     "name": "3.9.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-04-16T17:45:01Z",
+     "created_at": "2024-04-16T16:29:36Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.5",
+     "refs": [
+      8253,
+      8332,
+      8335
+     ]
+    },
+    {
+     "tag_name": "v3.9.4",
+     "name": "3.9.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-04-11T19:12:20Z",
+     "created_at": "2024-04-11T17:54:55Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.4",
+     "refs": [
+      8089,
+      8104,
+      8163,
+      7741,
+      8200,
+      7978,
+      8251,
+      8252,
+      8271,
+      8280,
+      8283,
+      8317,
+      8320,
+      8146,
+      8292,
+      8267,
+      8099,
+      8116,
+      8136,
+      8299
+     ]
+    },
+    {
+     "tag_name": "v3.9.4rc0",
+     "name": "3.9.4rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2024-02-16T13:38:04Z",
+     "created_at": "2024-02-16T12:21:37Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.4rc0",
+     "refs": [
+      8089,
+      8104,
+      8146,
+      8099,
+      8116,
+      8136,
+      8139
+     ]
+    },
+    {
+     "tag_name": "v3.9.3",
+     "name": "3.9.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-01-29T20:38:47Z",
+     "created_at": "2024-01-29T19:13:40Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.3",
+     "refs": [
+      8097,
+      8098,
+      3957
+     ]
+    },
+    {
+     "tag_name": "v3.9.2",
+     "name": "3.9.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-01-28T21:45:57Z",
+     "created_at": "2024-01-28T20:38:45Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.2",
+     "refs": [
+      7978,
+      8012,
+      8014,
+      8021,
+      8074,
+      8079,
+      7698,
+      7995,
+      8067,
+      8066,
+      7916,
+      3551
+     ]
+    },
+    {
+     "tag_name": "v3.9.1",
+     "name": "3.9.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-11-26T17:50:58Z",
+     "created_at": "2023-11-26T16:34:43Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.1",
+     "refs": [
+      7848,
+      7865,
+      7869,
+      7879,
+      7895
+     ]
+    },
+    {
+     "tag_name": "v3.9.0",
+     "name": "3.9.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-11-18T02:47:44Z",
+     "created_at": "2023-11-18T01:42:23Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.0",
+     "refs": [
+      5864,
+      7188,
+      7056,
+      2304,
+      3751,
+      3892,
+      5219,
+      5704,
+      5898,
+      6594,
+      6839,
+      7819,
+      7821,
+      7824,
+      7114,
+      7131,
+      7240,
+      7365,
+      7502,
+      7611,
+      7078,
+      7689,
+      3636,
+      5854,
+      6701,
+      6916,
+      7014,
+      7025,
+      7044,
+      7149,
+      7259,
+      7302,
+      7616,
+      7785,
+      7700,
+      7712,
+      7715,
+      7719,
+      7755,
+      7756,
+      7764,
+      7776,
+      7306,
+      6533,
+      7835,
+      7797,
+      5836,
+      6647,
+      6700,
+      6907,
+      7283,
+      7325,
+      7334,
+      7733,
+      7718,
+      6378,
+      7336,
+      7281,
+      3690,
+      6316,
+      6591,
+      6903,
+      7335
+     ]
+    },
+    {
+     "tag_name": "v3.9.0rc0",
+     "name": "3.9.0rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-11-14T16:45:38Z",
+     "created_at": "2023-11-14T15:07:57Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.0rc0",
+     "refs": [
+      7819,
+      7821,
+      7824,
+      7815,
+      6533,
+      7835,
+      7797
+     ]
+    },
+    {
+     "tag_name": "v3.9.0b1",
+     "name": "3.9.0b1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-11-06T13:32:09Z",
+     "created_at": "2023-11-03T15:20:09Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.0b1",
+     "refs": [
+      7078,
+      7689,
+      7718,
+      7306,
+      7677,
+      7700,
+      7712,
+      7715,
+      7719,
+      7755,
+      7756,
+      7764,
+      7776,
+      7785,
+      7733
+     ]
+    },
+    {
+     "tag_name": "v3.9.0b0",
+     "name": "3.9.0b0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-10-07T21:39:39Z",
+     "created_at": "2023-10-07T19:49:25Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.9.0b0",
+     "refs": [
+      5864,
+      7188,
+      7056,
+      2304,
+      3751,
+      3892,
+      5219,
+      5704,
+      5898,
+      6594,
+      6839,
+      7114,
+      7131,
+      7240,
+      7365,
+      7502,
+      7611,
+      3636,
+      5854,
+      6701,
+      6916,
+      7014,
+      7025,
+      7044,
+      7149,
+      7259,
+      7302,
+      7616,
+      5836,
+      6647,
+      6700,
+      6907,
+      7283,
+      7325,
+      7334,
+      6378,
+      7336,
+      7281,
+      3690,
+      6316,
+      6591,
+      6903,
+      7335
+     ]
+    },
+    {
+     "tag_name": "v3.8.6",
+     "name": "3.8.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-10-07T14:26:10Z",
+     "created_at": "2023-10-07T12:42:01Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.6",
+     "refs": [
+      7647,
+      7663,
+      7561,
+      7490,
+      7237,
+      7468,
+      7518,
+      7577,
+      7651
+     ]
+    },
+    {
+     "tag_name": "v3.8.5",
+     "name": "3.8.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-07-19T17:03:01Z",
+     "created_at": "2023-07-19T14:33:40Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.5",
+     "refs": [
+      7346,
+      7366,
+      3355
+     ]
+    },
+    {
+     "tag_name": "v3.8.4",
+     "name": "3.8.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-02-12T19:09:07Z",
+     "created_at": "2023-02-12T17:20:55Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.4",
+     "refs": [
+      6638,
+      7180
+     ]
+    },
+    {
+     "tag_name": "v3.8.3",
+     "name": "3.8.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2022-09-21T14:42:39Z",
+     "created_at": "2022-09-21T12:40:24Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.3",
+     "refs": [
+      6950,
+      4663,
+      6227,
+      6396,
+      6401,
+      6719,
+      6889,
+      6917,
+      6923,
+      4137,
+      4046,
+      6663,
+      6369,
+      6399,
+      6550,
+      6708,
+      6757,
+      6857,
+      6872
+     ]
+    },
+    {
+     "tag_name": "v3.8.2",
+     "name": "3.8.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2022-09-21T00:36:43Z",
+     "created_at": "2022-09-20T22:42:13Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.2",
+     "refs": [
+      4663,
+      6227,
+      6396,
+      6401,
+      6719,
+      6889,
+      6917,
+      6923,
+      4137,
+      4046,
+      6663,
+      6369,
+      6399,
+      6550,
+      6708,
+      6757,
+      6857,
+      6872
+     ]
+    },
+    {
+     "tag_name": "v3.8.1",
+     "name": "v3.8.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2021-11-14T21:25:48Z",
+     "created_at": "2021-11-14T19:50:38Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.1",
+     "refs": [
+      5901,
+      6189,
+      6195,
+      6201,
+      6305,
+      6240,
+      6274,
+      6276,
+      6278,
+      6205
+     ]
+    },
+    {
+     "tag_name": "v3.8.0b0",
+     "name": "v3.8.0b0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2021-10-31T20:05:48Z",
+     "created_at": "2021-10-31T18:34:01Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.0b0",
+     "refs": [
+      2988,
+      3561,
+      3803,
+      3828,
+      3853,
+      4054,
+      4594,
+      4686,
+      4700,
+      4818,
+      4942,
+      5094,
+      5105,
+      5267,
+      5275,
+      5293,
+      5571,
+      5572,
+      5585,
+      5844,
+      5909,
+      5927,
+      5930,
+      5957,
+      5992,
+      6013,
+      6079,
+      6139,
+      2934,
+      3450,
+      4012,
+      4431,
+      4748,
+      4799,
+      4984,
+      5106,
+      5107,
+      5192,
+      5233,
+      5250,
+      5259,
+      5329,
+      5380,
+      5392,
+      5403,
+      5432,
+      5466,
+      5494,
+      5527,
+      5606,
+      5657,
+      5727,
+      5840,
+      5853,
+      5868,
+      5877,
+      5901,
+      5905,
+      5925,
+      6130,
+      6182,
+      5326,
+      5725,
+      5850,
+      3927,
+      4247,
+      5389,
+      5457,
+      5486,
+      5515,
+      5625,
+      5635,
+      5648,
+      5890,
+      5914,
+      5932,
+      6002,
+      6045,
+      6131,
+      6156,
+      6165,
+      6166,
+      5366
+     ]
+    },
+    {
+     "tag_name": "v3.8.0",
+     "name": "v3.8.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2021-10-31T21:43:38Z",
+     "created_at": "2021-10-31T20:11:06Z",
+     "html_url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.8.0",
+     "refs": [
+      2988,
+      3561,
+      3803,
+      3828,
+      3853,
+      4054,
+      4594,
+      4686,
+      4700,
+      4818,
+      4942,
+      5094,
+      5105,
+      5267,
+      5275,
+      5293,
+      5571,
+      5572,
+      5585,
+      5844,
+      5909,
+      5927,
+      5930,
+      5957,
+      5992,
+      6013,
+      6079,
+      6139,
+      2934,
+      3450,
+      4012,
+      4431,
+      4648,
+      4748,
+      4799,
+      4984,
+      5106,
+      5107,
+      5192,
+      5233,
+      5250,
+      5259,
+      5329,
+      5380,
+      5392,
+      5403,
+      5432,
+      5466,
+      5494,
+      5527,
+      5554,
+      5606,
+      5657,
+      5727,
+      5840,
+      5853,
+      5868,
+      5877,
+      5901,
+      5905,
+      5925,
+      6130,
+      6182,
+      5326,
+      5725,
+      5850,
+      3927,
+      4247,
+      5389,
+      5457,
+      5486,
+      5515,
+      5625,
+      5635,
+      5648,
+      5890,
+      5914,
+      5932,
+      6002,
+      6045,
+      6131,
+      6156,
+      6165,
+      6166,
+      5366
+     ]
+    }
+   ]
+  },
+  "https://api.github.com/repos/aio-libs/aiohttp/compare/v3.14.4...e11d2836203a21bec59095498e578d37801027e7": {
+   "status": 200,
+   "json": {
+    "status": "diverged",
+    "ahead_by": 3947,
+    "behind_by": 91
+   }
+  },
+  "https://registry.npmjs.org/aiohttp/latest": {
+   "status": 404,
+   "json": null
+  },
+  "https://pypi.org/pypi/aiohttp/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "aiohttp",
+     "version": "3.14.5",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": null,
+     "project_url": "https://pypi.org/project/aiohttp/",
+     "project_urls": {
+      "CI: GitHub Actions": "https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI",
+      "Chat: Matrix": "https://matrix.to/#/#aio-libs:matrix.org",
+      "Chat: Matrix Space": "https://matrix.to/#/#aio-libs-space:matrix.org",
+      "Coverage: codecov": "https://codecov.io/github/aio-libs/aiohttp",
+      "Docs: Changelog": "https://docs.aiohttp.org/en/stable/changes.html",
+      "Docs: RTD": "https://docs.aiohttp.org",
+      "GitHub: issues": "https://github.com/aio-libs/aiohttp/issues",
+      "GitHub: repo": "https://github.com/aio-libs/aiohttp",
+      "Homepage": "https://github.com/aio-libs/aiohttp"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:07.668168Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:09.853935Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:11.500821Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:13.143467Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:15.091912Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:17.224027Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:19.244774Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:21.190069Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:22.982407Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:25.032107Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:27.078607Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:29.315139Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:31.161812Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:33.329793Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:35.384353Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:37.061819Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:38.700498Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:40.525336Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:42.195062Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:43.677416Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:45.592882Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:47.294310Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:49.472960Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:51.296672Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:53.191515Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:55.609499Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T00:59:57.611389Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:00.605334Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:02.699951Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:04.851553Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:06.978039Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:08.868012Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:11.035512Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:12.933052Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:14.743376Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:16.961050Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:18.901711Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:20.854136Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:22.659780Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:24.638646Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:26.838835Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:28.740080Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:30.623208Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:32.548067Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:34.471498Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:36.581160Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:38.478062Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:40.527769Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:42.686514Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:44.710323Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:46.629140Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:48.468127Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:50.272462Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:52.321214Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:54.300331Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:56.442061Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:00:58.345348Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:00.211496Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:02.060680Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:04.010318Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:06.035818Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:07.817293Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:09.834338Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:12.045386Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:14.090440Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:16.344276Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:18.653172Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:20.904372Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:22.918639Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:25.278203Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:27.316299Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:29.390881Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:31.634424Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:33.715477Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:35.677676Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:37.574190Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:39.477860Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:41.354307Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:43.719067Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:46.154094Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:48.477595Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:50.474203Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:52.665173Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:54.650366Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:56.547287Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:01:59.258380Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:01.417574Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:03.697360Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:06.046876Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:08.384126Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:10.903455Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:13.150495Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:15.295837Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:17.930712Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:20.666513Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:23.011165Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:25.278367Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:34.443012Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:36.644497Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:38.757564Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:41.169780Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:43.563091Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:46.185054Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:48.812125Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:51.293007Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:53.533919Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:55.888197Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:58.467680Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:00.883160Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:03.206345Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:05.829938Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:08.196827Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:10.481133Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:12.716784Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:15.080848Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:27.579157Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:29.685494Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:02:32.163697Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:17.483815Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:19.710328Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:22.193409Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:24.435508Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:26.698883Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:29.481708Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:32.020195Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:34.469946Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:36.899267Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:39.334663Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:42.172110Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:44.646404Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:47.304879Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:50.121563Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:52.959848Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:55.641710Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:03:58.180836Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:00.800011Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:03.892891Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:06.922373Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:17.154986Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:19.702353Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:22.235977Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:24.821715Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:27.456320Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:30.276346Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:33.022685Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:35.940985Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:38.733028Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:41.660741Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:44.660193Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:47.505740Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:50.287743Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:53.213938Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:55.958618Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:58.978652Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:05:02.230387Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:05:05.362092Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:09.626727Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:12.277504Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:04:14.667902Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:05:08.523223Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-11T01:05:12.408664Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  },
+  "https://pypi.org/pypi/aiohttp/3.14.4/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "aiohttp",
+     "version": "3.14.4",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": null,
+     "project_url": "https://pypi.org/project/aiohttp/",
+     "project_urls": {
+      "CI: GitHub Actions": "https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI",
+      "Chat: Matrix": "https://matrix.to/#/#aio-libs:matrix.org",
+      "Chat: Matrix Space": "https://matrix.to/#/#aio-libs-space:matrix.org",
+      "Coverage: codecov": "https://codecov.io/github/aio-libs/aiohttp",
+      "Docs: Changelog": "https://docs.aiohttp.org/en/stable/changes.html",
+      "Docs: RTD": "https://docs.aiohttp.org",
+      "GitHub: issues": "https://github.com/aio-libs/aiohttp/issues",
+      "GitHub: repo": "https://github.com/aio-libs/aiohttp",
+      "Homepage": "https://github.com/aio-libs/aiohttp"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:45.079081Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:47.497811Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:49.099627Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:50.728889Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:52.481501Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:54.078195Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:55.626863Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:57.342994Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:37:58.831912Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:00.611359Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:02.272915Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:03.831869Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:05.631250Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:07.578788Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:10.003113Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:11.795279Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:13.309717Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:14.825052Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:16.373023Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:18.740036Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:20.385299Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:22.218529Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:24.016427Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:26.022931Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:28.112092Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:30.046019Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:31.800731Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:33.791474Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:35.614679Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:37.322489Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:39.214234Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:40.927714Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:43.184156Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:44.978329Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:47.036559Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:49.006690Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:50.690831Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:52.525061Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:54.629023Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:56.439727Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:38:58.536526Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:00.376674Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:02.540940Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:04.638884Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:06.671516Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:08.523652Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:10.305505Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:12.411342Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:14.446276Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:16.354096Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:18.299241Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:20.206584Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:22.706665Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:24.482359Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:26.322949Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:28.104148Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:30.419554Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:32.344545Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:34.265949Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:36.061783Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:38.109303Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:40.193162Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:42.182009Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:44.195024Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:46.199083Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:48.221698Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:50.304364Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:52.385361Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:54.391459Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:56.466843Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:39:58.585553Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:00.698337Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:02.943300Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:04.989953Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:07.402001Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:09.490794Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:11.526656Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:14.109055Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:16.231616Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:18.879761Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:21.296331Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:23.548390Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:25.842856Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:28.523368Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:30.613674Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:33.062560Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:35.266242Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:37.527359Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:39.815219Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:42.359078Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:44.569678Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:47.818944Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:50.401627Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:52.625962Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:54.862684Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:40:57.656754Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:00.123725Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:09.514359Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:11.685494Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:13.836680Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:16.098291Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:18.478156Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:20.874205Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:23.181952Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:25.776620Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:28.095601Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:30.499170Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:33.009155Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:35.506090Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:38.284173Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:40.888552Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:43.620443Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:46.321507Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:48.849756Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:51.358291Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:02.686859Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:04.980648Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:07.366909Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:53.761906Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:56.183364Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:41:58.624753Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:00.960373Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:03.324097Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:05.713766Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:08.093359Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:10.766445Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:13.194704Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:15.704990Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:18.241501Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:20.728928Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:23.518974Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:26.471688Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:29.169573Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:31.786075Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:34.340692Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:37.047084Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:39.674036Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:42.528588Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:53.425723Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:56.416428Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:59.048385Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:01.781177Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:04.492173Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:07.353803Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:10.141769Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:12.848561Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:15.562772Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:18.884568Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:21.661234Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:24.544623Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:27.467674Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:30.320944Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:33.364796Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:36.212096Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:39.362513Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:42.150068Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:45.223797Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:47.717795Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:42:50.615131Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:44.905732Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-10-05T17:43:48.309643Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  }
+ }
+}

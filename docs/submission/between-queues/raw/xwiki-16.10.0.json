@@ -1,0 +1,1229 @@
+{
+ "id": "xwiki",
+ "project": "XWIKI",
+ "release": "16.10.0",
+ "asOf": "2025-02-11T17:00:00Z",
+ "read": "2026-12-09",
+ "filter": {
+  "id": "16837",
+  "name": "Issues fixed in XWiki 16.10.0",
+  "jql": "resolution = Fixed AND component != \"Development Issues only\" AND project in (XCOMMONS, XRENDERING, XWIKI) AND fixVersion in (16.10.0, 16.10.0-rc-1)",
+  "url": "https://jira.xwiki.org/rest/api/2/filter/16837"
+ },
+ "dashboard": "https://jira.xwiki.org/secure/Dashboard.jspa?selectPageId=15815",
+ "thread": "https://forum.xwiki.org/t/issues-fixed-with-no-component-arent-counted-or-listed-in-release-dashboards/16442",
+ "from": "2015-09-29",
+ "to": "2024-11-27",
+ "counts": {
+  "tickets": 90,
+  "counted": 65,
+  "developersOnly": 22,
+  "missing": 3,
+  "hiddenAtCut": 4
+ },
+ "missing": [
+  "XWIKI-22484",
+  "XWIKI-22627",
+  "XWIKI-22649"
+ ],
+ "hiddenAtCut": [
+  "XWIKI-22640",
+  "XWIKI-22630",
+  "XWIKI-22603",
+  "XWIKI-22490"
+ ],
+ "tickets": [
+  {
+   "key": "XCOMMONS-2387",
+   "created": "2022-03-25",
+   "type": "Bug",
+   "summary": "Exception when saving status because file path too long",
+   "components": [
+    "Job"
+   ],
+   "componentsNow": [
+    "Job"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3095",
+   "created": "2024-07-25",
+   "type": "Task",
+   "summary": "Upgrade to JAXB tools 2.0.14",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3102",
+   "created": "2024-07-26",
+   "type": "Improvement",
+   "summary": "Increase the XAR format version to 1.6 for required rights support",
+   "components": [
+    "Filter"
+   ],
+   "componentsNow": [
+    "Filter"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3157",
+   "created": "2024-09-26",
+   "type": "Task",
+   "summary": "Upgrade to Velocity 2.4.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3176",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to bytebuddy 1.15.10",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3177",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Woodstox 7.1.0",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3178",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Wiremock 3.9.2",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3179",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": " Upgrade to httpcore 5.3.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3180",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Exec Maven Plugin 3.5.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3181",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Maven Site Plugin 3.21.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3182",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Maven Project Info Reports Plugin 3.8.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3183",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Maven Invoker Plugin 3.8.1",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3184",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Junit 5.11.3",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3185",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Error Prone annotations 2.35.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3186",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Mockito 5.14.2",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3187",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Checker Qual 3.48.2",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3188",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Bouncy Castle 1.79",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3189",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Jackson 2.18.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3190",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Maven Archetype Plugin 3.3.1",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3191",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Checkstyle 10.20.1",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3192",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Maven Checkstyle plugin 3.6.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3193",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Maven Archiver 3.6.3",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3194",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Maven Dependency plugin 3.8.1",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3195",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to ICU4J 76.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3196",
+   "created": "2024-11-04",
+   "type": "Task",
+   "summary": "Upgrade to Maven Surefire and Failsafe plugins 3.5.2",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3197",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "summary": "LocalExtensionStorage removeExtension doesn't remove extension folder even if empty",
+   "components": [
+    "Extension",
+    "Repository"
+   ],
+   "componentsNow": [
+    "Extension",
+    "Repository"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3198",
+   "created": "2024-11-08",
+   "type": "Task",
+   "summary": "Upgrade to Groovy 4.0.24",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3199",
+   "created": "2024-11-08",
+   "type": "Task",
+   "summary": "Upgrade to XStream 1.4.21",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3200",
+   "created": "2024-11-12",
+   "type": "Task",
+   "summary": "Upgrade to Sonar Maven plugin 5.0.0.4389",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XCOMMONS-3201",
+   "created": "2024-11-14",
+   "type": "Bug",
+   "summary": "@RunWith-based junit 4 tests are not executed anymore ",
+   "components": [
+    "Development Issues only - Test"
+   ],
+   "componentsNow": [
+    "Development Issues only - Test"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XRENDERING-759",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "summary": "getDefaultCategory() call does not work on recent macros which directly implement the interface",
+   "components": [
+    "Macro"
+   ],
+   "componentsNow": [
+    "Macro"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-12629",
+   "created": "2015-09-29",
+   "type": "Bug",
+   "summary": "Page Right is shown when administering inexistent WebHome page",
+   "components": [
+    "Flamingo Skin"
+   ],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-12987",
+   "created": "2016-01-12",
+   "type": "Bug",
+   "summary": "Relative links are made absolute or even broken after moving a page",
+   "components": [
+    "Old Core",
+    "Refactoring"
+   ],
+   "componentsNow": [
+    "Old Core",
+    "Refactoring"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-14073",
+   "created": "2017-03-08",
+   "type": "Bug",
+   "summary": "Hide the Copy action when the wiki is in readonly mode",
+   "components": [
+    "Flamingo Skin",
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Flamingo Skin",
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-20907",
+   "created": "2023-05-10",
+   "type": "Improvement",
+   "summary": "Introduce the notion of required rights",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21115",
+   "created": "2023-07-05",
+   "type": "Bug",
+   "summary": "@breadcrumb-color doesn't apply to links in the Breadcrumb",
+   "components": [
+    "Flamingo Skin"
+   ],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21116",
+   "created": "2023-07-05",
+   "type": "Bug",
+   "summary": "@dropdown-link-color doesn't apply to breadcrumb's dropdown links",
+   "components": [
+    "Flamingo Skin"
+   ],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21387",
+   "created": "2023-10-02",
+   "type": "Bug",
+   "summary": "The syntax highlighting done by the Code Macro lacks contrast",
+   "components": [
+    "Rendering - Code Macro"
+   ],
+   "componentsNow": [
+    "Rendering - Code Macro"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21631",
+   "created": "2016-02-23",
+   "type": "Bug",
+   "summary": "Tour generates a bottom scroll-bar, when items are created near the margins",
+   "components": [
+    "Tour"
+   ],
+   "componentsNow": [
+    "Tour"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21729",
+   "created": "2023-12-22",
+   "type": "Bug",
+   "summary": "Bad interaction between quick search and the drawer",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21770",
+   "created": "2024-01-09",
+   "type": "Bug",
+   "summary": "Mention administration radio buttons are not aligned",
+   "components": [
+    "Administration",
+    "Mentions"
+   ],
+   "componentsNow": [
+    "Administration",
+    "Mentions"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-21833",
+   "created": "2024-01-26",
+   "type": "Improvement",
+   "summary": "Improve the button for editing the user avatar",
+   "components": [
+    "User - User Profile"
+   ],
+   "componentsNow": [
+    "User - User Profile"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22070",
+   "created": "2024-04-11",
+   "type": "Improvement",
+   "summary": "The Navigation Panel order should be used for the PDF Export",
+   "components": [
+    "Export - PDF"
+   ],
+   "componentsNow": [
+    "Export - PDF"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22121",
+   "created": "2024-04-24",
+   "type": "Improvement",
+   "summary": "Improve the registration experience",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22170",
+   "created": "2024-05-16",
+   "type": "Bug",
+   "summary": "Element order in the right side menu should be changed to fit reading order",
+   "components": [
+    "Flamingo Skin"
+   ],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22205",
+   "created": "2024-05-31",
+   "type": "Bug",
+   "summary": "Underline inline link in CSRF confirmation Panel",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22293",
+   "created": "2024-06-21",
+   "type": "Bug",
+   "summary": "HTML error and non-rendered Velocity in export modal",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22484",
+   "created": "2024-09-05",
+   "type": "Bug",
+   "summary": "The alternative for the home link on the logo does not mean anything",
+   "components": [],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": [
+    {
+     "at": "2025-02-11T17:11:35Z",
+     "from": null,
+     "to": "Flamingo Skin"
+    }
+   ]
+  },
+  {
+   "key": "XWIKI-22510",
+   "created": "2024-09-17",
+   "type": "Bug",
+   "summary": "XWikiDocument#isFromCache is not reliable",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22523",
+   "created": "2024-09-22",
+   "type": "Bug",
+   "summary": "Hitting the Enter key in fields on XWiki pages opens the hamburger content menu",
+   "components": [
+    "Flavor"
+   ],
+   "componentsNow": [
+    "Flavor"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22537",
+   "created": "2024-09-30",
+   "type": "Bug",
+   "summary": "QuickActionsIT#icon is flickering",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22577",
+   "created": "2024-10-15",
+   "type": "Bug",
+   "summary": "Cloning documents with many XObjects and high object numbers is slow",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22589",
+   "created": "2024-10-22",
+   "type": "Bug",
+   "summary": "User set as active with a wrong Event stream guest user when email verifications is enabled",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22590",
+   "created": "2024-10-22",
+   "type": "Bug",
+   "summary": "Links in message boxes lack contrast",
+   "components": [
+    "Flamingo Skin"
+   ],
+   "componentsNow": [
+    "Flamingo Skin"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22592",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Testcontainers 1.20.3",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22594",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Propose UI to better differentiate the header and menu",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22597",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Calcite 1.38.0",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22598",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to JNR POSIX 3.1.20",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22599",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to JNR FFI 2.2.17",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22600",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to Download Plugin for Maven 1.11.2",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22601",
+   "created": "2024-10-23",
+   "type": "Task",
+   "summary": "Upgrade to MySQL connector 9.1.0",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22605",
+   "created": "2024-10-24",
+   "type": "Bug",
+   "summary": "Solr re-indexes many documents after restarting on PostgreSQL",
+   "components": [
+    "Search - Solr"
+   ],
+   "componentsNow": [
+    "Search - Solr"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22608",
+   "created": "2024-10-24",
+   "type": "Bug",
+   "summary": "Missing translations keys for core.users.email_checked/email_unchecked.saveComment",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22615",
+   "created": "2024-10-29",
+   "type": "Bug",
+   "summary": "BaseElement#toXMLString does not take into account the \"format\" parameter",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22618",
+   "created": "2024-10-30",
+   "type": "Bug",
+   "summary": "The REST API search query endpoint returns invalid page URLs for nested pages",
+   "components": [
+    "REST"
+   ],
+   "componentsNow": [
+    "REST"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22620",
+   "created": "2024-10-30",
+   "type": "Bug",
+   "summary": "An embedded Solr search core created in 16.6.0 or 16.7.0 won't work anymore in 16.8.0+",
+   "components": [
+    "Search - Solr"
+   ],
+   "componentsNow": [
+    "Search - Solr"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22622",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Zookeeper 3.9.3",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22623",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to Selenium 4.26.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22624",
+   "created": "2024-10-30",
+   "type": "Task",
+   "summary": "Upgrade to MariaDB connector 3.5.0",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22625",
+   "created": "2024-10-31",
+   "type": "Bug",
+   "summary": "TestUtils#getURL doesn't take the wiki into account",
+   "components": [
+    "Test Framework"
+   ],
+   "componentsNow": [
+    "Test Framework"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22627",
+   "created": "2024-11-01",
+   "type": "Bug",
+   "summary": "Pinned Pages are lost on space move",
+   "components": [],
+   "componentsNow": [
+    "Index"
+   ],
+   "componentChangesAfterCut": [
+    {
+     "at": "2025-02-11T17:11:50Z",
+     "from": null,
+     "to": "Index"
+    }
+   ]
+  },
+  {
+   "key": "XWIKI-22629",
+   "created": "2024-11-04",
+   "type": "Task",
+   "summary": "Upgrade to HSQLDB 2.7.4",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22633",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "summary": "Documents with translations are re-indexed on start of XWiki with Oracle database",
+   "components": [
+    "Search - Solr"
+   ],
+   "componentsNow": [
+    "Search - Solr"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22635",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "summary": "On restart, documents to re-index aren't correctly computed",
+   "components": [
+    "Search - Solr"
+   ],
+   "componentsNow": [
+    "Search - Solr"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22636",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "summary": "The navigation panel information box icon is smaller than expected",
+   "components": [
+    "Rendering - Box Macro"
+   ],
+   "componentsNow": [
+    "Rendering - Box Macro"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22637",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "summary": "The page suggest doesn't search in the page title of untranslated pages with Oracle database",
+   "components": [
+    "Old Core"
+   ],
+   "componentsNow": [
+    "Old Core"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22638",
+   "created": "2024-11-06",
+   "type": "Task",
+   "summary": "Upgrade to Liquibase 4.30.0",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22639",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "summary": "WikiPages REST endpoint always query main wiki in path based instances",
+   "components": [
+    "REST"
+   ],
+   "componentsNow": [
+    "REST"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22646",
+   "created": "2024-11-08",
+   "type": "Task",
+   "summary": "Upgrade the standalone packaging to Jetty 12.0.15",
+   "components": [
+    "Jetty resources (Tool)"
+   ],
+   "componentsNow": [
+    "Jetty resources (Tool)"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22649",
+   "created": "2024-11-08",
+   "type": "Bug",
+   "summary": "Error while rendering template [htmlheader.vm] when clicking on 'Forgot your username' and 'Forgot your password' making the templates unreachable",
+   "components": [],
+   "componentsNow": [
+    "Distribution"
+   ],
+   "componentChangesAfterCut": [
+    {
+     "at": "2025-02-11T17:09:20Z",
+     "from": null,
+     "to": "Distribution"
+    }
+   ]
+  },
+  {
+   "key": "XWIKI-22651",
+   "created": "2024-11-12",
+   "type": "Task",
+   "summary": "Upgrade to aXe Selenium Integration 4.10.1",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22652",
+   "created": "2024-11-12",
+   "type": "Task",
+   "summary": "Upgrade to Netty 4.1.115.Final",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22659",
+   "created": "2024-11-14",
+   "type": "Bug",
+   "summary": "createinline template error when clicking on a link to missing top level page",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22662",
+   "created": "2024-11-16",
+   "type": "Bug",
+   "summary": "Impossible to access any editor if the content contains a call to a macro named \"default\"",
+   "components": [
+    "Security - Required Rights"
+   ],
+   "componentsNow": [
+    "Security - Required Rights"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22673",
+   "created": "2024-11-19",
+   "type": "Bug",
+   "summary": "Syntax [[...]] in terminal page breaks rendering and indexing of content",
+   "components": [
+    "Rendering - XWiki"
+   ],
+   "componentsNow": [
+    "Rendering - XWiki"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22679",
+   "created": "2024-11-21",
+   "type": "Bug",
+   "summary": "Required rights don't restrict edit rights",
+   "components": [
+    "Security"
+   ],
+   "componentsNow": [
+    "Security"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22680",
+   "created": "2024-11-21",
+   "type": "Bug",
+   "summary": "Regression on createAndDeleteUser",
+   "components": [
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22693",
+   "created": "2024-11-25",
+   "type": "Task",
+   "summary": "Upgrade to MariaDB connector 3.5.1",
+   "components": [
+    "Dependency Upgrades"
+   ],
+   "componentsNow": [
+    "Dependency Upgrades"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22695",
+   "created": "2024-11-25",
+   "type": "Bug",
+   "summary": "Login and Registration links are missed in template",
+   "components": [
+    "Old Core",
+    "Web - Templates & Resources"
+   ],
+   "componentsNow": [
+    "Old Core",
+    "Web - Templates & Resources"
+   ],
+   "componentChangesAfterCut": []
+  },
+  {
+   "key": "XWIKI-22697",
+   "created": "2024-11-27",
+   "type": "Task",
+   "summary": "Upgrade to Oracle connector 21.16.0.0",
+   "components": [
+    "Development Issues only"
+   ],
+   "componentsNow": [
+    "Development Issues only"
+   ],
+   "componentChangesAfterCut": []
+  }
+ ]
+}

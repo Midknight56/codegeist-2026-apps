@@ -1,0 +1,46 @@
+Copy of docs/reports/out-for-delivery/studies/S5-summary-before-rule-26.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T09:52:41.905Z",
+ "windowDays": 30,
+ "pairs": 1894,
+ "judged": 918,
+ "skipped": {
+  "started under 30 days ago: the outcome is not seen yet": 488,
+  "upstream item reported after the wait began": 407,
+  "already out on that day: no prediction": 55,
+  "reopened: its stops on that day cannot be told": 26
+ },
+ "wait": {
+  "count": 95,
+  "by": {
+   "S3": 47,
+   "S1": 48
+  },
+  "right": 23,
+  "share": "24%",
+  "dueVsActualMedianDaysOff": 14.6,
+  "withDue": 30
+ },
+ "workAround": {
+  "count": 240,
+  "by": {
+   "S3": 74,
+   "S1": 166
+  },
+  "right": 234,
+  "share": "98%"
+ },
+ "notSure": {
+  "count": 583,
+  "by": {
+   "S3": 225,
+   "S1": 358
+  },
+  "fixedIn30": 78,
+  "share": "13%"
+ },
+ "lookFirst": 0,
+ "reads": 1928,
+ "fromCache": 5108
+}

@@ -1,0 +1,20 @@
+Copy of docs/reports/out-for-delivery/gitlab-advice-mp-12.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "what": "The panel answer for MP-12 on the development site, a work item that says \"Blocked by\" ase merge request 4378 on gitlab.com (merged 8 Dec 2026, in no release). The advice comes from the project's own GitLab tags (rule 57). Read with the development self check what=panel.",
+ "readAt": "2026-12-09T18:12:00Z",
+ "workItem": "MP-12",
+ "link": "https://gitlab.com/ase/ase/-/merge_requests/4378",
+ "source": "ase/ase, merge request 4378",
+ "stop": "Fixed",
+ "advice": {
+  "verdict": "Not sure",
+  "why": [
+   "The fix is made and waits for a release.",
+   "It releases only about every 109 days, too seldom to count on.",
+   "By its usual gap, the next release is due in about 97 days.",
+   "From its last 30 releases: one about every 109 days, the last 12 days ago.",
+   "In past cases like this, 3 to 5 in 10 fixes shipped within 30 days."
+  ]
+ }
+}

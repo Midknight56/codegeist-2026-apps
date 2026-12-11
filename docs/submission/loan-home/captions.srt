@@ -1,0 +1,61 @@
+1
+00:00:00,000 --> 00:00:06,000
+For the registrar who lends objects.
+This one came back with a new mark.
+
+2
+00:00:06,000 --> 00:00:16,000
+12 objects, 37 marks.
+5 are not yet accounted for.
+
+3
+00:00:16,000 --> 00:00:28,000
+So the loan will not close.
+
+4
+00:00:28,000 --> 00:00:40,000
+Each step of a loan has a gate
+that says what is still missing.
+
+5
+00:00:40,000 --> 00:00:54,000
+Every mark was written down
+before the object left.
+
+6
+00:00:54,000 --> 00:01:10,000
+At return you look.
+No program judges the picture.
+
+7
+00:01:10,000 --> 00:01:28,000
+A new mark needs a decision,
+with a name and a date.
+
+8
+00:01:28,000 --> 00:01:50,000
+Tick what you see.
+Decide what changed.
+
+9
+00:01:50,000 --> 00:02:00,000
+Every mark is accounted for.
+
+10
+00:02:00,000 --> 00:02:18,000
+The return packet and the courier's sheet
+are written from the record.
+
+11
+00:02:18,000 --> 00:02:28,000
+Now it closes.
+
+12
+00:02:28,000 --> 00:02:46,000
+Your own loan: add a photo,
+click to place a mark.
+
+13
+00:02:46,000 --> 00:02:58,000
+Ask the agent to say nothing changed
+while a mark is open. It is refused.

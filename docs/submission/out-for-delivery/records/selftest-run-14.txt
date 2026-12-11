@@ -1,0 +1,42 @@
+Copy of docs/reports/out-for-delivery/selftest-run-14.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "ok": true,
+ "made": "MOB-25",
+ "fields": {
+  "flagged": "customfield_10021",
+  "upstream": "customfield_10841"
+ },
+ "flaggedBefore": true,
+ "linksFound": 1,
+ "comments": 1,
+ "commentStart": "@config-fy26-bot",
+ "flaggedAfter": null,
+ "search": {
+  "cf[10841] is not EMPTY": [
+   "MOB-25"
+  ],
+  "\"Upstream fix\" = \"On the registry\"": [
+   "MOB-25"
+  ],
+  "cf[10841] = \"On the registry\"": [
+   "MOB-25"
+  ]
+ },
+ "secondCheck": {
+  "woke": 0,
+  "comments": 1
+ },
+ "panel": {
+  "status": {
+   "type": "lozenge",
+   "value": {
+    "label": "On the registry",
+    "type": "success"
+   }
+  }
+ },
+ "queued": true,
+ "deleted": "MOB-25",
+ "ms": 17551
+}

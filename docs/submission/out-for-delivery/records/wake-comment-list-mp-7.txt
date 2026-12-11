@@ -1,0 +1,15 @@
+Copy of docs/reports/out-for-delivery/wake-comment-list-mp-7.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+  "readAt": "2026-12-09T14:50:31Z",
+  "note": "Rule 34 on the development site. A test work item MP-7 was made in the ordinary project MP with the pydantic link (self check what=livewake, no assignee). The fix was already on PyPI, so the app woke it at once. Below is the comment as Jira stores and renders it: the stops as a list, the install line as code. MP-7 was captured live in Jira (stills 00, 13 and 15) and then deleted.",
+  "workItem": "MP-7",
+  "msToWake": 5628,
+  "comment": {
+    "at": "2026-12-09T09:50:20.343-0500",
+    "by": "out-for-delivery",
+    "accountType": "app",
+    "text": "The fix this work item waits for can be installed now.\nReported 14 Oct 2026Fixed 14 Oct 2026 (pull request 13997)Released v2.14.2 on 29 Oct 2026On the registry as 2.14.2 since 29 Oct 2026, 4:37 PM UTC\nInstall: pip install pydantic==2.14.2\nFrom: https://github.com/pydantic/pydantic/issues/13993\nOut for Delivery read this on 9 Dec 2026.",
+    "renderedHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 14 Oct 2026</li>\n\t<li>Fixed 14 Oct 2026 (pull request 13997)</li>\n\t<li>Released v2.14.2 on 29 Oct 2026</li>\n\t<li>On the registry as 2.14.2 since 29 Oct 2026, 4:37 PM UTC</li>\n</ul>\n\n\n<p>Install: <tt>pip install pydantic==2.14.2</tt></p>\n\n<p>From: <a href=\"https://github.com/pydantic/pydantic/issues/13993\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/pydantic/pydantic/issues/13993</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+  }
+}

@@ -1,0 +1,15 @@
+Wait or work around, as the app's page answered inside Forge on the development site, 9 Dec 2026, about 2:54 PM UTC, after rules 30, 31 and 35.
+Called through the development only self test route (what=page), which runs the same page handler a person's screen calls.
+Each card was read from GitHub at the time in its last line.
+
+model_json_schema() does not honor by_alias=True for validation
+  No need to wait: It is out: pydantic 2.14.2. pip install pydantic==2.14.2
+  Read from GitHub on 9 Dec 2026, 2:50 PM UTC.
+
+Schema-qualify the regclass cast in check_all_foreign_keys_valid!
+  Not sure: The fix is made and waits for a release. It releases only about every 33 days, too seldom to count on. The next release is 2 days later than its usual gap. From its last 30 releases: one about every 33 days, the last 35 days ago. In past cases like this, 3 to 5 in 10 fixes shipped within 30 days.
+  Read from GitHub on 9 Dec 2026, 2:38 PM UTC.
+
+Yarn PnP
+  Work around: Open for 637 days. 2 in 100 of 84 issues this old in this project were fixed within 30 days. Issues open this long are seldom fixed soon in any project: about 3 in 100 within 30 days. Not a promise: in past cases like this, over 9 in 10 were not fixed within 30 days.
+  Read from GitHub on 9 Dec 2026, 2:21 PM UTC.

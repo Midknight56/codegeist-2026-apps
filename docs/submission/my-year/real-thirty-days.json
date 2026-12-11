@@ -1,0 +1,26 @@
+{
+  "window": {
+    "start": "2025-11-16",
+    "end": "2025-12-15"
+  },
+  "lastWeekFrom": "2025-12-09",
+  "people": 22,
+  "middle": {
+    "finished": 12,
+    "closedInLastWeek": 3,
+    "largestMissingFromLastWeekDraft": 3,
+    "largestDays": [
+      5,
+      5,
+      4,
+      3,
+      3
+    ]
+  },
+  "median": {
+    "finished": 11.5,
+    "closedInLastWeek": 2,
+    "largestMissingFromLastWeekDraft": 4
+  },
+  "withAtLeastOneLargestMissing": 22
+}

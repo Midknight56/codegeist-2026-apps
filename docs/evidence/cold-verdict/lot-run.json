@@ -1,0 +1,261 @@
+{
+ "files": 93,
+ "releasedAlone": 52,
+ "lots": [
+  {
+   "files": [
+    "fridge-10-bottom.csv",
+    "fridge-16-bottom.csv",
+    "fridge-19-bottom.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 29.37 of 168 allowed hours used. 138.63 hours left",
+   "hoursAdded": 29.4
+  },
+  {
+   "files": [
+    "fridge-20-bottom.csv",
+    "fridge-22-bottom.csv",
+    "fridge-25-bottom.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 180.47 of 168 allowed hours used",
+   "hoursAdded": 180.5
+  },
+  {
+   "files": [
+    "fridge-32-bottom.csv",
+    "fridge-04-door.csv",
+    "fridge-07-door.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 187.3 of 168 allowed hours used",
+   "hoursAdded": 187.3
+  },
+  {
+   "files": [
+    "fridge-09-bottom.csv",
+    "fridge-10-door.csv",
+    "fridge-13-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 219.07 of 168 allowed hours used",
+   "hoursAdded": 219.1
+  },
+  {
+   "files": [
+    "fridge-14-door.csv",
+    "fridge-15-door.csv",
+    "fridge-16-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 117.57 of 168 allowed hours used. 50.43 hours left",
+   "hoursAdded": 117.6
+  },
+  {
+   "files": [
+    "fridge-17-bottom.csv",
+    "fridge-18-door.csv",
+    "fridge-19-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 84.83 of 168 allowed hours used. 83.17 hours left",
+   "hoursAdded": 84.8
+  },
+  {
+   "files": [
+    "fridge-20-door.csv",
+    "fridge-22-door.csv",
+    "fridge-23-door.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 440 of 168 allowed hours used",
+   "hoursAdded": 440
+  },
+  {
+   "files": [
+    "fridge-24-door.csv",
+    "fridge-25-door.csv",
+    "fridge-29-door.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 334.07 of 168 allowed hours used",
+   "hoursAdded": 334.1
+  },
+  {
+   "files": [
+    "fridge-30-door.csv",
+    "fridge-32-door.csv",
+    "fridge-01-door.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 213.77 of 168 allowed hours used",
+   "hoursAdded": 213.8
+  },
+  {
+   "files": [
+    "fridge-02-door.csv",
+    "fridge-04-top.csv",
+    "fridge-05-bottom.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 314.23 of 168 allowed hours used",
+   "hoursAdded": 314.2
+  },
+  {
+   "files": [
+    "fridge-06-door.csv",
+    "fridge-07-top.csv",
+    "fridge-09-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 1.93 of 168 allowed hours used. 166.07 hours left",
+   "hoursAdded": 1.9
+  },
+  {
+   "files": [
+    "fridge-10-top.csv",
+    "fridge-13-top.csv",
+    "fridge-14-top.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 156.07 of 168 allowed hours used. 11.93 hours left",
+   "hoursAdded": 156.1
+  },
+  {
+   "files": [
+    "fridge-15-top.csv",
+    "fridge-16-top.csv",
+    "fridge-17-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 218.47 of 168 allowed hours used",
+   "hoursAdded": 218.5
+  },
+  {
+   "files": [
+    "fridge-18-top.csv",
+    "fridge-19-top.csv",
+    "fridge-20-top.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 165.8 of 168 allowed hours used. 2.2 hours left",
+   "hoursAdded": 165.8
+  },
+  {
+   "files": [
+    "fridge-22-top.csv",
+    "fridge-23-top.csv",
+    "fridge-24-top.csv"
+   ],
+   "alarm": "3 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "release 7: 127.43 of 168 allowed hours used. 40.57 hours left",
+   "hoursAdded": 127.4
+  },
+  {
+   "files": [
+    "fridge-25-top.csv",
+    "fridge-27-door.csv",
+    "fridge-28-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 168.3 of 168 allowed hours used",
+   "hoursAdded": 168.3
+  },
+  {
+   "files": [
+    "fridge-29-top.csv",
+    "fridge-30-top.csv",
+    "fridge-31-door.csv"
+   ],
+   "alarm": "2 of 3 raised an alarm",
+   "alone": [
+    "release",
+    "release",
+    "release"
+   ],
+   "lot": "hold 6a: 252.23 of 168 allowed hours used",
+   "hoursAdded": 252.2
+  }
+ ]
+}

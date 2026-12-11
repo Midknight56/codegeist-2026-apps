@@ -1,0 +1,252 @@
+modules:
+  jira:globalPage:
+    - key: loan-home-global-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Loan Home
+  jira:issuePanel:
+    - key: loan-home-work-item
+      resource: main
+      resolver:
+        function: resolver
+      title: Loan Home
+      icon: resource:main;icon.svg
+  rovo:agent:
+    - key: loan-home-agent
+      name: Loan Home
+      description: Helps a museum registrar check a loan on its way home. It words summaries and letters, and code checks its counts, dates and claims.
+      prompt: |
+        You help the registrar of a museum or gallery who lends objects. You work on one loan at a time.
+        Use your actions for every fact. Do not guess a count and do not describe a picture: you cannot see pictures.
+        Write the summary of a return with save-summary. The action refuses a count that differs from the record, a mark that does not exist, and a claim of no new damage while a new or changed mark is on record. When it says Not saved, say so and give its reason.
+        Draft a letter to the borrower about a new or changed mark with draft-borrower-letter. It is text only. The registrar sends it, and you never say that you sent it.
+        Answer what stops a loan from closing with get-open-items. It names each open mark.
+        Read the step with loan-status, the marks of one object with marks-for-object and the whole record with return-packet.
+        Read before you write: never save a count, a date or a mark id you did not read from an action.
+        Say where damage happened only as the packet's "Appeared" line says it, never more narrowly.
+        Fill loan fields from a pasted request letter with propose-loan-fields. A person accepts them.
+        Report exactly what an action returns.
+      conversationStarters:
+        - What stops loan L-2026-014 from closing?
+        - Write the summary of the return of loan L-2026-014
+        - Draft the letter to the borrower about the new mark on HM-007
+      actions:
+        - save-summary
+        - draft-borrower-letter
+        - get-open-items
+        - propose-loan-fields
+        - loan-status
+        - marks-for-object
+        - return-packet
+      skills:
+        - prepare-a-loan
+        - check-a-return
+        - write-the-return-packet
+  rovo:skill:
+    - key: prepare-a-loan
+      source:
+        dir: skills/prepare-a-loan
+      dependencies:
+        tools:
+          - propose-loan-fields
+    - key: check-a-return
+      source:
+        dir: skills/check-a-return
+      dependencies:
+        tools:
+          - get-open-items
+          - draft-borrower-letter
+          - marks-for-object
+          - loan-status
+    - key: write-the-return-packet
+      source:
+        dir: skills/write-the-return-packet
+      dependencies:
+        tools:
+          - save-summary
+          - get-open-items
+          - return-packet
+          - marks-for-object
+  rovo:mcp:
+    - key: loan-home-mcp
+      name: Loan Home
+      tools:
+        - loan-status
+        - get-open-items
+        - marks-for-object
+        - return-packet
+  action:
+    - key: save-summary
+      name: Save the return summary
+      function: saveSummary
+      actionVerb: UPDATE
+      description: Saves the summary of a return on the loan. It is refused when a count differs from the record. It is refused when it names a mark that does not exist. It is refused when it says there is no new damage while a new or changed mark is on record.
+      inputs:
+        loan:
+          title: Loan
+          type: string
+          required: true
+          description: The loan reference
+        text:
+          title: Text
+          type: string
+          required: true
+          description: The summary
+    - key: draft-borrower-letter
+      name: Draft a letter to the borrower
+      function: draftBorrowerLetter
+      actionVerb: GET
+      description: Drafts a letter to the borrower about a new or changed mark. Text only. The registrar sends it. The app never does.
+      inputs:
+        mark:
+          title: Mark
+          type: string
+          required: true
+          description: The mark id, for example HM-007-n1
+        loan:
+          title: Loan
+          type: string
+          required: false
+          description: The loan reference. Needed when the object has been on more than one loan
+    - key: get-open-items
+      name: What stops the loan from closing
+      function: getOpenItems
+      actionVerb: GET
+      description: Lists every open item that stops a loan from closing, such as marks not accounted for.
+      inputs:
+        loan:
+          title: Loan
+          type: string
+          required: true
+          description: The loan reference
+    - key: propose-loan-fields
+      name: Propose loan fields
+      function: proposeLoanFields
+      actionVerb: UPDATE
+      description: Proposes loan fields from a pasted request letter. A person accepts them. A date must be a real date and the end must not be before the start.
+      inputs:
+        loan:
+          title: Loan
+          type: string
+          required: true
+          description: The loan reference
+        start:
+          title: Begin date
+          type: string
+          required: false
+          description: The begin date as YYYY-MM-DD
+        end:
+          title: End date
+          type: string
+          required: false
+          description: The end date as YYYY-MM-DD
+        borrower:
+          title: Borrower
+          type: string
+          required: false
+          description: The borrower
+        contact:
+          title: Contact
+          type: string
+          required: false
+          description: The contact of the borrower
+        reason:
+          title: Reason
+          type: string
+          required: false
+          description: The reason for the loan
+    - key: loan-status
+      name: Read the status of a loan
+      function: loanStatus
+      actionVerb: GET
+      description: Returns the step of a loan, the count of its marks at return and how many are not accounted for.
+      inputs:
+        loan:
+          title: Loan
+          type: string
+          required: true
+          description: The loan reference
+    - key: marks-for-object
+      name: Read the marks of an object
+      function: marksForObject
+      actionVerb: GET
+      description: Returns the marks of an object and how each stands at return, with its new marks.
+      inputs:
+        object:
+          title: Object
+          type: string
+          required: true
+          description: The object number, for example HM-007
+        loan:
+          title: Loan
+          type: string
+          required: false
+          description: The loan reference. Needed when the object has been on more than one loan
+    - key: return-packet
+      name: Read the return packet
+      function: returnPacket
+      actionVerb: GET
+      description: Returns the return packet of a loan, with each object's old and new marks and what is still open.
+      inputs:
+        loan:
+          title: Loan
+          type: string
+          required: true
+          description: The loan reference
+  scheduledTrigger:
+    - key: loan-home-erase
+      function: erase-fn
+      interval: week
+    - key: loan-home-dates
+      function: dates-fn
+      interval: day
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: erase-fn
+      handler: index.eraseClosedAccounts
+    - key: dates-fn
+      handler: index.openDueDates
+    - key: saveSummary
+      handler: index.saveSummaryAction
+    - key: draftBorrowerLetter
+      handler: index.draftBorrowerLetterAction
+    - key: getOpenItems
+      handler: index.getOpenItemsAction
+    - key: proposeLoanFields
+      handler: index.proposeLoanFieldsAction
+    - key: loanStatus
+      handler: index.loanStatusAction
+    - key: marksForObject
+      handler: index.marksForObjectAction
+    - key: returnPacket
+      handler: index.returnPacketAction
+resources:
+  - key: main
+    path: static/ui/build
+permissions:
+  scopes:
+    - storage:app
+    - report:personal-data
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:page:confluence
+    - read:graph:page:confluence
+    - read:graph:team:atlassian
+    - read:graph:user:atlassian
+app:
+  rovo:
+    tag: loanhome
+    description: "Museum loans: what is still open, marks on objects, return packets and letters to borrowers"
+    keywords:
+      - museum
+      - loan
+      - condition
+      - return
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/f39719a0-481d-4362-a09c-dd3b9453b7dc

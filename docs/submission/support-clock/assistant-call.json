@@ -1,0 +1,18 @@
+{
+ "tool": "check-a-file",
+ "arguments": {
+  "file": "Dockerfile",
+  "text": "FROM node:20-alpine\nFROM postgres:13"
+ },
+ "asOf": "2026-12-15",
+ "answers": [
+  {
+   "line": "Dockerfile line 1: FROM node:20-alpine",
+   "answer": "Do not start anything new on it. Dana Okafor signed for Node.js 20 on the billing service only, until 2027-03-15: \"The vendor ships the fix in March\". Use 22 (long-term support, supported until 2027-04-30)."
+  },
+  {
+   "line": "Dockerfile line 2: FROM postgres:13",
+   "answer": "Do not use. Support ended 2025-11-13 and nobody has signed for it. Use 15 (supported until 2027-11-11)."
+  }
+ ]
+}

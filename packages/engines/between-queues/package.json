@@ -1,0 +1,8 @@
+{
+  "name": "@cg/engine-between-queues",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "exports": { ".": "./src/index.ts", "./fixtures": "./src/fixtures/index.ts" },
+  "dependencies": { "@cg/kit": "*" }
+}

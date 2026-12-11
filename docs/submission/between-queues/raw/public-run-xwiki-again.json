@@ -1,0 +1,191 @@
+{
+ "read": "2026-12-09T02:42:29.120Z",
+ "results": [
+  {
+   "site": "jira.xwiki.org",
+   "who": "XWiki: development issues and everyone else",
+   "scope": "project = XWIKI AND resolution = Unresolved",
+   "field": "component",
+   "first": "component = \"Development Issues only\"",
+   "second": "component != \"Development Issues only\"",
+   "keep": "first",
+   "before": {
+    "total": 4020,
+    "first": 415,
+    "second": 3384,
+    "missing": 221,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "4020 tickets. 221 missing. 0 counted twice.",
+    "missingSample": [
+     "XWIKI-25872",
+     "XWIKI-25691",
+     "XWIKI-25682",
+     "XWIKI-25516",
+     "XWIKI-25427"
+    ]
+   },
+   "repair": {
+    "first": "component = \"Development Issues only\"",
+    "second": "component != \"Development Issues only\" OR component is EMPTY"
+   },
+   "after": {
+    "total": 4020,
+    "first": 415,
+    "second": 3605,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "4020 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != \"Development Issues only\" OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:04.203Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:06.349Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:07.596Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:08.831Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 20,
+   "total": 4020,
+   "at": "2026-12-09T02:42:10.065Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 415,
+   "total": 415,
+   "at": "2026-12-09T02:42:10.940Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:42:12.140Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:42:13.542Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:42:14.776Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 384,
+   "total": 3384,
+   "at": "2026-12-09T02:42:16.039Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:17.104Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:18.349Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:19.598Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:42:20.830Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 20,
+   "total": 4020,
+   "at": "2026-12-09T02:42:22.064Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 415,
+   "total": 415,
+   "at": "2026-12-09T02:42:22.953Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3605,
+   "at": "2026-12-09T02:42:24.138Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3605,
+   "at": "2026-12-09T02:42:25.530Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3605,
+   "at": "2026-12-09T02:42:26.812Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 605,
+   "total": 3605,
+   "at": "2026-12-09T02:42:28.043Z"
+  }
+ ]
+}

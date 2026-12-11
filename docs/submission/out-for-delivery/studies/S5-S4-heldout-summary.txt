@@ -1,0 +1,121 @@
+Copy of docs/reports/out-for-delivery/studies/S5-S4-heldout-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T14:43:39.848Z",
+ "windowDays": 30,
+ "pairs": 518,
+ "judged": 131,
+ "skipped": {
+  "started under 30 days ago: the outcome is not seen yet": 240,
+  "upstream item reported after the wait began": 118,
+  "already out on that day: no prediction": 27,
+  "reopened: its stops on that day cannot be told": 2
+ },
+ "wait": {
+  "count": 3,
+  "by": {
+   "S4": 3
+  },
+  "right": 3,
+  "share": "100%",
+  "dueVsActualMedianDaysOff": 12.8,
+  "withDue": 3
+ },
+ "workAround": {
+  "count": 23,
+  "by": {
+   "S4": 23
+  },
+  "right": 22,
+  "share": "96%"
+ },
+ "notSure": {
+  "count": 105,
+  "by": {
+   "S4": 105
+  },
+  "fixedIn30": 16,
+  "share": "15%"
+ },
+ "notSureOnAFix": {
+  "count": 20,
+  "outIn30": 4,
+  "share": "20%"
+ },
+ "notSureOnAnOpenIssue": {
+  "count": 85,
+  "fixedIn30": 16,
+  "share": "19%"
+ },
+ "gapLimits": {
+  "7": {
+   "count": 3,
+   "outIn30": 3,
+   "share": "100%"
+  },
+  "10": {
+   "count": 3,
+   "outIn30": 3,
+   "share": "100%"
+  },
+  "14": {
+   "count": 4,
+   "outIn30": 4,
+   "share": "100%"
+  },
+  "21": {
+   "count": 5,
+   "outIn30": 5,
+   "share": "100%"
+  },
+  "30": {
+   "count": 7,
+   "outIn30": 6,
+   "share": "86%"
+  },
+  "45": {
+   "count": 10,
+   "outIn30": 7,
+   "share": "70%"
+  }
+ },
+ "workAroundByAge": {
+  "new, open 30 days or less": {
+   "workAround": {
+    "count": 2,
+    "fixedIn30": 0,
+    "share": "0%"
+   },
+   "notSureOddsKnown": {
+    "count": 22,
+    "fixedIn30": 6,
+    "share": "27%"
+   },
+   "everyOpenIssue": {
+    "count": 45,
+    "fixedIn30": 15,
+    "share": "33%"
+   }
+  },
+  "old, open over 30 days": {
+   "workAround": {
+    "count": 21,
+    "fixedIn30": 1,
+    "share": "5%"
+   },
+   "notSureOddsKnown": {
+    "count": 5,
+    "fixedIn30": 0,
+    "share": "0%"
+   },
+   "everyOpenIssue": {
+    "count": 63,
+    "fixedIn30": 2,
+    "share": "3%"
+   }
+  }
+ },
+ "lookFirst": 0,
+ "reads": 188,
+ "fromCache": 1202
+}

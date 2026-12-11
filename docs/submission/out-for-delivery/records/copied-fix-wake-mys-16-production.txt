@@ -1,0 +1,31 @@
+Out for Delivery, a wake on a real work item for a fix that was copied into a release (production install, app version da0a717c, major version 4).
+Taken by the lead on 9 Dec 2026. The project is "My Year work" (key MYS), an ordinary project, not the starter project.
+
+1) Work item made through the Jira API at 2026-12-09T21:26:15Z:
+   summary "Shared cookie fix for our aiohttp client"
+   description "Blocked by https://github.com/aio-libs/aiohttp/pull/13830"
+   The work item is MYS-16.
+
+2) About 33 seconds later the app's comment was on MYS-16, word for word (the mention of the site owner is left out here and blurred in still 27):
+@[the site owner] The fix this work item waits for can be installed now.
+- Reported 27 Sep 2026
+- Fixed 27 Sep 2026 (pull request 13830)
+- Released v3.14.4 on 5 Oct 2026
+- On the registry as 3.14.4 since 5 Oct 2026, 5:37 PM UTC
+The fix was merged on another branch and copied into v3.14.4.
+Install: pip install aiohttp==3.14.4
+From: https://github.com/aio-libs/aiohttp/pull/13830
+Out for Delivery read this on 9 Dec 2026.
+
+3) The panel on MYS-16, read at about 21:28Z:
+ON THE REGISTRY Fix secure shared cookie, aio-libs/aiohttp, pull request 13830
+Reported 27 Sep 2026. Fixed 27 Sep 2026. Released 5 Oct 2026. On the registry 5 Oct 2026.
+Advice from this project's history: No need to wait. It is out: aiohttp 3.14.4.
+Woke this work item on 9 Dec 2026.
+Under it, the admin note: "Upstream fix" is missing from 1 of 1 screen of MYS. Only you as an admin see this. "Add to 1 screen" was not pressed.
+
+4) Checked against the public sources on 9 Dec 2026:
+GitHub: pull request 13830 was merged into master on 27 Sep 2026 as commit e11d2836. The compare of e11d2836 with v3.14.4 says "diverged" (ahead 91, behind 3947), so the tag v3.14.4 holds a copy of the fix, not the merge commit.
+PyPI: the first file of aiohttp 3.14.4 was uploaded at 2026-10-05T17:37:45Z, the "5:37 PM UTC" in the comment.
+
+Still 27 is this work item at about 21:28Z (1512 x 793). The mention is blurred and the commenter avatar beside "Add a comment" is pixelated.

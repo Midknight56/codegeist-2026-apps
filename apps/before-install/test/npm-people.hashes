@@ -1,0 +1,50 @@
+# Personal npm accounts that Before Install's "A different publisher" finding can show, as salted hashes
+# (made by tools/npm-people-hashes.py from a local list that is not in the repository). Each row: the first
+# 16 hex characters of sha256(salt + account), then the account's length. Bots and organisation accounts are
+# not listed. Read by test/npm-names-in-pictures.test.ts.
+salt 9056608c80940a6e
+1475980c004c398d 3
+258e8decc2994bdd 6
+29944195148b8e14 10
+29d4f2192eed618a 6
+2bca46e5fe396081 7
+31e2ead1bdb87c3a 14
+34571a618cc8b287 6
+36f8d38e26df9b26 11
+6474a64d2c13260b 5
+655bb2c42800fbea 6
+66e6deadc1de8db7 6
+78eb3753fa9a7c87 2
+7e2c9b358a67db8e 8
+7f71b66614a8dd01 9
+80a4925bac8c7299 4
+842d6aa2f1814c65 6
+90a0d56c0594921a 5
+93adf2fe700946a1 6
+94fd3be34baf4be8 10
+9d64fe52359872ed 9
+a0db9cd46ec60618 8
+a1abe0b6ae94225f 2
+a247de3044a2aa9e 12
+a46529bd1eb60f26 11
+a58ea343126ff1ab 6
+ac9cb9a5ecae9caf 10
+aec93397d1ce1060 14
+b5e1b2b2ef718340 10
+b671b70895f080a2 14
+bbfbf1f6feb10194 6
+bd1f7ca7aff698b9 6
+c09cc5aed2c12369 5
+c235b31559836774 11
+d6f0137fd0584684 5
+ddbb284d0cec882e 10
+e00fb8bbe16bee40 6
+e23f3f74dec9ee1d 10
+e8955b83656da68d 6
+ed5e95883e9d1cde 6
+eea5ecd7760fbdb3 9
+f3ee07ebf596075f 3
+f6bbb760183e80c5 5
+f922055018b8432c 13
+fa312f1a6d7c6f58 12
+ffa8a9bcb9648344 6

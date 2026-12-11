@@ -1,0 +1,1023 @@
+{
+ "read": "2026-12-09T02:39:26.890Z",
+ "results": [
+  {
+   "site": "issues.apache.org/jira",
+   "who": "Hadoop: the common team and everyone else",
+   "scope": "project = HADOOP AND resolution = Unresolved",
+   "field": "component",
+   "first": "component = common",
+   "second": "component != common",
+   "keep": "first",
+   "before": {
+    "total": 3002,
+    "first": 178,
+    "second": 1847,
+    "missing": 977,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "3002 tickets. 977 missing. 0 counted twice.",
+    "missingSample": [
+     "HADOOP-20121",
+     "HADOOP-20120",
+     "HADOOP-20119",
+     "HADOOP-20118",
+     "HADOOP-20115"
+    ]
+   },
+   "repair": {
+    "first": "component = common",
+    "second": "component != common OR component is EMPTY"
+   },
+   "after": {
+    "total": 3002,
+    "first": 178,
+    "second": 2824,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "3002 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != common OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "issues.apache.org/jira",
+   "who": "Cassandra: the search index team and everyone else",
+   "scope": "project = CASSANDRA AND resolution = Unresolved",
+   "field": "component",
+   "first": "component = \"Feature/SAI\"",
+   "second": "component != \"Feature/SAI\"",
+   "keep": "first",
+   "before": {
+    "total": 3371,
+    "first": 35,
+    "second": 2824,
+    "missing": 512,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "3371 tickets. 512 missing. 0 counted twice.",
+    "missingSample": [
+     "CASSANDRA-21938",
+     "CASSANDRA-21937",
+     "CASSANDRA-21931",
+     "CASSANDRA-21929",
+     "CASSANDRA-21925"
+    ]
+   },
+   "repair": {
+    "first": "component = \"Feature/SAI\"",
+    "second": "component != \"Feature/SAI\" OR component is EMPTY"
+   },
+   "after": {
+    "total": 3371,
+    "first": 35,
+    "second": 3336,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "3371 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != \"Feature/SAI\" OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "issues.apache.org/jira",
+   "who": "Camel: this release and the rest",
+   "scope": "project = CAMEL AND resolution = Unresolved",
+   "field": "fixVersion",
+   "first": "fixVersion = 4.25.0",
+   "second": "fixVersion != 4.25.0",
+   "keep": "first",
+   "before": {
+    "total": 707,
+    "first": 372,
+    "second": 121,
+    "missing": 214,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "707 tickets. 214 missing. 0 counted twice.",
+    "missingSample": [
+     "CAMEL-28175",
+     "CAMEL-28170",
+     "CAMEL-28168",
+     "CAMEL-28167",
+     "CAMEL-28157"
+    ]
+   },
+   "repair": {
+    "first": "fixVersion = 4.25.0",
+    "second": "fixversion != 4.25.0 OR fixversion is EMPTY"
+   },
+   "after": {
+    "total": 707,
+    "first": 372,
+    "second": 335,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "707 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "fixVersion != 4.25.0 OR fixversion is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "jira.mariadb.org",
+   "who": "MariaDB: the replication team and everyone else",
+   "scope": "project = MDEV AND resolution = Unresolved AND created >= 2024-01-01",
+   "field": "component",
+   "first": "component = Replication",
+   "second": "component != Replication",
+   "keep": "first",
+   "before": {
+    "total": 4089,
+    "first": 393,
+    "second": 3279,
+    "missing": 417,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "4089 tickets. 417 missing. 0 counted twice.",
+    "missingSample": [
+     "MDEV-42978",
+     "MDEV-42971",
+     "MDEV-42943",
+     "MDEV-42809",
+     "MDEV-42808"
+    ]
+   },
+   "repair": {
+    "first": "component = Replication",
+    "second": "component != Replication OR component is EMPTY"
+   },
+   "after": {
+    "total": 4089,
+    "first": 393,
+    "second": 3696,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "4089 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != Replication OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "jira.mariadb.org",
+   "who": "MariaDB Connector/C: performance work and the rest",
+   "scope": "project = CONC AND resolution = Unresolved",
+   "field": "labels",
+   "first": "labels = performance",
+   "second": "labels != performance",
+   "keep": "first",
+   "before": {
+    "total": 179,
+    "first": 4,
+    "second": 12,
+    "missing": 163,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "179 tickets. 163 missing. 0 counted twice.",
+    "missingSample": [
+     "CONC-894",
+     "CONC-893",
+     "CONC-892",
+     "CONC-889",
+     "CONC-888"
+    ]
+   },
+   "repair": {
+    "first": "labels = performance",
+    "second": "labels != performance OR labels is EMPTY"
+   },
+   "after": {
+    "total": 179,
+    "first": 4,
+    "second": 175,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "179 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "labels != performance OR labels is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "jira.mongodb.org",
+   "who": "MongoDB Java driver: the observability team and everyone else",
+   "scope": "project = JAVA AND resolution = Unresolved",
+   "field": "component",
+   "first": "component = Observability",
+   "second": "component != Observability",
+   "keep": "first",
+   "before": {
+    "total": 595,
+    "first": 6,
+    "second": 437,
+    "missing": 152,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "595 tickets. 152 missing. 0 counted twice.",
+    "missingSample": [
+     "JAVA-6382",
+     "JAVA-6380",
+     "JAVA-6362",
+     "JAVA-6360",
+     "JAVA-6359"
+    ]
+   },
+   "repair": {
+    "first": "component = Observability",
+    "second": "component != Observability OR component is EMPTY"
+   },
+   "after": {
+    "total": 595,
+    "first": 6,
+    "second": 589,
+    "missing": 0,
+    "twice": 0,
+    "state": "clean",
+    "headline": "595 tickets. 0 missing. 0 counted twice.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != Observability OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "jira.xwiki.org",
+   "who": "XWiki: development issues and everyone else",
+   "scope": "project = XWIKI AND resolution = Unresolved",
+   "field": "component",
+   "first": "component = \"Development Issues only\"",
+   "second": "component != \"Development Issues only\"",
+   "keep": "first",
+   "before": {
+    "total": 4020,
+    "first": 415,
+    "second": 3384,
+    "missing": 221,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "4020 tickets. 221 missing. 0 counted twice.",
+    "missingSample": [
+     "XWIKI-25872",
+     "XWIKI-25691",
+     "XWIKI-25682",
+     "XWIKI-25516",
+     "XWIKI-25427"
+    ]
+   },
+   "repair": {
+    "first": "component = \"Development Issues only\"",
+    "second": "component != \"Development Issues only\" OR component is EMPTY"
+   },
+   "after": {
+    "total": 4020,
+    "first": 0,
+    "second": 0,
+    "missing": 0,
+    "twice": 0,
+    "state": "partial",
+    "headline": "Not counted to the end.",
+    "missingSample": []
+   },
+   "quickFix": {
+    "rule": "component != \"Development Issues only\" OR component is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  },
+  {
+   "site": "jira.atlassian.com",
+   "who": "Jira Software Cloud: high priority and the rest",
+   "scope": "project = JSWCLOUD AND resolution = Unresolved",
+   "field": "priority",
+   "first": "priority = High",
+   "second": "priority != High",
+   "keep": "first",
+   "before": {
+    "total": 162,
+    "first": 1,
+    "second": 0,
+    "missing": 161,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "162 tickets. 161 missing. 0 counted twice.",
+    "missingSample": [
+     "JSWCLOUD-27798",
+     "JSWCLOUD-27797",
+     "JSWCLOUD-27796",
+     "JSWCLOUD-27795",
+     "JSWCLOUD-27794"
+    ]
+   },
+   "repair": {
+    "first": "priority = High",
+    "second": "priority != High OR priority is EMPTY"
+   },
+   "after": {
+    "total": 162,
+    "first": 1,
+    "second": 0,
+    "missing": 161,
+    "twice": 0,
+    "state": "faulty",
+    "headline": "162 tickets. 161 missing. 0 counted twice.",
+    "missingSample": [
+     "JSWCLOUD-27798",
+     "JSWCLOUD-27797",
+     "JSWCLOUD-27796",
+     "JSWCLOUD-27795",
+     "JSWCLOUD-27794"
+    ]
+   },
+   "quickFix": {
+    "rule": "priority != High OR priority is EMPTY",
+    "both": [],
+    "neither": []
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:27.946Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:29.481Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:30.595Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 2,
+   "total": 3002,
+   "at": "2026-12-09T02:37:31.750Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+common%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 178,
+   "total": 178,
+   "at": "2026-12-09T02:37:32.641Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+common%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 1847,
+   "at": "2026-12-09T02:37:33.545Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+common%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 847,
+   "total": 1847,
+   "at": "2026-12-09T02:37:34.666Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:35.758Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:36.893Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3002,
+   "at": "2026-12-09T02:37:38.033Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+HADOOP+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 2,
+   "total": 3002,
+   "at": "2026-12-09T02:37:39.143Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+common%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 178,
+   "total": 178,
+   "at": "2026-12-09T02:37:40.018Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+common+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 2824,
+   "at": "2026-12-09T02:37:41.233Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+common+OR+component+is+EMPTY%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 2824,
+   "at": "2026-12-09T02:37:42.401Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+HADOOP+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+common+OR+component+is+EMPTY%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 824,
+   "total": 2824,
+   "at": "2026-12-09T02:37:43.571Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:44.681Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:45.803Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:47.146Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 371,
+   "total": 3371,
+   "at": "2026-12-09T02:37:48.271Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Feature%2FSAI%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 35,
+   "total": 35,
+   "at": "2026-12-09T02:37:49.204Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 2824,
+   "at": "2026-12-09T02:37:50.106Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 2824,
+   "at": "2026-12-09T02:37:52.154Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 824,
+   "total": 2824,
+   "at": "2026-12-09T02:37:53.802Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:55.078Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:56.356Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3371,
+   "at": "2026-12-09T02:37:57.632Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 371,
+   "total": 3371,
+   "at": "2026-12-09T02:37:58.770Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Feature%2FSAI%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 35,
+   "total": 35,
+   "at": "2026-12-09T02:37:59.690Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3336,
+   "at": "2026-12-09T02:38:00.579Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22+OR+component+is+EMPTY%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3336,
+   "at": "2026-12-09T02:38:01.717Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22+OR+component+is+EMPTY%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3336,
+   "at": "2026-12-09T02:38:03.184Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CASSANDRA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Feature%2FSAI%22+OR+component+is+EMPTY%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 336,
+   "total": 3336,
+   "at": "2026-12-09T02:38:04.325Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CAMEL+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 707,
+   "total": 707,
+   "at": "2026-12-09T02:38:05.625Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CAMEL+AND+resolution+%3D+Unresolved%29+AND+%28fixVersion+%3D+4.25.0%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 372,
+   "total": 372,
+   "at": "2026-12-09T02:38:06.764Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CAMEL+AND+resolution+%3D+Unresolved%29+AND+%28fixVersion+%21%3D+4.25.0%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 121,
+   "total": 121,
+   "at": "2026-12-09T02:38:07.685Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=project+%3D+CAMEL+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 707,
+   "total": 707,
+   "at": "2026-12-09T02:38:08.576Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CAMEL+AND+resolution+%3D+Unresolved%29+AND+%28fixVersion+%3D+4.25.0%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 372,
+   "total": 372,
+   "at": "2026-12-09T02:38:09.688Z"
+  },
+  {
+   "url": "https://issues.apache.org/jira/rest/api/2/search?jql=%28project+%3D+CAMEL+AND+resolution+%3D+Unresolved%29+AND+%28fixversion+%21%3D+4.25.0+OR+fixversion+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 335,
+   "total": 335,
+   "at": "2026-12-09T02:38:10.595Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:11.503Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:14.014Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:15.963Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:18.244Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 89,
+   "total": 4089,
+   "at": "2026-12-09T02:38:20.198Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%3D+Replication%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 393,
+   "total": 393,
+   "at": "2026-12-09T02:38:21.136Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3279,
+   "at": "2026-12-09T02:38:22.449Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3279,
+   "at": "2026-12-09T02:38:24.352Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3279,
+   "at": "2026-12-09T02:38:26.254Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 279,
+   "total": 3279,
+   "at": "2026-12-09T02:38:28.189Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:29.360Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:31.195Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:33.119Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4089,
+   "at": "2026-12-09T02:38:35.037Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 89,
+   "total": 4089,
+   "at": "2026-12-09T02:38:36.912Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%3D+Replication%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 393,
+   "total": 393,
+   "at": "2026-12-09T02:38:37.863Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3696,
+   "at": "2026-12-09T02:38:39.124Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication+OR+component+is+EMPTY%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3696,
+   "at": "2026-12-09T02:38:41.049Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication+OR+component+is+EMPTY%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3696,
+   "at": "2026-12-09T02:38:43.044Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+MDEV+AND+resolution+%3D+Unresolved+AND+created+%3E%3D+2024-01-01%29+AND+%28component+%21%3D+Replication+OR+component+is+EMPTY%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 696,
+   "total": 3696,
+   "at": "2026-12-09T02:38:45.106Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+CONC+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 179,
+   "total": 179,
+   "at": "2026-12-09T02:38:46.669Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+CONC+AND+resolution+%3D+Unresolved%29+AND+%28labels+%3D+performance%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 4,
+   "total": 4,
+   "at": "2026-12-09T02:38:47.698Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+CONC+AND+resolution+%3D+Unresolved%29+AND+%28labels+%21%3D+performance%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 12,
+   "total": 12,
+   "at": "2026-12-09T02:38:48.541Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=project+%3D+CONC+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 179,
+   "total": 179,
+   "at": "2026-12-09T02:38:49.384Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+CONC+AND+resolution+%3D+Unresolved%29+AND+%28labels+%3D+performance%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 4,
+   "total": 4,
+   "at": "2026-12-09T02:38:50.397Z"
+  },
+  {
+   "url": "https://jira.mariadb.org/rest/api/2/search?jql=%28project+%3D+CONC+AND+resolution+%3D+Unresolved%29+AND+%28labels+%21%3D+performance+OR+labels+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 175,
+   "total": 175,
+   "at": "2026-12-09T02:38:51.235Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=project+%3D+JAVA+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 595,
+   "total": 595,
+   "at": "2026-12-09T02:38:52.229Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=%28project+%3D+JAVA+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+Observability%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 6,
+   "total": 6,
+   "at": "2026-12-09T02:38:53.592Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=%28project+%3D+JAVA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+Observability%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 437,
+   "total": 437,
+   "at": "2026-12-09T02:38:54.411Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=project+%3D+JAVA+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 595,
+   "total": 595,
+   "at": "2026-12-09T02:38:55.280Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=%28project+%3D+JAVA+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+Observability%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 6,
+   "total": 6,
+   "at": "2026-12-09T02:38:56.148Z"
+  },
+  {
+   "url": "https://jira.mongodb.org/rest/api/2/search?jql=%28project+%3D+JAVA+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+Observability+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 589,
+   "total": 589,
+   "at": "2026-12-09T02:38:56.944Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:38:57.803Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:38:59.877Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:01.125Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:02.353Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 20,
+   "total": 4020,
+   "at": "2026-12-09T02:39:03.582Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 415,
+   "total": 415,
+   "at": "2026-12-09T02:39:04.469Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:39:05.638Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:39:06.989Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3384,
+   "at": "2026-12-09T02:39:08.207Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22%29&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 384,
+   "total": 3384,
+   "at": "2026-12-09T02:39:09.406Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:10.594Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:11.950Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=2000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:13.296Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=3000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 4020,
+   "at": "2026-12-09T02:39:14.684Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=project+%3D+XWIKI+AND+resolution+%3D+Unresolved&startAt=4000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 20,
+   "total": 4020,
+   "at": "2026-12-09T02:39:16.041Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%3D+%22Development+Issues+only%22%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 415,
+   "total": 415,
+   "at": "2026-12-09T02:39:16.928Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3605,
+   "at": "2026-12-09T02:39:18.241Z"
+  },
+  {
+   "url": "https://jira.xwiki.org/rest/api/2/search?jql=%28project+%3D+XWIKI+AND+resolution+%3D+Unresolved%29+AND+%28component+%21%3D+%22Development+Issues+only%22+OR+component+is+EMPTY%29&startAt=1000&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1000,
+   "total": 3605,
+   "at": "2026-12-09T02:39:19.591Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 162,
+   "total": 162,
+   "at": "2026-12-09T02:39:20.945Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=%28project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved%29+AND+%28priority+%3D+High%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1,
+   "total": 1,
+   "at": "2026-12-09T02:39:22.243Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=%28project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved%29+AND+%28priority+%21%3D+High%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 0,
+   "total": 0,
+   "at": "2026-12-09T02:39:23.164Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 162,
+   "total": 162,
+   "at": "2026-12-09T02:39:24.050Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=%28project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved%29+AND+%28priority+%3D+High%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 1,
+   "total": 1,
+   "at": "2026-12-09T02:39:25.035Z"
+  },
+  {
+   "url": "https://jira.atlassian.com/rest/api/2/search?jql=%28project+%3D+JSWCLOUD+AND+resolution+%3D+Unresolved%29+AND+%28priority+%21%3D+High+OR+priority+is+EMPTY%29&startAt=0&maxResults=1000&fields=status",
+   "status": 200,
+   "got": 0,
+   "total": 0,
+   "at": "2026-12-09T02:39:25.970Z"
+  }
+ ]
+}

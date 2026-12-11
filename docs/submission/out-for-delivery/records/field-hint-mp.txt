@@ -1,0 +1,20 @@
+Copy of docs/reports/out-for-delivery/field-hint-mp.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+  "readAt": "2026-12-09T14:39:10Z",
+  "note": "Rule 33 on the development site. MP is a company-managed project whose 2 screens lack \"Upstream fix\" (self check what=fieldscreens&key=MP). A test work item MP-5 was made there with a Rails link (what=livewake, no assignee), and the panel handler was called for it (what=panel&key=MP-5), as the app, which counts as an admin. The panel answer below holds field: MP, 2 of 2 screens missing. MP-5 was deleted right after (what=delete-livewake).",
+  "panel": {
+    "issueKey": "MP-5",
+    "field": {
+      "projectKey": "MP",
+      "missing": 2,
+      "screens": 2
+    },
+    "trackers": [
+      {
+        "trackedLink": "https://github.com/rails/rails/pull/58875",
+        "verdict": "Not sure"
+      }
+    ]
+  }
+}

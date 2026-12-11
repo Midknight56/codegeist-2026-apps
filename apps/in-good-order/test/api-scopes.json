@@ -1,0 +1,93 @@
+{
+ "DELETE /rest/api/3/issue/{}": [
+  "write:jira-work"
+ ],
+ "DELETE /rest/api/3/issue/{}/properties/{}": [
+  "write:jira-work"
+ ],
+ "DELETE /rest/api/3/project/{}": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/api/3/attachment/content/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/attachment/thumbnail/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/attachment/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}/properties/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/mypermissions": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/search": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}/roledetails": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/workflowscheme": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/api/3/workflowscheme/project": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/servicedeskapi/request/{}": [
+  "read:servicedesk-request"
+ ],
+ "GET /rest/servicedeskapi/request/{}/attachment": [
+  "read:servicedesk-request"
+ ],
+ "GET /rest/servicedeskapi/servicedesk": [
+  "read:servicedesk-request"
+ ],
+ "GET /rest/servicedeskapi/servicedesk/{}/requesttype": [
+  "read:servicedesk-request"
+ ],
+ "GET /rest/servicedeskapi/servicedesk/{}/requesttype/{}/field": [
+  "read:servicedesk-request"
+ ],
+ "POST /rest/api/3/issue": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/attachments": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/comment": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/permissions/check": [],
+ "POST /rest/api/3/project": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/project/{}/role/{}": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/search/jql": [
+  "read:jira-work"
+ ],
+ "POST /rest/api/3/workflows": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/workflows/update": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/servicedeskapi/request": [
+  "write:servicedesk-request"
+ ],
+ "POST /rest/servicedeskapi/request/{}/comment": [
+  "write:servicedesk-request"
+ ],
+ "PUT /rest/api/3/issue/{}/properties/{}": [
+  "write:jira-work"
+ ]
+}

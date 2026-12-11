@@ -1,0 +1,41 @@
+Copy of docs/reports/out-for-delivery/studies/S1-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-08T20:40:27.068Z",
+ "searched": 5143,
+ "namingUpstream": 2237,
+ "kept": 851,
+ "projects": 503,
+ "withARoute": 836,
+ "upstreamItems": 1148,
+ "upstreamNotRead": 22,
+ "anyFixed": 264,
+ "allFixed": 179,
+ "anyWontfix": 92,
+ "anyUntraced": 195,
+ "allOpen": 346,
+ "daysSinceFix": {
+  "median": 90.2,
+  "q1": 25.9,
+  "q3": 616.2,
+  "over30": 186,
+  "over180": 95,
+  "over365": 82
+ },
+ "anyReleased": 156,
+ "anyOnRegistry": 29,
+ "arrived": 156,
+ "notTouchedSinceFix": 90,
+ "deadWait": {
+  "total": 48394,
+  "median": 39,
+  "q3": 202.5
+ },
+ "otherOwnerOfFixed": 218,
+ "share": {
+  "anyFixed": "32%",
+  "anyReleased": "19%"
+ },
+ "reads": 5961,
+ "fromCache": 285
+}

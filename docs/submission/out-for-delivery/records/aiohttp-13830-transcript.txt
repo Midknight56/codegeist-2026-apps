@@ -1,0 +1,30 @@
+Copy of docs/reports/out-for-delivery/aiohttp-13830-transcript.txt (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+Out for Delivery, one run on the link https://github.com/aio-libs/aiohttp/pull/13830
+Read live on 2026-12-09T17:18:51.836Z by the recorder (test/record.test.ts, RECORD=1), replayed here from the saved answers.
+
+Outside reads, in order (HTTP status, address):
+  200 https://api.github.com/repos/aio-libs/aiohttp/issues/13830
+  200 https://api.github.com/repos/aio-libs/aiohttp/pulls/13830
+  200 https://api.github.com/repos/aio-libs/aiohttp/releases?per_page=100&page=1
+  200 https://api.github.com/repos/aio-libs/aiohttp/compare/v3.14.4...e11d2836203a21bec59095498e578d37801027e7
+  404 https://registry.npmjs.org/aiohttp/latest
+  200 https://pypi.org/pypi/aiohttp/json
+  200 https://pypi.org/pypi/aiohttp/3.14.4/json
+
+Stop reached: registry
+Merged: 2026-09-27T19:36:59Z (pull request 13830, commit e11d2836203a21bec59095498e578d37801027e7)
+Release that holds it: v3.14.4 on 2026-10-05T17:34:36Z, known by: notes
+On the registry: aiohttp 3.14.4 on 2026-10-05T17:37:45.079081Z
+Note: The notes of v3.14.4 name pull request 13830. The fix was copied to that release line.
+
+The wake comment it writes:
+The fix this work item waits for can be installed now.
+• Reported 27 Sep 2026
+• Fixed 27 Sep 2026 (pull request 13830)
+• Released v3.14.4 on 5 Oct 2026
+• On the registry as 3.14.4 since 5 Oct 2026, 5:37 PM UTC
+The fix was merged on another branch and copied into v3.14.4.
+Install: pip install aiohttp==3.14.4
+From: https://github.com/aio-libs/aiohttp/pull/13830
+Out for Delivery read this on 9 Dec 2026.

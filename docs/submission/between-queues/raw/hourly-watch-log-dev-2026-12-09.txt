@@ -1,0 +1,19 @@
+# The hourly run on the development site (one-atlas-jxyk.atlassian.net), from: forge logs -e development --since 24h
+# One line per hourly run of scheduledTrigger between-queues-watch. Times are UTC. checked = saved checks run, failed = checks that failed.
+# Until 17:10 UTC the one saved check here is the version 6 check on project BQ (second rule: project = BQ AND component != common). It fails on purpose, so failed = 1.
+# At 17:10 UTC a second saved check was saved on project BQL, the labels sample (filters "BQL common" and "BQL every other label"). From the 17:56 run on, checked = 2.
+INFO    2026-12-09T11:06:00.953Z bcf27073-fe55-4f48-9dd9-94d0057d2d9b watch site: {"at":"2026-12-09T11:06:00.952Z","owners":1,"checked":1,"passed":0,"failed":1,"unread":0,"stopped":false,"ms":2588}
+INFO    2026-12-09T12:05:58.443Z 32ab6eb6-91ae-4990-8fda-06098855bc2b watch site: {"at":"2026-12-09T12:05:58.441Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":519}
+INFO    2026-12-09T13:05:59.102Z 154d09ef-59cc-4831-95b3-c42a1afb03a4 watch site: {"at":"2026-12-09T13:05:59.100Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":519}
+INFO    2026-12-09T14:05:59.309Z c3a38425-d49c-4c42-a252-47a079b96e82 watch site: {"at":"2026-12-09T14:05:59.308Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":576}
+INFO    2026-12-09T15:05:58.519Z 31ff05b6-94dc-4cd3-a00e-abcced568f39 watch site: {"at":"2026-12-09T15:05:58.517Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":555}
+INFO    2026-12-09T15:44:39.358Z a6c5465e-6a09-4ebd-bba6-0d8ca16e7c7f watch site: {"at":"2026-12-09T15:44:39.357Z","owners":1,"checked":1,"passed":0,"failed":1,"unread":0,"stopped":false,"ms":2754}
+INFO    2026-12-09T16:56:18.406Z edb5ca5a-8532-4ba7-8e2b-0fb0174a6e7d watch site: {"at":"2026-12-09T16:56:18.406Z","owners":1,"checked":1,"passed":0,"failed":1,"unread":0,"stopped":false,"ms":2582}
+INFO    2026-12-09T17:56:19.985Z 55667e48-b668-416f-8378-51fe3bdbedf3 watch site: {"at":"2026-12-09T17:56:19.984Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":4071}
+# Read again with forge logs later on 9 Dec 2026. At about 22:18 UTC the Facilities service desk check was saved (gallery 12b), so from the 22:56 run on, checked = 3. The 22:56 UTC run (5:56 PM Jamaica time) is the one the earlier still 14 and gallery 03 showed; since 10 Dec they show the first daily run (raw/daily-watch-log-dev-2026-12-10.txt). At 23:56 the BQ check was a new one, made for still 30; the 1 unread is a check whose filters were deleted after that run.
+INFO    2026-12-09T18:56:18.548Z 3afc559c-0e27-4f3f-b2ab-869c70f18a32 watch site: {"at":"2026-12-09T18:56:18.548Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":3488}
+INFO    2026-12-09T19:56:21.862Z ff60e7ee-6ca5-48eb-826a-2bc4f8206f0a watch site: {"at":"2026-12-09T19:56:21.862Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":6170}
+INFO    2026-12-09T20:56:20.069Z 0a86f98e-1e5f-4db2-88e0-ddefaa51095e watch site: {"at":"2026-12-09T20:56:20.069Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":4589}
+INFO    2026-12-09T21:56:19.725Z 0e0f221d-958d-4709-ad37-518c9553f275 watch site: {"at":"2026-12-09T21:56:19.725Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":3620}
+INFO    2026-12-09T22:56:28.543Z 39d717c6-34f5-487e-b80e-e5dbfcfb74c9 watch site: {"at":"2026-12-09T22:56:28.543Z","owners":1,"checked":3,"passed":0,"failed":3,"unread":0,"stopped":false,"ms":7386}
+INFO    2026-12-09T23:56:21.578Z 8dfc5a3e-388e-41d3-99a3-c1ba31e6482d watch site: {"at":"2026-12-09T23:56:21.578Z","owners":1,"checked":3,"passed":0,"failed":2,"unread":1,"stopped":false,"ms":6484}

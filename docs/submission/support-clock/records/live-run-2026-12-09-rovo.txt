@@ -1,0 +1,5 @@
+Support Clock, the agent in the Rovo chat on a real Jira Cloud site (production install, after the app.rovo deploy), 9 Dec 2026 about 21:11 UTC, asked by hand once.
+The signer's name is shown as <signer> here and pixelated in the picture.
+Question: "Check this Dockerfile: FROM node:20-alpine"
+Answer, word for word: "1 runtime read in Dockerfile. 1 past end of support, 1 of them held by an exception. Dockerfile line 1: FROM node:20-alpine Do not start anything new on it. <signer> signed for Node.js 20 on the billing service only, until 2027-03-15: "The vendor ships the fix in March". Use 22 (long-term support, supported until 2027-04-30)."
+Picture: stills/20-rovo-chat.png

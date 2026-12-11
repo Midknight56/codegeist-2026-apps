@@ -1,0 +1,6 @@
+First Pass on a real Jira Cloud site (free developer site, production install, build from main d43a0d22), done by hand. 10 Dec 2026 UTC.
+Project FPDEMO, Build check tab. Pressed "CountAway 1.2.7, a real public app, not ours".
+Heading: "A public app, read here". Under it: "CountAway 1.2.7 is not your app. It is not added to your release and changes no stamp."
+Result line: "com.santiagorodriguez.countaway 1.2.7: target level 36, 2 permissions, 0 kits."
+Table: package com.santiagorodriguez.countaway; version 1.2.7 (code 16); target level 36; 2 permissions; no native libraries; 16 KB pages n/a; classes.dex 2,351 methods; kits found none; could not read nothing.
+Picture: stills/26-real-site-countaway.png

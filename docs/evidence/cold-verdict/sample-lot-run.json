@@ -1,0 +1,46 @@
+{
+  "lot": "L-2291",
+  "alone": [
+    {
+      "id": "NWD-101",
+      "file": "logger_east_depot.csv",
+      "verdict": "release",
+      "headline": "26 of 72 allowed hours used. 46 hours left. Release.",
+      "rule": "7"
+    },
+    {
+      "id": "NWD-102",
+      "file": "logger_city_store.csv",
+      "verdict": "release",
+      "headline": "31 of 72 allowed hours used. 41 hours left. Release.",
+      "rule": "7"
+    },
+    {
+      "id": "NWD-103",
+      "file": "logger_clinic.csv",
+      "verdict": "release",
+      "headline": "19 of 72 allowed hours used. 53 hours left. Release.",
+      "rule": "7"
+    }
+  ],
+  "lot_result": [
+    {
+      "id": "NWD-101",
+      "verdict": "release",
+      "headline": "26 of 72 allowed hours used. 46 hours left. Release.",
+      "rule": "7"
+    },
+    {
+      "id": "NWD-102",
+      "verdict": "release",
+      "headline": "57 of 72 allowed hours used. 15 hours left. Release.",
+      "rule": "7"
+    },
+    {
+      "id": "NWD-103",
+      "verdict": "hold",
+      "headline": "76 of 72 allowed hours used. Hold for quality.",
+      "rule": "6a"
+    }
+  ]
+}

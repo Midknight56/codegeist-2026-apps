@@ -1,0 +1,9 @@
+{
+  "name": "@cg/engine-cold-verdict",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": { "@cg/kit": "*" },
+  "types": "src/index.ts"
+}

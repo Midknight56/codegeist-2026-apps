@@ -1,0 +1,214 @@
+{
+ "read": "2026-12-09T17:00:13Z",
+ "source": "https://issues.apache.org/jira/rest/api/2/search",
+ "how": "anonymous REST search, maxResults=0, the two JQL totals per project",
+ "rows": [
+  {
+   "project": "HADOOP",
+   "fixed2025": 267,
+   "noComponent": 24,
+   "jqlFixed": "project = HADOOP AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = HADOOP AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "HDFS",
+   "fixed2025": 71,
+   "noComponent": 11,
+   "jqlFixed": "project = HDFS AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = HDFS AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "YARN",
+   "fixed2025": 79,
+   "noComponent": 11,
+   "jqlFixed": "project = YARN AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = YARN AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "MAPREDUCE",
+   "fixed2025": 16,
+   "noComponent": 2,
+   "jqlFixed": "project = MAPREDUCE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = MAPREDUCE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "HIVE",
+   "fixed2025": 521,
+   "noComponent": 229,
+   "jqlFixed": "project = HIVE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = HIVE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "HBASE",
+   "fixed2025": 539,
+   "noComponent": 143,
+   "jqlFixed": "project = HBASE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = HBASE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "SPARK",
+   "fixed2025": 3422,
+   "noComponent": 0,
+   "jqlFixed": "project = SPARK AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = SPARK AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "KAFKA",
+   "fixed2025": 1242,
+   "noComponent": 829,
+   "jqlFixed": "project = KAFKA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = KAFKA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "FLINK",
+   "fixed2025": 1055,
+   "noComponent": 135,
+   "jqlFixed": "project = FLINK AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = FLINK AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "CASSANDRA",
+   "fixed2025": 627,
+   "noComponent": 40,
+   "jqlFixed": "project = CASSANDRA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = CASSANDRA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "ZOOKEEPER",
+   "fixed2025": 67,
+   "noComponent": 8,
+   "jqlFixed": "project = ZOOKEEPER AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = ZOOKEEPER AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "SOLR",
+   "fixed2025": 302,
+   "noComponent": 148,
+   "jqlFixed": "project = SOLR AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = SOLR AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "LUCENE",
+   "fixed2025": 0,
+   "noComponent": 0,
+   "jqlFixed": "project = LUCENE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = LUCENE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "CAMEL",
+   "fixed2025": 1063,
+   "noComponent": 186,
+   "jqlFixed": "project = CAMEL AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = CAMEL AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "ARROW",
+   "fixed2025": 0,
+   "noComponent": 0,
+   "jqlFixed": "project = ARROW AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = ARROW AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "IGNITE",
+   "fixed2025": 2441,
+   "noComponent": 1565,
+   "jqlFixed": "project = IGNITE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = IGNITE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "CALCITE",
+   "fixed2025": 470,
+   "noComponent": 161,
+   "jqlFixed": "project = CALCITE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = CALCITE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "DRILL",
+   "fixed2025": 15,
+   "noComponent": 6,
+   "jqlFixed": "project = DRILL AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = DRILL AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "PHOENIX",
+   "fixed2025": 203,
+   "noComponent": 149,
+   "jqlFixed": "project = PHOENIX AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = PHOENIX AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "NIFI",
+   "fixed2025": 1010,
+   "noComponent": 492,
+   "jqlFixed": "project = NIFI AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = NIFI AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "AIRFLOW",
+   "error": "HTTP Error 400: "
+  },
+  {
+   "project": "BEAM",
+   "fixed2025": 0,
+   "noComponent": 0,
+   "jqlFixed": "project = BEAM AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = BEAM AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "AMBARI",
+   "fixed2025": 150,
+   "noComponent": 90,
+   "jqlFixed": "project = AMBARI AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = AMBARI AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "OOZIE",
+   "fixed2025": 1,
+   "noComponent": 0,
+   "jqlFixed": "project = OOZIE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = OOZIE AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "TEZ",
+   "fixed2025": 41,
+   "noComponent": 41,
+   "jqlFixed": "project = TEZ AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = TEZ AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "KYLIN",
+   "fixed2025": 87,
+   "noComponent": 85,
+   "jqlFixed": "project = KYLIN AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = KYLIN AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "IMPALA",
+   "fixed2025": 580,
+   "noComponent": 182,
+   "jqlFixed": "project = IMPALA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = IMPALA AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "PARQUET",
+   "fixed2025": 0,
+   "noComponent": 0,
+   "jqlFixed": "project = PARQUET AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = PARQUET AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "AVRO",
+   "fixed2025": 84,
+   "noComponent": 11,
+   "jqlFixed": "project = AVRO AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = AVRO AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  },
+  {
+   "project": "THRIFT",
+   "fixed2025": 63,
+   "noComponent": 0,
+   "jqlFixed": "project = THRIFT AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\"",
+   "jqlNoComponent": "project = THRIFT AND resolution = Fixed AND resolutiondate >= \"2025-01-01\" AND resolutiondate < \"2026-01-01\" AND component is EMPTY"
+  }
+ ]
+}

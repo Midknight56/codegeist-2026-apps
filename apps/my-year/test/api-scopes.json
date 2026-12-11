@@ -1,0 +1,66 @@
+{
+ "DELETE /rest/api/3/issue/{}": [
+  "write:jira-work"
+ ],
+ "DELETE /rest/api/3/project/{}": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/api/3/field": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}/comment": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}/transitions": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}/worklog": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/mypermissions": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}/roledetails": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/status": [
+  "read:jira-work"
+ ],
+ "GET /wiki/api/v2/spaces": [
+  "read:space:confluence"
+ ],
+ "GET /wiki/rest/api/search": [
+  "search:confluence"
+ ],
+ "POST /rest/api/3/changelog/bulkfetch": [
+  "read:jira-work"
+ ],
+ "POST /rest/api/3/issue": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/notify": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/transitions": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/permissions/check": [],
+ "POST /rest/api/3/project": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/project/{}/role/{}": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/search/jql": [
+  "read:jira-work"
+ ],
+ "POST /wiki/api/v2/pages": [
+  "write:page:confluence"
+ ]
+}

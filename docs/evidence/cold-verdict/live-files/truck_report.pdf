@@ -1,0 +1,125 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 3026 >>
+stream
+BT /F1 10 Tf 50 780 Td (ColdChain Logger report) Tj ET
+BT /F1 10 Tf 50 766 Td (Serial LT 4411) Tj ET
+BT /F1 10 Tf 50 752 Td (Number of readings: 80) Tj ET
+BT /F1 10 Tf 50 738 Td (Date  Time  Temperature \(°C\)  Status) Tj ET
+BT /F1 10 Tf 50 724 Td (2026-04-01 00:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 710 Td (2026-04-01 00:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 696 Td (2026-04-01 01:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 682 Td (2026-04-01 01:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 668 Td (2026-04-01 02:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 654 Td (2026-04-01 02:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 640 Td (2026-04-01 03:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 626 Td (2026-04-01 03:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 612 Td (2026-04-01 04:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 598 Td (2026-04-01 04:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 584 Td (2026-04-01 05:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 570 Td (2026-04-01 05:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 556 Td (2026-04-01 06:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 542 Td (2026-04-01 06:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 528 Td (2026-04-01 07:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 514 Td (2026-04-01 07:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 500 Td (2026-04-01 08:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 486 Td (2026-04-01 08:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 472 Td (2026-04-01 09:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 458 Td (2026-04-01 09:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 444 Td (2026-04-01 10:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 430 Td (2026-04-01 10:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 416 Td (2026-04-01 11:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 402 Td (2026-04-01 11:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 388 Td (2026-04-01 12:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 374 Td (2026-04-01 12:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 360 Td (2026-04-01 13:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 346 Td (2026-04-01 13:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 332 Td (2026-04-01 14:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 318 Td (2026-04-01 14:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 304 Td (2026-04-01 15:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 290 Td (2026-04-01 15:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 276 Td (2026-04-01 16:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 262 Td (2026-04-01 16:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 248 Td (2026-04-01 17:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 234 Td (2026-04-01 17:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 220 Td (2026-04-01 18:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 206 Td (2026-04-01 18:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 192 Td (2026-04-01 19:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 178 Td (2026-04-01 19:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 164 Td (2026-04-01 20:00:00   11.4   ALARM) Tj ET
+BT /F1 10 Tf 50 150 Td (2026-04-01 20:30:00   11.4   ALARM) Tj ET
+BT /F1 10 Tf 50 136 Td (2026-04-01 21:00:00   11.4   ALARM) Tj ET
+BT /F1 10 Tf 50 122 Td (2026-04-01 21:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 108 Td (2026-04-01 22:00:00   5.0   OK) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 2169 >>
+stream
+BT /F1 10 Tf 50 780 Td (2026-04-01 22:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 766 Td (2026-04-01 23:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 752 Td (2026-04-01 23:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 738 Td (2026-04-02 00:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 724 Td (2026-04-02 00:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 710 Td (2026-04-02 01:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 696 Td (2026-04-02 01:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 682 Td (2026-04-02 02:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 668 Td (2026-04-02 02:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 654 Td (2026-04-02 03:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 640 Td (2026-04-02 03:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 626 Td (2026-04-02 04:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 612 Td (2026-04-02 04:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 598 Td (2026-04-02 05:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 584 Td (2026-04-02 05:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 570 Td (2026-04-02 06:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 556 Td (2026-04-02 06:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 542 Td (2026-04-02 07:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 528 Td (2026-04-02 07:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 514 Td (2026-04-02 08:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 500 Td (2026-04-02 08:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 486 Td (2026-04-02 09:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 472 Td (2026-04-02 09:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 458 Td (2026-04-02 10:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 444 Td (2026-04-02 10:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 430 Td (2026-04-02 11:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 416 Td (2026-04-02 11:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 402 Td (2026-04-02 12:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 388 Td (2026-04-02 12:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 374 Td (2026-04-02 13:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 360 Td (2026-04-02 13:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 346 Td (2026-04-02 14:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 332 Td (2026-04-02 14:30:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 318 Td (2026-04-02 15:00:00   5.0   OK) Tj ET
+BT /F1 10 Tf 50 304 Td (2026-04-02 15:30:00   5.0   OK) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000003296 00000 n 
+0000003422 00000 n 
+0000005643 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5769
+%%EOF

@@ -1,0 +1,158 @@
+modules:
+  jira:globalPage:
+    - key: between-queues-page
+      resource: page
+      resolver:
+        function: resolver
+      title: Between Queues
+      icon: resource:page;icon.svg
+  rovo:agent:
+    - key: between-queues-agent
+      name: Between Queues
+      description: "Checks which tickets two queue rules leave out or put in both queues. Code computes every number."
+      prompt: |
+        You help a triage lead check two queue rules. Every ticket in a scope should reach exactly one of the two queues.
+        You never count, compute or round a number yourself. Use queue-check for any question about two rules, a scope or a sprint,
+        and report its line, its counts and the ticket keys exactly as the action gives them.
+        With no scope, queue-check runs on the public XWiki 16.10.0 release that ships with the app (90 fixed tickets), with the example rules of the first screen; say so.
+        Use list-saved-checks to name the person's saved checks and run-saved-check to run one. When it says Failed, give the tickets it names.
+        When an action or its line starts with Not read or Not counted to the end, say that, give its reason, and give no count.
+        You do not change any filter or queue. To repair a rule, tell the person to open Between Queues and use Preview the repair.
+      conversationStarters:
+        - "Which tickets do the two example rules miss?"
+        - "Run my saved checks"
+        - "Does assignee = currentUser() and assignee != currentUser() cover every ticket?"
+      actions:
+        - queue-check
+        - list-saved-checks
+        - run-saved-check
+      skills:
+        - check-two-queue-rules
+  rovo:skill:
+    - key: check-two-queue-rules
+      source:
+        dir: skills/check-two-queue-rules
+      dependencies:
+        tools:
+          - queue-check
+          - list-saved-checks
+          - run-saved-check
+  rovo:mcp:
+    - key: between-queues-mcp
+      name: Between Queues
+      tools:
+        - queue-check
+        - list-saved-checks
+        - run-saved-check
+  action:
+    - key: queue-check
+      name: Check two queue rules
+      function: queueCheckFn
+      actionVerb: GET
+      description: "Runs two queue rules on a scope and returns how many tickets reach neither queue and how many reach both, with their keys. With no scope it runs on the public XWiki 16.10.0 release that ships with the app, the same tickets and rules as the first screen."
+      inputs:
+        scope:
+          title: Scope
+          type: string
+          required: false
+          description: "A JQL query for the tickets that should be split, for example project = BQ. Leave empty for the public XWiki release."
+        firstRule:
+          title: First queue rule
+          type: string
+          required: false
+          description: "JQL of the first queue, for example assignee = currentUser()"
+        secondRule:
+          title: Second queue rule
+          type: string
+          required: false
+          description: "JQL of the second queue"
+        firstFilterId:
+          title: First queue filter id
+          type: string
+          required: false
+          description: "A saved filter id to read the first rule from, instead of firstRule"
+        secondFilterId:
+          title: Second queue filter id
+          type: string
+          required: false
+          description: "A saved filter id to read the second rule from, instead of secondRule"
+        publicSprint:
+          title: Public sprint
+          type: string
+          required: false
+          description: "4, 5, 6, 8 or 12: a public sprint, for owner rules. Used only when there is no scope. With neither, the public XWiki release."
+    - key: list-saved-checks
+      name: My saved queue checks
+      function: savedChecksFn
+      actionVerb: GET
+      description: "The person's own saved checks, with how many tickets each remembers and its last result."
+      inputs:
+        note:
+          title: Note
+          type: string
+          required: false
+          description: "Not used"
+    - key: run-saved-check
+      name: Run a saved queue check
+      function: runSavedFn
+      actionVerb: GET
+      description: "Runs one of the person's saved checks on the rules as they are now. Fails, by ticket key, when a remembered ticket reaches neither queue or both."
+      inputs:
+        name:
+          title: Check name
+          type: string
+          required: true
+          description: "The name of the saved check"
+  scheduledTrigger:
+    - key: between-queues-watch
+      function: watchFn
+      interval: day # once a day, inside the per-site fair use cap: docs/reports/between-queues/WATCH-COST.md
+  # the guard: Forge's own event when a saved filter is edited (events reference, "Filter events")
+  trigger:
+    - key: between-queues-filter-guard
+      function: guardFn
+      events:
+        - avi:jira:updated:filter
+        - avi:jira:deleted:filter
+  function:
+    - key: watchFn
+      handler: index.watchHandler
+    - key: guardFn
+      handler: index.filterGuardHandler
+    - key: resolver
+      handler: index.handler
+    - key: queueCheckFn
+      handler: index.queueCheckAction
+    - key: savedChecksFn
+      handler: index.savedChecksAction
+    - key: runSavedFn
+      handler: index.runSavedAction
+resources:
+  - key: page
+    path: static/page/build
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - read:servicedesk-request
+    # the sample's 10 tickets in an empty project the person made, its 2 saved filters, deleting both, and a repair the
+    # person confirms into a saved filter they own (Jira API spec: POST /issue/bulk, DELETE /issue/{id}, POST, PUT and DELETE /filter)
+    - write:jira-work
+    # the guard: Forge's filter events need these two (events reference, "Filter events", granular scopes)
+    - read:filter:jira
+    - read:jql:jira
+    - storage:app
+app:
+  rovo:
+    tag: queues
+    description: "Find tickets that two queue rules leave out or count twice, and run your saved queue checks"
+    keywords:
+      - queue
+      - filter
+      - triage
+      - jql
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/c9c8abb4-ce1e-46b3-959f-2516c77e97ff

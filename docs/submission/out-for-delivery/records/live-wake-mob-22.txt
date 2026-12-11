@@ -1,0 +1,42 @@
+{
+ "readAt": "2026-12-09T10:02Z",
+ "site": "development site of the app",
+ "key": "MOB-22",
+ "project": "MOB (Mobile Application), an ordinary project on the site, not the starter project",
+ "created": "2026-12-09T04:59:39.584-0500",
+ "summary": "Media import shows a wrong error when a site sends broken JSON",
+ "status": "Parking lot",
+ "assignee": "(a person; name removed)",
+ "flaggedNow": null,
+ "upstreamFix": "On the registry",
+ "upstreamFixNote": "The field is not on the MOB screens, so a plain read leaves it out; its value is from the history below.",
+ "descriptionHtml": "<p>Our media import uses yt-dlp as a library. When a site sends broken JSON, the error we log points at the wrong place, so support cannot tell what failed. Blocked by <a href=\"https://github.com/yt-dlp/yt-dlp/issues/17840\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/yt-dlp/yt-dlp/issues/17840</a>.</p>",
+ "comment": {
+  "author": "out-for-delivery",
+  "created": "2026-12-09T04:59:43.877-0500",
+  "bodyHtml": "<p><a href=\"#\" class=\"user-hover\">@assignee (name removed)</a> The fix this work item waits for can be installed now.</p>\n\n<p>Reported 17 Oct 2026. Fixed 1 Dec 2026 (pull request 17840). Released 2026.12.06 on 6 Dec 2026. On the registry as 2026.12.06 since 6 Dec 2026, 1:09 AM UTC.</p>\n\n<p>Install: pip install yt-dlp==2026.12.06</p>\n\n<p>From: <a href=\"https://github.com/yt-dlp/yt-dlp/pull/17840\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/yt-dlp/yt-dlp/pull/17840</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+ },
+ "history": [
+  {
+   "at": "2026-12-09T04:59:40.962-0500",
+   "by": "out-for-delivery",
+   "field": "Flagged",
+   "from": null,
+   "to": "Impediment"
+  },
+  {
+   "at": "2026-12-09T04:59:43.418-0500",
+   "by": "out-for-delivery",
+   "field": "Upstream fix",
+   "from": "",
+   "to": "On the registry"
+  },
+  {
+   "at": "2026-12-09T04:59:44.478-0500",
+   "by": "out-for-delivery",
+   "field": "Flagged",
+   "from": "Impediment",
+   "to": ""
+  }
+ ]
+}

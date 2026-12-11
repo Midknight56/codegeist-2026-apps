@@ -1,0 +1,20 @@
+Support Clock on a real Jira Cloud site (free developer site, production install), done by hand. Dates and times are UTC.
+The signer's name is shown as <signer> here and hidden in the pictures.
+
+The change, 9 Dec 2026 about 6:55 PM: opened the card "Node.js 20 on the billing service" (SCDEMO-1, support ended 30 Apr 2026), pressed Exception,
+reason "The vendor ships the fix in March", ends on 15 Mar 2027 (the date the form offered), Save the exception.
+The site already held the starter data and one earlier exception (PostgreSQL 13 behind billing, until 15 Mar 2027).
+
+The pictures, 10 Dec 2026 about 2:30 AM, build from main d43a0d22:
+Board: "61 components. 12 are past end of support. 9 more end within 90 days." and "12 past support with nobody's name on it. 2 signed for."
+Button "Review the 12 past support items".
+Picture: stills/22-real-site-starter-board.png
+The card: "Exception until 15 Mar 2027, approved by <signer>".
+Picture: stills/23-real-site-exception-signed.png
+Check a file, file name Dockerfile, three lines: FROM node:20-alpine / FROM postgres:13 / FROM python:3.9-slim. Pressed Check it.
+Answer, word for word:
+"3 runtimes read in Dockerfile. 3 past end of support, 2 of them held by an exception."
+Node.js 20, line 1: "Do not start anything new on it. <signer> signed for Node.js 20 on the billing service only, until 15 Mar 2027: "The vendor ships the fix in March". Use 22 (long-term support, supported until 30 Apr 2027)." Support ended on 30 Apr 2026.
+PostgreSQL 13, line 2: "Do not start anything new on it. <signer> signed for PostgreSQL 13 behind billing only, until 15 Mar 2027: "Billing moves to PostgreSQL 17 in the March release; vendor extended support bought until then". Use 15 (supported until 11 Nov 2027)." Support ended on 13 Nov 2025.
+Python 3.9, line 3: "Do not use. Support ended 31 Oct 2025 and nobody has signed for it. Use 3.11 (supported until 31 Oct 2027)."
+Picture: stills/24-real-site-check-a-file.png

@@ -1,0 +1,6918 @@
+{
+ "read": "2026-12-09T02:27:33+00:00",
+ "rows": [
+  {
+   "host": "issues.apache.org/jira",
+   "project": "KAFKA",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 5532,
+   "a": 79,
+   "b": 2362,
+   "both": 0,
+   "empty": 3091,
+   "b_fix": 5453,
+   "both_fix": 0,
+   "neither": 3091,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "KAFKA",
+   "field": "component",
+   "value": "clients",
+   "total": 5532,
+   "a": 621,
+   "b": 2947,
+   "both": 0,
+   "empty": 1964,
+   "b_fix": 4911,
+   "both_fix": 0,
+   "neither": 1964,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "KAFKA",
+   "field": "fixVersion",
+   "value": "4.5.0",
+   "total": 5532,
+   "a": 77,
+   "b": 108,
+   "both": 0,
+   "empty": 5347,
+   "b_fix": 5455,
+   "both_fix": 0,
+   "neither": 5347,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "KAFKA",
+   "field": "labels",
+   "value": "need-kip",
+   "total": 5532,
+   "a": 72,
+   "b": 1112,
+   "both": 0,
+   "empty": 4348,
+   "b_fix": 5460,
+   "both_fix": 0,
+   "neither": 4348,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "KAFKA",
+   "field": "priority",
+   "value": "Major",
+   "total": 5532,
+   "a": 3646,
+   "b": 1885,
+   "both": 0,
+   "empty": 1,
+   "b_fix": 1886,
+   "both_fix": 0,
+   "neither": 1,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "SPARK",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 3349,
+   "a": 14,
+   "b": 117,
+   "both": 0,
+   "empty": 3218,
+   "b_fix": 3335,
+   "both_fix": 0,
+   "neither": 3218,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "SPARK",
+   "field": "component",
+   "value": "SQL",
+   "total": 3349,
+   "a": 1637,
+   "b": 1710,
+   "both": 0,
+   "empty": 2,
+   "b_fix": 1712,
+   "both_fix": 0,
+   "neither": 2,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "SPARK",
+   "field": "fixVersion",
+   "value": "connect-rust-4.4.0",
+   "total": 3349,
+   "a": 20,
+   "b": 44,
+   "both": 0,
+   "empty": 3285,
+   "b_fix": 3329,
+   "both_fix": 0,
+   "neither": 3285,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "SPARK",
+   "field": "labels",
+   "value": "pull-request-available",
+   "total": 3349,
+   "a": 1743,
+   "b": 73,
+   "both": 0,
+   "empty": 1533,
+   "b_fix": 1606,
+   "both_fix": 0,
+   "neither": 1533,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "SPARK",
+   "field": "priority",
+   "value": "Major",
+   "total": 3349,
+   "a": 2696,
+   "b": 653,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 653,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HIVE",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 8081,
+   "a": 11,
+   "b": 3357,
+   "both": 0,
+   "empty": 4713,
+   "b_fix": 8070,
+   "both_fix": 0,
+   "neither": 4713,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HIVE",
+   "field": "component",
+   "value": "Iceberg integration",
+   "total": 8081,
+   "a": 72,
+   "b": 4645,
+   "both": 0,
+   "empty": 3364,
+   "b_fix": 8009,
+   "both_fix": 0,
+   "neither": 3364,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HIVE",
+   "field": "fixVersion",
+   "skipped": "no value in the sample page"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HIVE",
+   "field": "labels",
+   "value": "pull-request-available",
+   "total": 8081,
+   "a": 849,
+   "b": 425,
+   "both": 0,
+   "empty": 6807,
+   "b_fix": 7232,
+   "both_fix": 0,
+   "neither": 6807,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HIVE",
+   "field": "priority",
+   "value": "Major",
+   "total": 8081,
+   "a": 6468,
+   "b": 1613,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 1613,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "FLINK",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 7841,
+   "a": 17,
+   "b": 1455,
+   "both": 0,
+   "empty": 6369,
+   "b_fix": 7824,
+   "both_fix": 0,
+   "neither": 6369,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "FLINK",
+   "field": "component",
+   "value": "Table SQL / Planner",
+   "total": 7841,
+   "a": 656,
+   "b": 6572,
+   "both": 0,
+   "empty": 613,
+   "b_fix": 7185,
+   "both_fix": 0,
+   "neither": 613,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "FLINK",
+   "field": "fixVersion",
+   "value": "2.5.0",
+   "total": 7841,
+   "a": 572,
+   "b": 273,
+   "both": 0,
+   "empty": 6996,
+   "b_fix": 7269,
+   "both_fix": 0,
+   "neither": 6996,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "FLINK",
+   "field": "labels",
+   "value": "pull-request-available",
+   "total": 7841,
+   "a": 2294,
+   "b": 1993,
+   "both": 0,
+   "empty": 3554,
+   "b_fix": 5547,
+   "both_fix": 0,
+   "neither": 3554,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "FLINK",
+   "field": "priority",
+   "value": "Major",
+   "total": 7841,
+   "a": 4375,
+   "b": 3466,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 3466,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CASSANDRA",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 3371,
+   "a": 31,
+   "b": 1057,
+   "both": 0,
+   "empty": 2283,
+   "b_fix": 3340,
+   "both_fix": 0,
+   "neither": 2283,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CASSANDRA",
+   "field": "component",
+   "value": "Feature/SAI",
+   "total": 3371,
+   "a": 35,
+   "b": 2824,
+   "both": 0,
+   "empty": 512,
+   "b_fix": 3336,
+   "both_fix": 0,
+   "neither": 512,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CASSANDRA",
+   "field": "fixVersion",
+   "value": "7.x",
+   "total": 3371,
+   "a": 851,
+   "b": 428,
+   "both": 0,
+   "empty": 2092,
+   "b_fix": 2520,
+   "both_fix": 0,
+   "neither": 2092,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CASSANDRA",
+   "field": "labels",
+   "value": "green_ci",
+   "total": 3371,
+   "a": 13,
+   "b": 541,
+   "both": 0,
+   "empty": 2817,
+   "b_fix": 3358,
+   "both_fix": 0,
+   "neither": 2817,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CASSANDRA",
+   "field": "priority",
+   "value": "Normal",
+   "total": 3371,
+   "a": 2654,
+   "b": 717,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 717,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HBASE",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 2852,
+   "a": 18,
+   "b": 1300,
+   "both": 0,
+   "empty": 1534,
+   "b_fix": 2834,
+   "both_fix": 0,
+   "neither": 1534,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HBASE",
+   "field": "component",
+   "value": "backup&restore",
+   "total": 2852,
+   "a": 70,
+   "b": 1639,
+   "both": 0,
+   "empty": 1143,
+   "b_fix": 2782,
+   "both_fix": 0,
+   "neither": 1143,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HBASE",
+   "field": "fixVersion",
+   "value": "4.0.0-alpha-1",
+   "total": 2852,
+   "a": 138,
+   "b": 43,
+   "both": 0,
+   "empty": 2671,
+   "b_fix": 2714,
+   "both_fix": 0,
+   "neither": 2671,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HBASE",
+   "field": "labels",
+   "value": "pull-request-available",
+   "total": 2852,
+   "a": 312,
+   "b": 181,
+   "both": 0,
+   "empty": 2359,
+   "b_fix": 2540,
+   "both_fix": 0,
+   "neither": 2359,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HBASE",
+   "field": "priority",
+   "value": "Major",
+   "total": 2852,
+   "a": 1994,
+   "b": 858,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 858,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CAMEL",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 707,
+   "a": 63,
+   "b": 127,
+   "both": 0,
+   "empty": 517,
+   "b_fix": 644,
+   "both_fix": 0,
+   "neither": 517,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CAMEL",
+   "field": "component",
+   "value": "test-infra",
+   "total": 707,
+   "a": 18,
+   "b": 569,
+   "both": 0,
+   "empty": 120,
+   "b_fix": 689,
+   "both_fix": 0,
+   "neither": 120,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CAMEL",
+   "field": "fixVersion",
+   "value": "4.25.0",
+   "total": 707,
+   "a": 372,
+   "b": 121,
+   "both": 0,
+   "empty": 214,
+   "b_fix": 335,
+   "both_fix": 0,
+   "neither": 214,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CAMEL",
+   "field": "labels",
+   "value": "camel-spiffe",
+   "total": 707,
+   "a": 1,
+   "b": 21,
+   "both": 0,
+   "empty": 685,
+   "b_fix": 706,
+   "both_fix": 0,
+   "neither": 685,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "CAMEL",
+   "field": "priority",
+   "value": "Minor",
+   "total": 707,
+   "a": 477,
+   "b": 230,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 230,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HADOOP",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 3002,
+   "a": 15,
+   "b": 1188,
+   "both": 0,
+   "empty": 1799,
+   "b_fix": 2987,
+   "both_fix": 0,
+   "neither": 1799,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HADOOP",
+   "field": "component",
+   "value": "common",
+   "total": 3002,
+   "a": 178,
+   "b": 1847,
+   "both": 0,
+   "empty": 977,
+   "b_fix": 2824,
+   "both_fix": 0,
+   "neither": 977,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HADOOP",
+   "field": "fixVersion",
+   "value": "3.5.1",
+   "total": 3002,
+   "a": 13,
+   "b": 40,
+   "both": 0,
+   "empty": 2949,
+   "b_fix": 2989,
+   "both_fix": 0,
+   "neither": 2949,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HADOOP",
+   "field": "labels",
+   "value": "pull-request-available",
+   "total": 3002,
+   "a": 409,
+   "b": 361,
+   "both": 0,
+   "empty": 2232,
+   "b_fix": 2593,
+   "both_fix": 0,
+   "neither": 2232,
+   "neither_fix": 0
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "project": "HADOOP",
+   "field": "priority",
+   "value": "Major",
+   "total": 3002,
+   "a": 2076,
+   "b": 926,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 926,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRACLOUD",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 8018,
+   "a": 6,
+   "b": 655,
+   "both": 0,
+   "empty": 7357,
+   "b_fix": 8012,
+   "both_fix": 0,
+   "neither": 7357,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRACLOUD",
+   "field": "component",
+   "value": "Administration - Fields, Work Types, Screens, Schemes and Priorities",
+   "total": 8018,
+   "a": 388,
+   "b": 7601,
+   "both": 0,
+   "empty": 29,
+   "b_fix": 7630,
+   "both_fix": 0,
+   "neither": 29,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRACLOUD",
+   "field": "fixVersion",
+   "skipped": "no value in the sample page"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRACLOUD",
+   "field": "labels",
+   "value": "ecohelp",
+   "total": 8018,
+   "a": 178,
+   "b": 1618,
+   "both": 0,
+   "empty": 6222,
+   "b_fix": 7840,
+   "both_fix": 0,
+   "neither": 6222,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRACLOUD",
+   "field": "priority",
+   "value": "Low",
+   "total": 8018,
+   "a": 1536,
+   "b": 554,
+   "both": 0,
+   "empty": 5,
+   "b_fix": 559,
+   "both_fix": 0,
+   "neither": 5928,
+   "neither_fix": 5923
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSWCLOUD",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 162,
+   "a": 2,
+   "b": 7,
+   "both": 0,
+   "empty": 153,
+   "b_fix": 160,
+   "both_fix": 0,
+   "neither": 153,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSWCLOUD",
+   "field": "component",
+   "value": "Live Plan (Advanced Roadmaps)",
+   "total": 162,
+   "a": 12,
+   "b": 82,
+   "both": 0,
+   "empty": 68,
+   "b_fix": 150,
+   "both_fix": 0,
+   "neither": 68,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSWCLOUD",
+   "field": "fixVersion",
+   "skipped": "no value in the sample page"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSWCLOUD",
+   "field": "labels",
+   "value": "next-gen-subbie",
+   "total": 162,
+   "a": 9,
+   "b": 70,
+   "both": 0,
+   "empty": 83,
+   "b_fix": 153,
+   "both_fix": 0,
+   "neither": 83,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSWCLOUD",
+   "field": "priority",
+   "value": "High",
+   "total": 162,
+   "a": 1,
+   "b": 0,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 0,
+   "both_fix": 0,
+   "neither": 161,
+   "neither_fix": 161
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "CONFCLOUD",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 6395,
+   "a": 7,
+   "b": 807,
+   "both": 0,
+   "empty": 5581,
+   "b_fix": 6388,
+   "both_fix": 0,
+   "neither": 5581,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "CONFCLOUD",
+   "field": "component",
+   "value": "Database",
+   "total": 6395,
+   "a": 294,
+   "b": 6087,
+   "both": 0,
+   "empty": 14,
+   "b_fix": 6101,
+   "both_fix": 0,
+   "neither": 14,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "CONFCLOUD",
+   "field": "fixVersion",
+   "skipped": "no value in the sample page"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "CONFCLOUD",
+   "field": "labels",
+   "value": "ecohelp",
+   "total": 6395,
+   "a": 250,
+   "b": 1397,
+   "both": 0,
+   "empty": 4748,
+   "b_fix": 6145,
+   "both_fix": 0,
+   "neither": 4748,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "CONFCLOUD",
+   "field": "priority",
+   "value": "Low",
+   "total": 6395,
+   "a": 1535,
+   "b": 412,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 412,
+   "both_fix": 0,
+   "neither": 4448,
+   "neither_fix": 4448
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSDCLOUD",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 5205,
+   "a": 2,
+   "b": 771,
+   "both": 0,
+   "empty": 4432,
+   "b_fix": 5203,
+   "both_fix": 0,
+   "neither": 4432,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSDCLOUD",
+   "field": "component",
+   "value": "Customer Portal - Help Center",
+   "total": 5205,
+   "a": 248,
+   "b": 4854,
+   "both": 0,
+   "empty": 103,
+   "b_fix": 4957,
+   "both_fix": 0,
+   "neither": 103,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSDCLOUD",
+   "field": "fixVersion",
+   "skipped": "no value in the sample page"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSDCLOUD",
+   "field": "labels",
+   "value": "JPNS-REVIEWED",
+   "total": 5205,
+   "a": 42,
+   "b": 915,
+   "both": 0,
+   "empty": 4248,
+   "b_fix": 5163,
+   "both_fix": 0,
+   "neither": 4248,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JSDCLOUD",
+   "field": "priority",
+   "value": "Low",
+   "total": 5205,
+   "a": 278,
+   "b": 128,
+   "both": 0,
+   "empty": 5,
+   "b_fix": 133,
+   "both_fix": 0,
+   "neither": 4799,
+   "neither_fix": 4794
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRASERVER",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 8172,
+   "a": 3,
+   "b": 267,
+   "both": 0,
+   "empty": 7902,
+   "b_fix": 8169,
+   "both_fix": 0,
+   "neither": 7902,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRASERVER",
+   "field": "component",
+   "value": "Dashboard & Gadgets",
+   "total": 8172,
+   "a": 337,
+   "b": 6950,
+   "both": 0,
+   "empty": 885,
+   "b_fix": 7835,
+   "both_fix": 0,
+   "neither": 885,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRASERVER",
+   "field": "fixVersion",
+   "value": "11.3.16",
+   "total": 8172,
+   "a": 1,
+   "b": 45,
+   "both": 0,
+   "empty": 8126,
+   "b_fix": 8171,
+   "both_fix": 0,
+   "neither": 8126,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRASERVER",
+   "field": "labels",
+   "value": "JPNS-REVIEWED",
+   "total": 8172,
+   "a": 6,
+   "b": 3828,
+   "both": 0,
+   "empty": 4338,
+   "b_fix": 8166,
+   "both_fix": 0,
+   "neither": 4338,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.atlassian.com",
+   "project": "JRASERVER",
+   "field": "priority",
+   "value": "Low",
+   "total": 8172,
+   "a": 2739,
+   "b": 423,
+   "both": 0,
+   "empty": 2,
+   "b_fix": 425,
+   "both_fix": 0,
+   "neither": 5010,
+   "neither_fix": 5008
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "SERVER",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 14980,
+   "a": 50,
+   "b": 5630,
+   "both": 0,
+   "empty": 9300,
+   "b_fix": 14930,
+   "both_fix": 0,
+   "neither": 9300,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "SERVER",
+   "field": "component",
+   "value": "Bazel",
+   "total": 14980,
+   "a": 13,
+   "b": 2272,
+   "both": 0,
+   "empty": 12695,
+   "b_fix": 14967,
+   "both_fix": 0,
+   "neither": 12695,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "SERVER",
+   "field": "fixVersion",
+   "value": "9.1.0-rc0",
+   "total": 14980,
+   "a": 105,
+   "b": 179,
+   "both": 0,
+   "empty": 14696,
+   "b_fix": 14875,
+   "both_fix": 0,
+   "neither": 14696,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "SERVER",
+   "field": "labels",
+   "value": "M2",
+   "total": 14980,
+   "a": 50,
+   "b": 6808,
+   "both": 0,
+   "empty": 8122,
+   "b_fix": 14930,
+   "both_fix": 0,
+   "neither": 8122,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "SERVER",
+   "field": "priority",
+   "value": "Major - P3",
+   "total": 14980,
+   "a": 13577,
+   "b": 1253,
+   "both": 0,
+   "empty": 150,
+   "b_fix": 1403,
+   "both_fix": 0,
+   "neither": 150,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "JAVA",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 595,
+   "a": 17,
+   "b": 76,
+   "both": 0,
+   "empty": 502,
+   "b_fix": 578,
+   "both_fix": 0,
+   "neither": 502,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "JAVA",
+   "field": "component",
+   "value": "Observability",
+   "total": 595,
+   "a": 6,
+   "b": 437,
+   "both": 0,
+   "empty": 152,
+   "b_fix": 589,
+   "both_fix": 0,
+   "neither": 152,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "JAVA",
+   "field": "fixVersion",
+   "value": "6.0.0",
+   "total": 595,
+   "a": 9,
+   "b": 0,
+   "both": 0,
+   "empty": 586,
+   "b_fix": 586,
+   "both_fix": 0,
+   "neither": 586,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "JAVA",
+   "field": "labels",
+   "value": "tech-debt",
+   "total": 595,
+   "a": 93,
+   "b": 113,
+   "both": 0,
+   "empty": 389,
+   "b_fix": 502,
+   "both_fix": 0,
+   "neither": 389,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "JAVA",
+   "field": "priority",
+   "value": "Unknown",
+   "total": 595,
+   "a": 258,
+   "b": 337,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 337,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "PYTHON",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 418,
+   "a": 15,
+   "b": 23,
+   "both": 0,
+   "empty": 380,
+   "b_fix": 403,
+   "both_fix": 0,
+   "neither": 380,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "PYTHON",
+   "field": "component",
+   "value": "Infrastructure",
+   "total": 418,
+   "a": 33,
+   "b": 192,
+   "both": 0,
+   "empty": 193,
+   "b_fix": 385,
+   "both_fix": 0,
+   "neither": 193,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "PYTHON",
+   "field": "fixVersion",
+   "value": "4.18.0",
+   "total": 418,
+   "a": 1,
+   "b": 25,
+   "both": 0,
+   "empty": 392,
+   "b_fix": 417,
+   "both_fix": 0,
+   "neither": 392,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "PYTHON",
+   "field": "labels",
+   "value": "greenerbuild",
+   "total": 418,
+   "a": 38,
+   "b": 103,
+   "both": 0,
+   "empty": 277,
+   "b_fix": 380,
+   "both_fix": 0,
+   "neither": 277,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "project": "PYTHON",
+   "field": "priority",
+   "value": "Major - P3",
+   "total": 418,
+   "a": 156,
+   "b": 262,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 262,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MDEV",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 10122,
+   "a": 348,
+   "b": 7294,
+   "both": 0,
+   "empty": 2480,
+   "b_fix": 9774,
+   "both_fix": 0,
+   "neither": 2480,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MDEV",
+   "field": "component",
+   "value": "Replication",
+   "total": 10122,
+   "a": 766,
+   "b": 7750,
+   "both": 0,
+   "empty": 1606,
+   "b_fix": 9356,
+   "both_fix": 0,
+   "neither": 1606,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MDEV",
+   "field": "fixVersion",
+   "value": "13.3",
+   "total": 10122,
+   "a": 325,
+   "b": 7127,
+   "both": 0,
+   "empty": 2670,
+   "b_fix": 9797,
+   "both_fix": 0,
+   "neither": 2670,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MDEV",
+   "field": "labels",
+   "value": "reproduction_mtr",
+   "total": 10122,
+   "a": 297,
+   "b": 4123,
+   "both": 0,
+   "empty": 5702,
+   "b_fix": 9825,
+   "both_fix": 0,
+   "neither": 5702,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MDEV",
+   "field": "priority",
+   "value": "Major",
+   "total": 10122,
+   "a": 7040,
+   "b": 3082,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 3082,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "CONC",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 179,
+   "a": 177,
+   "b": 2,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 2,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "CONC",
+   "field": "component",
+   "value": "Prepared Statements",
+   "total": 179,
+   "a": 12,
+   "b": 49,
+   "both": 0,
+   "empty": 118,
+   "b_fix": 167,
+   "both_fix": 0,
+   "neither": 118,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "CONC",
+   "field": "fixVersion",
+   "value": "3.4",
+   "total": 179,
+   "a": 30,
+   "b": 21,
+   "both": 0,
+   "empty": 128,
+   "b_fix": 149,
+   "both_fix": 0,
+   "neither": 128,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "CONC",
+   "field": "labels",
+   "value": "performance",
+   "total": 179,
+   "a": 4,
+   "b": 12,
+   "both": 0,
+   "empty": 163,
+   "b_fix": 175,
+   "both_fix": 0,
+   "neither": 163,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "CONC",
+   "field": "priority",
+   "value": "Major",
+   "total": 179,
+   "a": 130,
+   "b": 49,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 49,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MXS",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 216,
+   "a": 21,
+   "b": 83,
+   "both": 0,
+   "empty": 112,
+   "b_fix": 195,
+   "both_fix": 0,
+   "neither": 112,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MXS",
+   "field": "component",
+   "value": "exasol-cdc",
+   "total": 216,
+   "a": 12,
+   "b": 118,
+   "both": 0,
+   "empty": 86,
+   "b_fix": 204,
+   "both_fix": 0,
+   "neither": 86,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MXS",
+   "field": "fixVersion",
+   "value": "26.10",
+   "total": 216,
+   "a": 14,
+   "b": 38,
+   "both": 0,
+   "empty": 164,
+   "b_fix": 202,
+   "both_fix": 0,
+   "neither": 164,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MXS",
+   "field": "labels",
+   "value": "exa_cdc",
+   "total": 216,
+   "a": 2,
+   "b": 21,
+   "both": 0,
+   "empty": 193,
+   "b_fix": 214,
+   "both_fix": 0,
+   "neither": 193,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.mariadb.org",
+   "project": "MXS",
+   "field": "priority",
+   "value": "Major",
+   "total": 216,
+   "a": 171,
+   "b": 45,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 45,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XWIKI",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 4020,
+   "a": 47,
+   "b": 345,
+   "both": 0,
+   "empty": 3628,
+   "b_fix": 3973,
+   "both_fix": 0,
+   "neither": 3628,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XWIKI",
+   "field": "component",
+   "value": "Development Issues only",
+   "total": 4020,
+   "a": 415,
+   "b": 3384,
+   "both": 0,
+   "empty": 221,
+   "b_fix": 3605,
+   "both_fix": 0,
+   "neither": 221,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XWIKI",
+   "field": "fixVersion",
+   "value": "18.10.1",
+   "total": 4020,
+   "a": 31,
+   "b": 13,
+   "both": 0,
+   "empty": 3976,
+   "b_fix": 3989,
+   "both_fix": 0,
+   "neither": 3976,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XWIKI",
+   "field": "labels",
+   "value": "testneeded",
+   "total": 4020,
+   "a": 306,
+   "b": 819,
+   "both": 0,
+   "empty": 2895,
+   "b_fix": 3714,
+   "both_fix": 0,
+   "neither": 2895,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XWIKI",
+   "field": "priority",
+   "value": "Major",
+   "total": 4020,
+   "a": 3269,
+   "b": 751,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 751,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XCOMMONS",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 174,
+   "a": 8,
+   "b": 18,
+   "both": 0,
+   "empty": 148,
+   "b_fix": 166,
+   "both_fix": 0,
+   "neither": 148,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XCOMMONS",
+   "field": "component",
+   "value": "Extension",
+   "total": 174,
+   "a": 51,
+   "b": 120,
+   "both": 0,
+   "empty": 3,
+   "b_fix": 123,
+   "both_fix": 0,
+   "neither": 3,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XCOMMONS",
+   "field": "fixVersion",
+   "value": "19.0.0-rc-1",
+   "total": 174,
+   "a": 5,
+   "b": 0,
+   "both": 0,
+   "empty": 169,
+   "b_fix": 169,
+   "both_fix": 0,
+   "neither": 169,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XCOMMONS",
+   "field": "labels",
+   "value": "cluster",
+   "total": 174,
+   "a": 8,
+   "b": 11,
+   "both": 0,
+   "empty": 155,
+   "b_fix": 166,
+   "both_fix": 0,
+   "neither": 155,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XCOMMONS",
+   "field": "priority",
+   "value": "Major",
+   "total": 174,
+   "a": 159,
+   "b": 15,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 15,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XRENDERING",
+   "field": "assignee",
+   "value": "top assignee",
+   "total": 158,
+   "a": 4,
+   "b": 6,
+   "both": 0,
+   "empty": 148,
+   "b_fix": 154,
+   "both_fix": 0,
+   "neither": 148,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XRENDERING",
+   "field": "component",
+   "value": "API",
+   "total": 158,
+   "a": 22,
+   "b": 112,
+   "both": 0,
+   "empty": 24,
+   "b_fix": 136,
+   "both_fix": 0,
+   "neither": 24,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XRENDERING",
+   "field": "fixVersion",
+   "value": "18.10.1",
+   "total": 158,
+   "a": 1,
+   "b": 0,
+   "both": 0,
+   "empty": 157,
+   "b_fix": 157,
+   "both_fix": 0,
+   "neither": 157,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XRENDERING",
+   "field": "labels",
+   "value": "nextrendering",
+   "total": 158,
+   "a": 7,
+   "b": 8,
+   "both": 0,
+   "empty": 143,
+   "b_fix": 151,
+   "both_fix": 0,
+   "neither": 143,
+   "neither_fix": 0
+  },
+  {
+   "host": "jira.xwiki.org",
+   "project": "XRENDERING",
+   "field": "priority",
+   "value": "Major",
+   "total": 158,
+   "a": 117,
+   "b": 41,
+   "both": 0,
+   "empty": 0,
+   "b_fix": 41,
+   "both_fix": 0,
+   "neither": 0,
+   "neither_fix": 0
+  }
+ ],
+ "requests": [
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:09:23+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved",
+   "status": 200,
+   "total": 5532,
+   "at": "2026-12-09T02:09:26+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 79,
+   "at": "2026-12-09T02:09:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 2362,
+   "at": "2026-12-09T02:09:28+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 3091,
+   "at": "2026-12-09T02:09:31+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 5453,
+   "at": "2026-12-09T02:09:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:34+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved",
+   "status": 200,
+   "total": 5532,
+   "at": "2026-12-09T02:09:36+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND component = \"clients\"",
+   "status": 200,
+   "total": 621,
+   "at": "2026-12-09T02:09:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND component != \"clients\"",
+   "status": 200,
+   "total": 2947,
+   "at": "2026-12-09T02:09:39+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND component = \"clients\" AND component != \"clients\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:40+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 1964,
+   "at": "2026-12-09T02:09:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND (component != \"clients\" OR component is EMPTY)",
+   "status": 200,
+   "total": 4911,
+   "at": "2026-12-09T02:09:43+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND component = \"clients\" AND (component != \"clients\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:45+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved",
+   "status": 200,
+   "total": 5532,
+   "at": "2026-12-09T02:09:46+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND fixVersion = \"4.5.0\"",
+   "status": 200,
+   "total": 77,
+   "at": "2026-12-09T02:09:48+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND fixVersion != \"4.5.0\"",
+   "status": 200,
+   "total": 108,
+   "at": "2026-12-09T02:09:49+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND fixVersion = \"4.5.0\" AND fixVersion != \"4.5.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 5347,
+   "at": "2026-12-09T02:09:53+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND (fixVersion != \"4.5.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 5455,
+   "at": "2026-12-09T02:09:54+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND fixVersion = \"4.5.0\" AND (fixVersion != \"4.5.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:09:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved",
+   "status": 200,
+   "total": 5532,
+   "at": "2026-12-09T02:09:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND labels = \"need-kip\"",
+   "status": 200,
+   "total": 72,
+   "at": "2026-12-09T02:09:59+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND labels != \"need-kip\"",
+   "status": 200,
+   "total": 1112,
+   "at": "2026-12-09T02:10:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND labels = \"need-kip\" AND labels != \"need-kip\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:03+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 4348,
+   "at": "2026-12-09T02:10:05+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND (labels != \"need-kip\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 5460,
+   "at": "2026-12-09T02:10:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND labels = \"need-kip\" AND (labels != \"need-kip\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:08+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved",
+   "status": 200,
+   "total": 5532,
+   "at": "2026-12-09T02:10:09+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 3646,
+   "at": "2026-12-09T02:10:11+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 1885,
+   "at": "2026-12-09T02:10:12+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:14+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:10:15+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 1886,
+   "at": "2026-12-09T02:10:17+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = KAFKA AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:18+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:10:20+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved",
+   "status": 200,
+   "total": 3349,
+   "at": "2026-12-09T02:10:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 14,
+   "at": "2026-12-09T02:10:23+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 117,
+   "at": "2026-12-09T02:10:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:26+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 3218,
+   "at": "2026-12-09T02:10:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 3335,
+   "at": "2026-12-09T02:10:29+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved",
+   "status": 200,
+   "total": 3349,
+   "at": "2026-12-09T02:10:32+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND component = \"SQL\"",
+   "status": 200,
+   "total": 1637,
+   "at": "2026-12-09T02:10:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND component != \"SQL\"",
+   "status": 200,
+   "total": 1710,
+   "at": "2026-12-09T02:10:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND component = \"SQL\" AND component != \"SQL\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:10:38+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND (component != \"SQL\" OR component is EMPTY)",
+   "status": 200,
+   "total": 1712,
+   "at": "2026-12-09T02:10:40+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND component = \"SQL\" AND (component != \"SQL\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved",
+   "status": 200,
+   "total": 3349,
+   "at": "2026-12-09T02:10:43+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND fixVersion = \"connect-rust-4.4.0\"",
+   "status": 200,
+   "total": 20,
+   "at": "2026-12-09T02:10:45+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND fixVersion != \"connect-rust-4.4.0\"",
+   "status": 200,
+   "total": 44,
+   "at": "2026-12-09T02:10:46+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND fixVersion = \"connect-rust-4.4.0\" AND fixVersion != \"connect-rust-4.4.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:48+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 3285,
+   "at": "2026-12-09T02:10:49+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND (fixVersion != \"connect-rust-4.4.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 3329,
+   "at": "2026-12-09T02:10:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND fixVersion = \"connect-rust-4.4.0\" AND (fixVersion != \"connect-rust-4.4.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:52+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved",
+   "status": 200,
+   "total": 3349,
+   "at": "2026-12-09T02:10:54+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND labels = \"pull-request-available\"",
+   "status": 200,
+   "total": 1743,
+   "at": "2026-12-09T02:10:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 73,
+   "at": "2026-12-09T02:10:57+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND labels = \"pull-request-available\" AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:10:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 1533,
+   "at": "2026-12-09T02:11:00+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 1606,
+   "at": "2026-12-09T02:11:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND labels = \"pull-request-available\" AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:03+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved",
+   "status": 200,
+   "total": 3349,
+   "at": "2026-12-09T02:11:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 2696,
+   "at": "2026-12-09T02:11:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 653,
+   "at": "2026-12-09T02:11:07+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:09+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:11+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 653,
+   "at": "2026-12-09T02:11:12+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = SPARK AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:13+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:11:15+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved",
+   "status": 200,
+   "total": 8081,
+   "at": "2026-12-09T02:11:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 11,
+   "at": "2026-12-09T02:11:20+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 3357,
+   "at": "2026-12-09T02:11:22+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:23+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 4713,
+   "at": "2026-12-09T02:11:25+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 8070,
+   "at": "2026-12-09T02:11:26+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:28+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved",
+   "status": 200,
+   "total": 8081,
+   "at": "2026-12-09T02:11:29+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND component = \"Iceberg integration\"",
+   "status": 200,
+   "total": 72,
+   "at": "2026-12-09T02:11:31+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND component != \"Iceberg integration\"",
+   "status": 200,
+   "total": 4645,
+   "at": "2026-12-09T02:11:32+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND component = \"Iceberg integration\" AND component != \"Iceberg integration\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:34+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 3364,
+   "at": "2026-12-09T02:11:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND (component != \"Iceberg integration\" OR component is EMPTY)",
+   "status": 200,
+   "total": 8009,
+   "at": "2026-12-09T02:11:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND component = \"Iceberg integration\" AND (component != \"Iceberg integration\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:38+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved",
+   "status": 200,
+   "total": 8081,
+   "at": "2026-12-09T02:11:40+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND labels = \"pull-request-available\"",
+   "status": 200,
+   "total": 849,
+   "at": "2026-12-09T02:11:41+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 425,
+   "at": "2026-12-09T02:11:43+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND labels = \"pull-request-available\" AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:44+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 6807,
+   "at": "2026-12-09T02:11:46+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 7232,
+   "at": "2026-12-09T02:11:47+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND labels = \"pull-request-available\" AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:49+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved",
+   "status": 200,
+   "total": 8081,
+   "at": "2026-12-09T02:11:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 6468,
+   "at": "2026-12-09T02:11:52+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 1613,
+   "at": "2026-12-09T02:11:54+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:11:57+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 1613,
+   "at": "2026-12-09T02:11:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HIVE AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:00+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:12:02+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved",
+   "status": 200,
+   "total": 7841,
+   "at": "2026-12-09T02:12:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 17,
+   "at": "2026-12-09T02:12:05+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 1455,
+   "at": "2026-12-09T02:12:07+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:08+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 6369,
+   "at": "2026-12-09T02:12:10+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 7824,
+   "at": "2026-12-09T02:12:11+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:13+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved",
+   "status": 200,
+   "total": 7841,
+   "at": "2026-12-09T02:12:14+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND component = \"Table SQL / Planner\"",
+   "status": 200,
+   "total": 656,
+   "at": "2026-12-09T02:12:15+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND component != \"Table SQL / Planner\"",
+   "status": 200,
+   "total": 6572,
+   "at": "2026-12-09T02:12:18+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND component = \"Table SQL / Planner\" AND component != \"Table SQL / Planner\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 613,
+   "at": "2026-12-09T02:12:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND (component != \"Table SQL / Planner\" OR component is EMPTY)",
+   "status": 200,
+   "total": 7185,
+   "at": "2026-12-09T02:12:22+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND component = \"Table SQL / Planner\" AND (component != \"Table SQL / Planner\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved",
+   "status": 200,
+   "total": 7841,
+   "at": "2026-12-09T02:12:25+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND fixVersion = \"2.5.0\"",
+   "status": 200,
+   "total": 572,
+   "at": "2026-12-09T02:12:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND fixVersion != \"2.5.0\"",
+   "status": 200,
+   "total": 273,
+   "at": "2026-12-09T02:12:28+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND fixVersion = \"2.5.0\" AND fixVersion != \"2.5.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 6996,
+   "at": "2026-12-09T02:12:31+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND (fixVersion != \"2.5.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 7269,
+   "at": "2026-12-09T02:12:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND fixVersion = \"2.5.0\" AND (fixVersion != \"2.5.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved",
+   "status": 200,
+   "total": 7841,
+   "at": "2026-12-09T02:12:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND labels = \"pull-request-available\"",
+   "status": 200,
+   "total": 2294,
+   "at": "2026-12-09T02:12:39+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 1993,
+   "at": "2026-12-09T02:12:40+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND labels = \"pull-request-available\" AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 3554,
+   "at": "2026-12-09T02:12:43+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 5547,
+   "at": "2026-12-09T02:12:45+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND labels = \"pull-request-available\" AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:46+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved",
+   "status": 200,
+   "total": 7841,
+   "at": "2026-12-09T02:12:48+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 4375,
+   "at": "2026-12-09T02:12:49+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 3466,
+   "at": "2026-12-09T02:12:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:52+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:54+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 3466,
+   "at": "2026-12-09T02:12:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = FLINK AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:12:57+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:12:58+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved",
+   "status": 200,
+   "total": 3371,
+   "at": "2026-12-09T02:13:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 31,
+   "at": "2026-12-09T02:13:03+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 1057,
+   "at": "2026-12-09T02:13:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 2283,
+   "at": "2026-12-09T02:13:07+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 3340,
+   "at": "2026-12-09T02:13:09+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:10+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved",
+   "status": 200,
+   "total": 3371,
+   "at": "2026-12-09T02:13:12+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND component = \"Feature/SAI\"",
+   "status": 200,
+   "total": 35,
+   "at": "2026-12-09T02:13:14+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND component != \"Feature/SAI\"",
+   "status": 200,
+   "total": 2824,
+   "at": "2026-12-09T02:13:16+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND component = \"Feature/SAI\" AND component != \"Feature/SAI\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:17+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 512,
+   "at": "2026-12-09T02:13:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND (component != \"Feature/SAI\" OR component is EMPTY)",
+   "status": 200,
+   "total": 3336,
+   "at": "2026-12-09T02:13:20+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND component = \"Feature/SAI\" AND (component != \"Feature/SAI\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved",
+   "status": 200,
+   "total": 3371,
+   "at": "2026-12-09T02:13:23+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND fixVersion = \"7.x\"",
+   "status": 200,
+   "total": 851,
+   "at": "2026-12-09T02:13:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND fixVersion != \"7.x\"",
+   "status": 200,
+   "total": 428,
+   "at": "2026-12-09T02:13:26+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND fixVersion = \"7.x\" AND fixVersion != \"7.x\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 2092,
+   "at": "2026-12-09T02:13:29+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND (fixVersion != \"7.x\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 2520,
+   "at": "2026-12-09T02:13:31+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND fixVersion = \"7.x\" AND (fixVersion != \"7.x\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:32+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved",
+   "status": 200,
+   "total": 3371,
+   "at": "2026-12-09T02:13:34+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND labels = \"green_ci\"",
+   "status": 200,
+   "total": 13,
+   "at": "2026-12-09T02:13:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND labels != \"green_ci\"",
+   "status": 200,
+   "total": 541,
+   "at": "2026-12-09T02:13:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND labels = \"green_ci\" AND labels != \"green_ci\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:38+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 2817,
+   "at": "2026-12-09T02:13:40+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND (labels != \"green_ci\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 3358,
+   "at": "2026-12-09T02:13:41+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND labels = \"green_ci\" AND (labels != \"green_ci\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved",
+   "status": 200,
+   "total": 3371,
+   "at": "2026-12-09T02:13:44+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND priority = \"Normal\"",
+   "status": 200,
+   "total": 2654,
+   "at": "2026-12-09T02:13:45+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND priority != \"Normal\"",
+   "status": 200,
+   "total": 717,
+   "at": "2026-12-09T02:13:47+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND priority = \"Normal\" AND priority != \"Normal\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:48+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:50+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND (priority != \"Normal\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 717,
+   "at": "2026-12-09T02:13:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CASSANDRA AND resolution = Unresolved AND priority = \"Normal\" AND (priority != \"Normal\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:13:53+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:13:54+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved",
+   "status": 200,
+   "total": 2852,
+   "at": "2026-12-09T02:13:56+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 18,
+   "at": "2026-12-09T02:13:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 1300,
+   "at": "2026-12-09T02:13:59+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 1534,
+   "at": "2026-12-09T02:14:02+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 2834,
+   "at": "2026-12-09T02:14:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved",
+   "status": 200,
+   "total": 2852,
+   "at": "2026-12-09T02:14:07+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND component = \"backup&restore\"",
+   "status": 200,
+   "total": 70,
+   "at": "2026-12-09T02:14:09+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND component != \"backup&restore\"",
+   "status": 200,
+   "total": 1639,
+   "at": "2026-12-09T02:14:10+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND component = \"backup&restore\" AND component != \"backup&restore\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:12+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 1143,
+   "at": "2026-12-09T02:14:13+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND (component != \"backup&restore\" OR component is EMPTY)",
+   "status": 200,
+   "total": 2782,
+   "at": "2026-12-09T02:14:15+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND component = \"backup&restore\" AND (component != \"backup&restore\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:16+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved",
+   "status": 200,
+   "total": 2852,
+   "at": "2026-12-09T02:14:18+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND fixVersion = \"4.0.0-alpha-1\"",
+   "status": 200,
+   "total": 138,
+   "at": "2026-12-09T02:14:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND fixVersion != \"4.0.0-alpha-1\"",
+   "status": 200,
+   "total": 43,
+   "at": "2026-12-09T02:14:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND fixVersion = \"4.0.0-alpha-1\" AND fixVersion != \"4.0.0-alpha-1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:22+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 2671,
+   "at": "2026-12-09T02:14:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND (fixVersion != \"4.0.0-alpha-1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 2714,
+   "at": "2026-12-09T02:14:25+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND fixVersion = \"4.0.0-alpha-1\" AND (fixVersion != \"4.0.0-alpha-1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved",
+   "status": 200,
+   "total": 2852,
+   "at": "2026-12-09T02:14:28+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND labels = \"pull-request-available\"",
+   "status": 200,
+   "total": 312,
+   "at": "2026-12-09T02:14:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 181,
+   "at": "2026-12-09T02:14:32+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND labels = \"pull-request-available\" AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 2359,
+   "at": "2026-12-09T02:14:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 2540,
+   "at": "2026-12-09T02:14:36+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND labels = \"pull-request-available\" AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:38+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved",
+   "status": 200,
+   "total": 2852,
+   "at": "2026-12-09T02:14:39+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 1994,
+   "at": "2026-12-09T02:14:41+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 858,
+   "at": "2026-12-09T02:14:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:44+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:45+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 858,
+   "at": "2026-12-09T02:14:47+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HBASE AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:48+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:14:50+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved",
+   "status": 200,
+   "total": 707,
+   "at": "2026-12-09T02:14:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 63,
+   "at": "2026-12-09T02:14:53+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 127,
+   "at": "2026-12-09T02:14:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:14:57+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 517,
+   "at": "2026-12-09T02:14:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 644,
+   "at": "2026-12-09T02:15:00+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved",
+   "status": 200,
+   "total": 707,
+   "at": "2026-12-09T02:15:03+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND component = \"test-infra\"",
+   "status": 200,
+   "total": 18,
+   "at": "2026-12-09T02:15:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND component != \"test-infra\"",
+   "status": 200,
+   "total": 569,
+   "at": "2026-12-09T02:15:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND component = \"test-infra\" AND component != \"test-infra\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:07+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 120,
+   "at": "2026-12-09T02:15:10+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND (component != \"test-infra\" OR component is EMPTY)",
+   "status": 200,
+   "total": 689,
+   "at": "2026-12-09T02:15:11+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND component = \"test-infra\" AND (component != \"test-infra\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:13+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved",
+   "status": 200,
+   "total": 707,
+   "at": "2026-12-09T02:15:14+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND fixVersion = \"4.25.0\"",
+   "status": 200,
+   "total": 372,
+   "at": "2026-12-09T02:15:16+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND fixVersion != \"4.25.0\"",
+   "status": 200,
+   "total": 121,
+   "at": "2026-12-09T02:15:17+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND fixVersion = \"4.25.0\" AND fixVersion != \"4.25.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 214,
+   "at": "2026-12-09T02:15:20+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND (fixVersion != \"4.25.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 335,
+   "at": "2026-12-09T02:15:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND fixVersion = \"4.25.0\" AND (fixVersion != \"4.25.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:23+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved",
+   "status": 200,
+   "total": 707,
+   "at": "2026-12-09T02:15:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND labels = \"camel-spiffe\"",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:15:26+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND labels != \"camel-spiffe\"",
+   "status": 200,
+   "total": 21,
+   "at": "2026-12-09T02:15:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND labels = \"camel-spiffe\" AND labels != \"camel-spiffe\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:29+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 685,
+   "at": "2026-12-09T02:15:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND (labels != \"camel-spiffe\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 706,
+   "at": "2026-12-09T02:15:32+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND labels = \"camel-spiffe\" AND (labels != \"camel-spiffe\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved",
+   "status": 200,
+   "total": 707,
+   "at": "2026-12-09T02:15:35+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND priority = \"Minor\"",
+   "status": 200,
+   "total": 477,
+   "at": "2026-12-09T02:15:36+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND priority != \"Minor\"",
+   "status": 200,
+   "total": 230,
+   "at": "2026-12-09T02:15:38+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND priority = \"Minor\" AND priority != \"Minor\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:39+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:41+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND (priority != \"Minor\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 230,
+   "at": "2026-12-09T02:15:42+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = CAMEL AND resolution = Unresolved AND priority = \"Minor\" AND (priority != \"Minor\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:44+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:15:45+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3002,
+   "at": "2026-12-09T02:15:47+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 15,
+   "at": "2026-12-09T02:15:49+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 1188,
+   "at": "2026-12-09T02:15:50+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:51+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 1799,
+   "at": "2026-12-09T02:15:53+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 2987,
+   "at": "2026-12-09T02:15:55+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:15:57+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3002,
+   "at": "2026-12-09T02:15:58+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND component = \"common\"",
+   "status": 200,
+   "total": 178,
+   "at": "2026-12-09T02:16:00+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND component != \"common\"",
+   "status": 200,
+   "total": 1847,
+   "at": "2026-12-09T02:16:01+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND component = \"common\" AND component != \"common\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:03+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 977,
+   "at": "2026-12-09T02:16:04+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND (component != \"common\" OR component is EMPTY)",
+   "status": 200,
+   "total": 2824,
+   "at": "2026-12-09T02:16:06+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND component = \"common\" AND (component != \"common\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:08+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3002,
+   "at": "2026-12-09T02:16:09+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND fixVersion = \"3.5.1\"",
+   "status": 200,
+   "total": 13,
+   "at": "2026-12-09T02:16:11+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND fixVersion != \"3.5.1\"",
+   "status": 200,
+   "total": 40,
+   "at": "2026-12-09T02:16:12+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND fixVersion = \"3.5.1\" AND fixVersion != \"3.5.1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:14+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 2949,
+   "at": "2026-12-09T02:16:15+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND (fixVersion != \"3.5.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 2989,
+   "at": "2026-12-09T02:16:18+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND fixVersion = \"3.5.1\" AND (fixVersion != \"3.5.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:19+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3002,
+   "at": "2026-12-09T02:16:21+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND labels = \"pull-request-available\"",
+   "status": 200,
+   "total": 409,
+   "at": "2026-12-09T02:16:22+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 361,
+   "at": "2026-12-09T02:16:24+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND labels = \"pull-request-available\" AND labels != \"pull-request-available\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:25+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 2232,
+   "at": "2026-12-09T02:16:27+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 2593,
+   "at": "2026-12-09T02:16:29+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND labels = \"pull-request-available\" AND (labels != \"pull-request-available\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:30+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3002,
+   "at": "2026-12-09T02:16:31+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 2076,
+   "at": "2026-12-09T02:16:33+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 926,
+   "at": "2026-12-09T02:16:34+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:36+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:37+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 926,
+   "at": "2026-12-09T02:16:39+00:00"
+  },
+  {
+   "host": "issues.apache.org/jira",
+   "jql": "project = HADOOP AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:41+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:16:42+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 8018,
+   "at": "2026-12-09T02:16:44+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 6,
+   "at": "2026-12-09T02:16:45+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 655,
+   "at": "2026-12-09T02:16:46+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:48+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 7357,
+   "at": "2026-12-09T02:16:49+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 8012,
+   "at": "2026-12-09T02:16:50+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:52+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 8018,
+   "at": "2026-12-09T02:16:53+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND component = \"Administration - Fields, Work Types, Screens, Schemes and Priorities\"",
+   "status": 200,
+   "total": 388,
+   "at": "2026-12-09T02:16:54+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND component != \"Administration - Fields, Work Types, Screens, Schemes and Priorities\"",
+   "status": 200,
+   "total": 7601,
+   "at": "2026-12-09T02:16:56+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND component = \"Administration - Fields, Work Types, Screens, Schemes and Priorities\" AND component != \"Administration - Fields, Work Types, Screens, Schemes and Priorities\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:16:57+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 29,
+   "at": "2026-12-09T02:16:58+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND (component != \"Administration - Fields, Work Types, Screens, Schemes and Priorities\" OR component is EMPTY)",
+   "status": 200,
+   "total": 7630,
+   "at": "2026-12-09T02:17:00+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND component = \"Administration - Fields, Work Types, Screens, Schemes and Priorities\" AND (component != \"Administration - Fields, Work Types, Screens, Schemes and Priorities\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:01+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 8018,
+   "at": "2026-12-09T02:17:02+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND labels = \"ecohelp\"",
+   "status": 200,
+   "total": 178,
+   "at": "2026-12-09T02:17:04+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND labels != \"ecohelp\"",
+   "status": 200,
+   "total": 1618,
+   "at": "2026-12-09T02:17:05+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND labels = \"ecohelp\" AND labels != \"ecohelp\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:06+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 6222,
+   "at": "2026-12-09T02:17:08+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND (labels != \"ecohelp\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 7840,
+   "at": "2026-12-09T02:17:09+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND labels = \"ecohelp\" AND (labels != \"ecohelp\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:11+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 8018,
+   "at": "2026-12-09T02:17:12+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND priority = \"Low\"",
+   "status": 200,
+   "total": 1536,
+   "at": "2026-12-09T02:17:13+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND priority != \"Low\"",
+   "status": 200,
+   "total": 554,
+   "at": "2026-12-09T02:17:15+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND priority = \"Low\" AND priority != \"Low\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:16+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 5,
+   "at": "2026-12-09T02:17:17+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 559,
+   "at": "2026-12-09T02:17:19+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND priority = \"Low\" AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:20+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:17:22+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 162,
+   "at": "2026-12-09T02:17:23+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:17:24+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 7,
+   "at": "2026-12-09T02:17:26+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:27+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 153,
+   "at": "2026-12-09T02:17:28+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 160,
+   "at": "2026-12-09T02:17:30+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:31+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 162,
+   "at": "2026-12-09T02:17:32+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND component = \"Live Plan (Advanced Roadmaps)\"",
+   "status": 200,
+   "total": 12,
+   "at": "2026-12-09T02:17:34+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND component != \"Live Plan (Advanced Roadmaps)\"",
+   "status": 200,
+   "total": 82,
+   "at": "2026-12-09T02:17:35+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND component = \"Live Plan (Advanced Roadmaps)\" AND component != \"Live Plan (Advanced Roadmaps)\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:36+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 68,
+   "at": "2026-12-09T02:17:38+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND (component != \"Live Plan (Advanced Roadmaps)\" OR component is EMPTY)",
+   "status": 200,
+   "total": 150,
+   "at": "2026-12-09T02:17:39+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND component = \"Live Plan (Advanced Roadmaps)\" AND (component != \"Live Plan (Advanced Roadmaps)\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:40+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 162,
+   "at": "2026-12-09T02:17:42+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND labels = \"next-gen-subbie\"",
+   "status": 200,
+   "total": 9,
+   "at": "2026-12-09T02:17:43+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND labels != \"next-gen-subbie\"",
+   "status": 200,
+   "total": 70,
+   "at": "2026-12-09T02:17:45+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND labels = \"next-gen-subbie\" AND labels != \"next-gen-subbie\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:46+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 83,
+   "at": "2026-12-09T02:17:47+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND (labels != \"next-gen-subbie\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 153,
+   "at": "2026-12-09T02:17:49+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND labels = \"next-gen-subbie\" AND (labels != \"next-gen-subbie\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:50+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 162,
+   "at": "2026-12-09T02:17:51+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND priority = \"High\"",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:17:53+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND priority != \"High\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:54+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND priority = \"High\" AND priority != \"High\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:56+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:57+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND (priority != \"High\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:17:58+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSWCLOUD AND resolution = Unresolved AND priority = \"High\" AND (priority != \"High\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:00+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:18:01+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 6395,
+   "at": "2026-12-09T02:18:02+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 7,
+   "at": "2026-12-09T02:18:04+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 807,
+   "at": "2026-12-09T02:18:05+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:06+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 5581,
+   "at": "2026-12-09T02:18:08+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 6388,
+   "at": "2026-12-09T02:18:09+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:11+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 6395,
+   "at": "2026-12-09T02:18:12+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND component = \"Database\"",
+   "status": 200,
+   "total": 294,
+   "at": "2026-12-09T02:18:13+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND component != \"Database\"",
+   "status": 200,
+   "total": 6087,
+   "at": "2026-12-09T02:18:14+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND component = \"Database\" AND component != \"Database\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:16+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 14,
+   "at": "2026-12-09T02:18:17+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND (component != \"Database\" OR component is EMPTY)",
+   "status": 200,
+   "total": 6101,
+   "at": "2026-12-09T02:18:18+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND component = \"Database\" AND (component != \"Database\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:20+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 6395,
+   "at": "2026-12-09T02:18:21+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND labels = \"ecohelp\"",
+   "status": 200,
+   "total": 250,
+   "at": "2026-12-09T02:18:23+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND labels != \"ecohelp\"",
+   "status": 200,
+   "total": 1397,
+   "at": "2026-12-09T02:18:24+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND labels = \"ecohelp\" AND labels != \"ecohelp\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:25+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 4748,
+   "at": "2026-12-09T02:18:26+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND (labels != \"ecohelp\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 6145,
+   "at": "2026-12-09T02:18:28+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND labels = \"ecohelp\" AND (labels != \"ecohelp\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:29+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 6395,
+   "at": "2026-12-09T02:18:30+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND priority = \"Low\"",
+   "status": 200,
+   "total": 1535,
+   "at": "2026-12-09T02:18:32+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND priority != \"Low\"",
+   "status": 200,
+   "total": 412,
+   "at": "2026-12-09T02:18:33+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND priority = \"Low\" AND priority != \"Low\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:34+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:36+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 412,
+   "at": "2026-12-09T02:18:37+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = CONFCLOUD AND resolution = Unresolved AND priority = \"Low\" AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:38+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:18:40+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 5205,
+   "at": "2026-12-09T02:18:41+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:18:43+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 771,
+   "at": "2026-12-09T02:18:44+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:45+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 4432,
+   "at": "2026-12-09T02:18:47+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 5203,
+   "at": "2026-12-09T02:18:48+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:49+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 5205,
+   "at": "2026-12-09T02:18:51+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND component = \"Customer Portal - Help Center\"",
+   "status": 200,
+   "total": 248,
+   "at": "2026-12-09T02:18:52+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND component != \"Customer Portal - Help Center\"",
+   "status": 200,
+   "total": 4854,
+   "at": "2026-12-09T02:18:53+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND component = \"Customer Portal - Help Center\" AND component != \"Customer Portal - Help Center\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:55+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 103,
+   "at": "2026-12-09T02:18:56+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND (component != \"Customer Portal - Help Center\" OR component is EMPTY)",
+   "status": 200,
+   "total": 4957,
+   "at": "2026-12-09T02:18:57+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND component = \"Customer Portal - Help Center\" AND (component != \"Customer Portal - Help Center\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:18:59+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 5205,
+   "at": "2026-12-09T02:19:00+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 42,
+   "at": "2026-12-09T02:19:01+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND labels != \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 915,
+   "at": "2026-12-09T02:19:03+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\" AND labels != \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:04+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 4248,
+   "at": "2026-12-09T02:19:05+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND (labels != \"JPNS-REVIEWED\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 5163,
+   "at": "2026-12-09T02:19:07+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\" AND (labels != \"JPNS-REVIEWED\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:08+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved",
+   "status": 200,
+   "total": 5205,
+   "at": "2026-12-09T02:19:09+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND priority = \"Low\"",
+   "status": 200,
+   "total": 278,
+   "at": "2026-12-09T02:19:11+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND priority != \"Low\"",
+   "status": 200,
+   "total": 128,
+   "at": "2026-12-09T02:19:12+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND priority = \"Low\" AND priority != \"Low\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:13+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 5,
+   "at": "2026-12-09T02:19:15+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 133,
+   "at": "2026-12-09T02:19:16+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JSDCLOUD AND resolution = Unresolved AND priority = \"Low\" AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:17+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:19:19+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 8172,
+   "at": "2026-12-09T02:19:20+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 3,
+   "at": "2026-12-09T02:19:21+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 267,
+   "at": "2026-12-09T02:19:23+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:24+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 7902,
+   "at": "2026-12-09T02:19:26+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 8169,
+   "at": "2026-12-09T02:19:27+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:28+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 8172,
+   "at": "2026-12-09T02:19:29+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND component = \"Dashboard & Gadgets\"",
+   "status": 200,
+   "total": 337,
+   "at": "2026-12-09T02:19:34+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND component != \"Dashboard & Gadgets\"",
+   "status": 200,
+   "total": 6950,
+   "at": "2026-12-09T02:19:35+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND component = \"Dashboard & Gadgets\" AND component != \"Dashboard & Gadgets\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:37+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 885,
+   "at": "2026-12-09T02:19:38+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND (component != \"Dashboard & Gadgets\" OR component is EMPTY)",
+   "status": 200,
+   "total": 7835,
+   "at": "2026-12-09T02:19:39+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND component = \"Dashboard & Gadgets\" AND (component != \"Dashboard & Gadgets\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:41+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 8172,
+   "at": "2026-12-09T02:19:42+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND fixVersion = \"11.3.16\"",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:19:43+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND fixVersion != \"11.3.16\"",
+   "status": 200,
+   "total": 45,
+   "at": "2026-12-09T02:19:45+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND fixVersion = \"11.3.16\" AND fixVersion != \"11.3.16\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:46+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 8126,
+   "at": "2026-12-09T02:19:48+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND (fixVersion != \"11.3.16\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 8171,
+   "at": "2026-12-09T02:19:49+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND fixVersion = \"11.3.16\" AND (fixVersion != \"11.3.16\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:50+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 8172,
+   "at": "2026-12-09T02:19:51+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 6,
+   "at": "2026-12-09T02:19:53+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND labels != \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 3828,
+   "at": "2026-12-09T02:19:54+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\" AND labels != \"JPNS-REVIEWED\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:55+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 4338,
+   "at": "2026-12-09T02:19:57+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND (labels != \"JPNS-REVIEWED\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 8166,
+   "at": "2026-12-09T02:19:58+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND labels = \"JPNS-REVIEWED\" AND (labels != \"JPNS-REVIEWED\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:19:59+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 8172,
+   "at": "2026-12-09T02:20:01+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND priority = \"Low\"",
+   "status": 200,
+   "total": 2739,
+   "at": "2026-12-09T02:20:02+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND priority != \"Low\"",
+   "status": 200,
+   "total": 423,
+   "at": "2026-12-09T02:20:03+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND priority = \"Low\" AND priority != \"Low\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:05+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:20:06+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 425,
+   "at": "2026-12-09T02:20:07+00:00"
+  },
+  {
+   "host": "jira.atlassian.com",
+   "jql": "project = JRASERVER AND resolution = Unresolved AND priority = \"Low\" AND (priority != \"Low\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:09+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:20:10+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 14980,
+   "at": "2026-12-09T02:20:12+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 50,
+   "at": "2026-12-09T02:20:14+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 5630,
+   "at": "2026-12-09T02:20:15+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:17+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 9300,
+   "at": "2026-12-09T02:20:18+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 14930,
+   "at": "2026-12-09T02:20:19+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:20+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 14980,
+   "at": "2026-12-09T02:20:22+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND component = \"Bazel\"",
+   "status": 200,
+   "total": 13,
+   "at": "2026-12-09T02:20:23+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND component != \"Bazel\"",
+   "status": 200,
+   "total": 2272,
+   "at": "2026-12-09T02:20:24+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND component = \"Bazel\" AND component != \"Bazel\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:25+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 12695,
+   "at": "2026-12-09T02:20:27+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND (component != \"Bazel\" OR component is EMPTY)",
+   "status": 200,
+   "total": 14967,
+   "at": "2026-12-09T02:20:28+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND component = \"Bazel\" AND (component != \"Bazel\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:29+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 14980,
+   "at": "2026-12-09T02:20:30+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND fixVersion = \"9.1.0-rc0\"",
+   "status": 200,
+   "total": 105,
+   "at": "2026-12-09T02:20:32+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND fixVersion != \"9.1.0-rc0\"",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:20:33+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND fixVersion = \"9.1.0-rc0\" AND fixVersion != \"9.1.0-rc0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:34+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 14696,
+   "at": "2026-12-09T02:20:35+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND (fixVersion != \"9.1.0-rc0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 14875,
+   "at": "2026-12-09T02:20:37+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND fixVersion = \"9.1.0-rc0\" AND (fixVersion != \"9.1.0-rc0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:38+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 14980,
+   "at": "2026-12-09T02:20:39+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND labels = \"M2\"",
+   "status": 200,
+   "total": 50,
+   "at": "2026-12-09T02:20:40+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND labels != \"M2\"",
+   "status": 200,
+   "total": 6808,
+   "at": "2026-12-09T02:20:42+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND labels = \"M2\" AND labels != \"M2\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:43+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 8122,
+   "at": "2026-12-09T02:20:44+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND (labels != \"M2\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 14930,
+   "at": "2026-12-09T02:20:45+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND labels = \"M2\" AND (labels != \"M2\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:47+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved",
+   "status": 200,
+   "total": 14980,
+   "at": "2026-12-09T02:20:48+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND priority = \"Major - P3\"",
+   "status": 200,
+   "total": 13577,
+   "at": "2026-12-09T02:20:49+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND priority != \"Major - P3\"",
+   "status": 200,
+   "total": 1253,
+   "at": "2026-12-09T02:20:50+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND priority = \"Major - P3\" AND priority != \"Major - P3\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:52+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 150,
+   "at": "2026-12-09T02:20:53+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND (priority != \"Major - P3\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 1403,
+   "at": "2026-12-09T02:20:54+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = SERVER AND resolution = Unresolved AND priority = \"Major - P3\" AND (priority != \"Major - P3\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:20:55+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = DOCS AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 400,
+   "at": "2026-12-09T02:20:57+00:00",
+   "sampled": 0
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:20:58+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved",
+   "status": 200,
+   "total": 595,
+   "at": "2026-12-09T02:20:59+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 17,
+   "at": "2026-12-09T02:21:01+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 76,
+   "at": "2026-12-09T02:21:02+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:03+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 502,
+   "at": "2026-12-09T02:21:04+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 578,
+   "at": "2026-12-09T02:21:06+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:07+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved",
+   "status": 200,
+   "total": 595,
+   "at": "2026-12-09T02:21:08+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND component = \"Observability\"",
+   "status": 200,
+   "total": 6,
+   "at": "2026-12-09T02:21:09+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND component != \"Observability\"",
+   "status": 200,
+   "total": 437,
+   "at": "2026-12-09T02:21:11+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND component = \"Observability\" AND component != \"Observability\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:12+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 152,
+   "at": "2026-12-09T02:21:13+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND (component != \"Observability\" OR component is EMPTY)",
+   "status": 200,
+   "total": 589,
+   "at": "2026-12-09T02:21:14+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND component = \"Observability\" AND (component != \"Observability\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:16+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved",
+   "status": 200,
+   "total": 595,
+   "at": "2026-12-09T02:21:17+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND fixVersion = \"6.0.0\"",
+   "status": 200,
+   "total": 9,
+   "at": "2026-12-09T02:21:18+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND fixVersion != \"6.0.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:19+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND fixVersion = \"6.0.0\" AND fixVersion != \"6.0.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:21+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 586,
+   "at": "2026-12-09T02:21:22+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND (fixVersion != \"6.0.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 586,
+   "at": "2026-12-09T02:21:23+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND fixVersion = \"6.0.0\" AND (fixVersion != \"6.0.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:24+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved",
+   "status": 200,
+   "total": 595,
+   "at": "2026-12-09T02:21:26+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND labels = \"tech-debt\"",
+   "status": 200,
+   "total": 93,
+   "at": "2026-12-09T02:21:27+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND labels != \"tech-debt\"",
+   "status": 200,
+   "total": 113,
+   "at": "2026-12-09T02:21:28+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND labels = \"tech-debt\" AND labels != \"tech-debt\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:29+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 389,
+   "at": "2026-12-09T02:21:31+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND (labels != \"tech-debt\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 502,
+   "at": "2026-12-09T02:21:32+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND labels = \"tech-debt\" AND (labels != \"tech-debt\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:33+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved",
+   "status": 200,
+   "total": 595,
+   "at": "2026-12-09T02:21:34+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND priority = \"Unknown\"",
+   "status": 200,
+   "total": 258,
+   "at": "2026-12-09T02:21:36+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND priority != \"Unknown\"",
+   "status": 200,
+   "total": 337,
+   "at": "2026-12-09T02:21:37+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND priority = \"Unknown\" AND priority != \"Unknown\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:39+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:40+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND (priority != \"Unknown\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 337,
+   "at": "2026-12-09T02:21:41+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = JAVA AND resolution = Unresolved AND priority = \"Unknown\" AND (priority != \"Unknown\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:42+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:21:44+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved",
+   "status": 200,
+   "total": 418,
+   "at": "2026-12-09T02:21:45+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 15,
+   "at": "2026-12-09T02:21:47+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 23,
+   "at": "2026-12-09T02:21:49+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:50+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 380,
+   "at": "2026-12-09T02:21:51+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 403,
+   "at": "2026-12-09T02:21:53+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:54+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved",
+   "status": 200,
+   "total": 418,
+   "at": "2026-12-09T02:21:55+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND component = \"Infrastructure\"",
+   "status": 200,
+   "total": 33,
+   "at": "2026-12-09T02:21:56+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND component != \"Infrastructure\"",
+   "status": 200,
+   "total": 192,
+   "at": "2026-12-09T02:21:57+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND component = \"Infrastructure\" AND component != \"Infrastructure\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:21:59+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 193,
+   "at": "2026-12-09T02:22:00+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND (component != \"Infrastructure\" OR component is EMPTY)",
+   "status": 200,
+   "total": 385,
+   "at": "2026-12-09T02:22:01+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND component = \"Infrastructure\" AND (component != \"Infrastructure\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:02+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved",
+   "status": 200,
+   "total": 418,
+   "at": "2026-12-09T02:22:04+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND fixVersion = \"4.18.0\"",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:22:05+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND fixVersion != \"4.18.0\"",
+   "status": 200,
+   "total": 25,
+   "at": "2026-12-09T02:22:06+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND fixVersion = \"4.18.0\" AND fixVersion != \"4.18.0\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:07+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 392,
+   "at": "2026-12-09T02:22:09+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND (fixVersion != \"4.18.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 417,
+   "at": "2026-12-09T02:22:10+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND fixVersion = \"4.18.0\" AND (fixVersion != \"4.18.0\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:11+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved",
+   "status": 200,
+   "total": 418,
+   "at": "2026-12-09T02:22:13+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND labels = \"greenerbuild\"",
+   "status": 200,
+   "total": 38,
+   "at": "2026-12-09T02:22:14+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND labels != \"greenerbuild\"",
+   "status": 200,
+   "total": 103,
+   "at": "2026-12-09T02:22:15+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND labels = \"greenerbuild\" AND labels != \"greenerbuild\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:17+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 277,
+   "at": "2026-12-09T02:22:18+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND (labels != \"greenerbuild\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 380,
+   "at": "2026-12-09T02:22:19+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND labels = \"greenerbuild\" AND (labels != \"greenerbuild\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:21+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved",
+   "status": 200,
+   "total": 418,
+   "at": "2026-12-09T02:22:22+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND priority = \"Major - P3\"",
+   "status": 200,
+   "total": 156,
+   "at": "2026-12-09T02:22:23+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND priority != \"Major - P3\"",
+   "status": 200,
+   "total": 262,
+   "at": "2026-12-09T02:22:25+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND priority = \"Major - P3\" AND priority != \"Major - P3\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:26+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:27+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND (priority != \"Major - P3\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 262,
+   "at": "2026-12-09T02:22:28+00:00"
+  },
+  {
+   "host": "jira.mongodb.org",
+   "jql": "project = PYTHON AND resolution = Unresolved AND priority = \"Major - P3\" AND (priority != \"Major - P3\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:30+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:22:31+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved",
+   "status": 200,
+   "total": 10122,
+   "at": "2026-12-09T02:22:33+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 348,
+   "at": "2026-12-09T02:22:34+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 7294,
+   "at": "2026-12-09T02:22:35+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:37+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 2480,
+   "at": "2026-12-09T02:22:38+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 9774,
+   "at": "2026-12-09T02:22:39+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:40+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved",
+   "status": 200,
+   "total": 10122,
+   "at": "2026-12-09T02:22:42+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND component = \"Replication\"",
+   "status": 200,
+   "total": 766,
+   "at": "2026-12-09T02:22:43+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND component != \"Replication\"",
+   "status": 200,
+   "total": 7750,
+   "at": "2026-12-09T02:22:45+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND component = \"Replication\" AND component != \"Replication\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:46+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 1606,
+   "at": "2026-12-09T02:22:47+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND (component != \"Replication\" OR component is EMPTY)",
+   "status": 200,
+   "total": 9356,
+   "at": "2026-12-09T02:22:48+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND component = \"Replication\" AND (component != \"Replication\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:50+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved",
+   "status": 200,
+   "total": 10122,
+   "at": "2026-12-09T02:22:51+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND fixVersion = \"13.3\"",
+   "status": 200,
+   "total": 325,
+   "at": "2026-12-09T02:22:52+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND fixVersion != \"13.3\"",
+   "status": 200,
+   "total": 7127,
+   "at": "2026-12-09T02:22:54+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND fixVersion = \"13.3\" AND fixVersion != \"13.3\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:55+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 2670,
+   "at": "2026-12-09T02:22:56+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND (fixVersion != \"13.3\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 9797,
+   "at": "2026-12-09T02:22:58+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND fixVersion = \"13.3\" AND (fixVersion != \"13.3\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:22:59+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved",
+   "status": 200,
+   "total": 10122,
+   "at": "2026-12-09T02:23:00+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND labels = \"reproduction_mtr\"",
+   "status": 200,
+   "total": 297,
+   "at": "2026-12-09T02:23:02+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND labels != \"reproduction_mtr\"",
+   "status": 200,
+   "total": 4123,
+   "at": "2026-12-09T02:23:03+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND labels = \"reproduction_mtr\" AND labels != \"reproduction_mtr\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:04+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 5702,
+   "at": "2026-12-09T02:23:05+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND (labels != \"reproduction_mtr\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 9825,
+   "at": "2026-12-09T02:23:07+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND labels = \"reproduction_mtr\" AND (labels != \"reproduction_mtr\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:08+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved",
+   "status": 200,
+   "total": 10122,
+   "at": "2026-12-09T02:23:09+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 7040,
+   "at": "2026-12-09T02:23:11+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 3082,
+   "at": "2026-12-09T02:23:12+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:13+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:14+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 3082,
+   "at": "2026-12-09T02:23:16+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MDEV AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:17+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:23:18+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:23:20+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 177,
+   "at": "2026-12-09T02:23:21+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:23:23+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:24+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:25+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:23:27+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:28+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:23:29+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND component = \"Prepared Statements\"",
+   "status": 200,
+   "total": 12,
+   "at": "2026-12-09T02:23:30+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND component != \"Prepared Statements\"",
+   "status": 200,
+   "total": 49,
+   "at": "2026-12-09T02:23:32+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND component = \"Prepared Statements\" AND component != \"Prepared Statements\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:33+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 118,
+   "at": "2026-12-09T02:23:34+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND (component != \"Prepared Statements\" OR component is EMPTY)",
+   "status": 200,
+   "total": 167,
+   "at": "2026-12-09T02:23:36+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND component = \"Prepared Statements\" AND (component != \"Prepared Statements\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:37+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:23:38+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND fixVersion = \"3.4\"",
+   "status": 200,
+   "total": 30,
+   "at": "2026-12-09T02:23:39+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND fixVersion != \"3.4\"",
+   "status": 200,
+   "total": 21,
+   "at": "2026-12-09T02:23:41+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND fixVersion = \"3.4\" AND fixVersion != \"3.4\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:42+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 128,
+   "at": "2026-12-09T02:23:43+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND (fixVersion != \"3.4\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 149,
+   "at": "2026-12-09T02:23:45+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND fixVersion = \"3.4\" AND (fixVersion != \"3.4\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:46+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:23:47+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND labels = \"performance\"",
+   "status": 200,
+   "total": 4,
+   "at": "2026-12-09T02:23:48+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND labels != \"performance\"",
+   "status": 200,
+   "total": 12,
+   "at": "2026-12-09T02:23:50+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND labels = \"performance\" AND labels != \"performance\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:51+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 163,
+   "at": "2026-12-09T02:23:52+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND (labels != \"performance\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 175,
+   "at": "2026-12-09T02:23:54+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND labels = \"performance\" AND (labels != \"performance\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:23:55+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved",
+   "status": 200,
+   "total": 179,
+   "at": "2026-12-09T02:23:56+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 130,
+   "at": "2026-12-09T02:23:58+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 49,
+   "at": "2026-12-09T02:23:59+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:00+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:02+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 49,
+   "at": "2026-12-09T02:24:03+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = CONC AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:04+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:24:06+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved",
+   "status": 200,
+   "total": 216,
+   "at": "2026-12-09T02:24:07+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 21,
+   "at": "2026-12-09T02:24:09+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 83,
+   "at": "2026-12-09T02:24:10+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:11+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 112,
+   "at": "2026-12-09T02:24:12+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 195,
+   "at": "2026-12-09T02:24:14+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:15+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved",
+   "status": 200,
+   "total": 216,
+   "at": "2026-12-09T02:24:16+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND component = \"exasol-cdc\"",
+   "status": 200,
+   "total": 12,
+   "at": "2026-12-09T02:24:18+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND component != \"exasol-cdc\"",
+   "status": 200,
+   "total": 118,
+   "at": "2026-12-09T02:24:19+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND component = \"exasol-cdc\" AND component != \"exasol-cdc\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:20+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 86,
+   "at": "2026-12-09T02:24:22+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND (component != \"exasol-cdc\" OR component is EMPTY)",
+   "status": 200,
+   "total": 204,
+   "at": "2026-12-09T02:24:23+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND component = \"exasol-cdc\" AND (component != \"exasol-cdc\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:24+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved",
+   "status": 200,
+   "total": 216,
+   "at": "2026-12-09T02:24:26+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND fixVersion = \"26.10\"",
+   "status": 200,
+   "total": 14,
+   "at": "2026-12-09T02:24:27+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND fixVersion != \"26.10\"",
+   "status": 200,
+   "total": 38,
+   "at": "2026-12-09T02:24:28+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND fixVersion = \"26.10\" AND fixVersion != \"26.10\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:29+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 164,
+   "at": "2026-12-09T02:24:31+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND (fixVersion != \"26.10\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 202,
+   "at": "2026-12-09T02:24:32+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND fixVersion = \"26.10\" AND (fixVersion != \"26.10\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:33+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved",
+   "status": 200,
+   "total": 216,
+   "at": "2026-12-09T02:24:34+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND labels = \"exa_cdc\"",
+   "status": 200,
+   "total": 2,
+   "at": "2026-12-09T02:24:36+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND labels != \"exa_cdc\"",
+   "status": 200,
+   "total": 21,
+   "at": "2026-12-09T02:24:37+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND labels = \"exa_cdc\" AND labels != \"exa_cdc\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:38+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 193,
+   "at": "2026-12-09T02:24:40+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND (labels != \"exa_cdc\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 214,
+   "at": "2026-12-09T02:24:41+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND labels = \"exa_cdc\" AND (labels != \"exa_cdc\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:42+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved",
+   "status": 200,
+   "total": 216,
+   "at": "2026-12-09T02:24:44+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 171,
+   "at": "2026-12-09T02:24:45+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 45,
+   "at": "2026-12-09T02:24:46+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:48+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:49+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 45,
+   "at": "2026-12-09T02:24:50+00:00"
+  },
+  {
+   "host": "jira.mariadb.org",
+   "jql": "project = MXS AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:51+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:24:53+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved",
+   "status": 200,
+   "total": 4020,
+   "at": "2026-12-09T02:24:55+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 47,
+   "at": "2026-12-09T02:24:56+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 345,
+   "at": "2026-12-09T02:24:57+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:24:59+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 3628,
+   "at": "2026-12-09T02:25:00+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 3973,
+   "at": "2026-12-09T02:25:02+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:03+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved",
+   "status": 200,
+   "total": 4020,
+   "at": "2026-12-09T02:25:05+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND component = \"Development Issues only\"",
+   "status": 200,
+   "total": 415,
+   "at": "2026-12-09T02:25:06+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND component != \"Development Issues only\"",
+   "status": 200,
+   "total": 3384,
+   "at": "2026-12-09T02:25:08+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND component = \"Development Issues only\" AND component != \"Development Issues only\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:09+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 221,
+   "at": "2026-12-09T02:25:11+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND (component != \"Development Issues only\" OR component is EMPTY)",
+   "status": 200,
+   "total": 3605,
+   "at": "2026-12-09T02:25:12+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND component = \"Development Issues only\" AND (component != \"Development Issues only\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:13+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved",
+   "status": 200,
+   "total": 4020,
+   "at": "2026-12-09T02:25:15+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND fixVersion = \"18.10.1\"",
+   "status": 200,
+   "total": 31,
+   "at": "2026-12-09T02:25:17+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND fixVersion != \"18.10.1\"",
+   "status": 200,
+   "total": 13,
+   "at": "2026-12-09T02:25:18+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND fixVersion = \"18.10.1\" AND fixVersion != \"18.10.1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:19+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 3976,
+   "at": "2026-12-09T02:25:21+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND (fixVersion != \"18.10.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 3989,
+   "at": "2026-12-09T02:25:22+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND fixVersion = \"18.10.1\" AND (fixVersion != \"18.10.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:24+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved",
+   "status": 200,
+   "total": 4020,
+   "at": "2026-12-09T02:25:25+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND labels = \"testneeded\"",
+   "status": 200,
+   "total": 306,
+   "at": "2026-12-09T02:25:27+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND labels != \"testneeded\"",
+   "status": 200,
+   "total": 819,
+   "at": "2026-12-09T02:25:28+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND labels = \"testneeded\" AND labels != \"testneeded\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:30+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 2895,
+   "at": "2026-12-09T02:25:31+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND (labels != \"testneeded\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 3714,
+   "at": "2026-12-09T02:25:33+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND labels = \"testneeded\" AND (labels != \"testneeded\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:35+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved",
+   "status": 200,
+   "total": 4020,
+   "at": "2026-12-09T02:25:37+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 3269,
+   "at": "2026-12-09T02:25:38+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 751,
+   "at": "2026-12-09T02:25:40+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:41+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:43+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 751,
+   "at": "2026-12-09T02:25:44+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XWIKI AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:45+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:25:47+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved",
+   "status": 200,
+   "total": 174,
+   "at": "2026-12-09T02:25:49+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 8,
+   "at": "2026-12-09T02:25:50+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 18,
+   "at": "2026-12-09T02:25:52+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:53+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 148,
+   "at": "2026-12-09T02:25:54+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 166,
+   "at": "2026-12-09T02:25:56+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:25:57+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved",
+   "status": 200,
+   "total": 174,
+   "at": "2026-12-09T02:25:59+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND component = \"Extension\"",
+   "status": 200,
+   "total": 51,
+   "at": "2026-12-09T02:26:00+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND component != \"Extension\"",
+   "status": 200,
+   "total": 120,
+   "at": "2026-12-09T02:26:02+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND component = \"Extension\" AND component != \"Extension\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:03+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 3,
+   "at": "2026-12-09T02:26:05+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND (component != \"Extension\" OR component is EMPTY)",
+   "status": 200,
+   "total": 123,
+   "at": "2026-12-09T02:26:06+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND component = \"Extension\" AND (component != \"Extension\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:08+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved",
+   "status": 200,
+   "total": 174,
+   "at": "2026-12-09T02:26:09+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND fixVersion = \"19.0.0-rc-1\"",
+   "status": 200,
+   "total": 5,
+   "at": "2026-12-09T02:26:11+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND fixVersion != \"19.0.0-rc-1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:12+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND fixVersion = \"19.0.0-rc-1\" AND fixVersion != \"19.0.0-rc-1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:14+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 169,
+   "at": "2026-12-09T02:26:15+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND (fixVersion != \"19.0.0-rc-1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 169,
+   "at": "2026-12-09T02:26:16+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND fixVersion = \"19.0.0-rc-1\" AND (fixVersion != \"19.0.0-rc-1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:18+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved",
+   "status": 200,
+   "total": 174,
+   "at": "2026-12-09T02:26:19+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND labels = \"cluster\"",
+   "status": 200,
+   "total": 8,
+   "at": "2026-12-09T02:26:21+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND labels != \"cluster\"",
+   "status": 200,
+   "total": 11,
+   "at": "2026-12-09T02:26:22+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND labels = \"cluster\" AND labels != \"cluster\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:24+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 155,
+   "at": "2026-12-09T02:26:25+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND (labels != \"cluster\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 166,
+   "at": "2026-12-09T02:26:27+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND labels = \"cluster\" AND (labels != \"cluster\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:28+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved",
+   "status": 200,
+   "total": 174,
+   "at": "2026-12-09T02:26:30+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 159,
+   "at": "2026-12-09T02:26:31+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 15,
+   "at": "2026-12-09T02:26:33+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:34+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:36+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 15,
+   "at": "2026-12-09T02:26:37+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XCOMMONS AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:38+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved ORDER BY created DESC (sample page of 100, field values only)",
+   "status": 200,
+   "at": "2026-12-09T02:26:40+00:00",
+   "sampled": 100
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved",
+   "status": 200,
+   "total": 158,
+   "at": "2026-12-09T02:26:42+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND assignee = \"top assignee\"",
+   "status": 200,
+   "total": 4,
+   "at": "2026-12-09T02:26:43+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 6,
+   "at": "2026-12-09T02:26:45+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND assignee = \"top assignee\" AND assignee != \"top assignee\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:46+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND assignee is EMPTY",
+   "status": 200,
+   "total": 148,
+   "at": "2026-12-09T02:26:47+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 154,
+   "at": "2026-12-09T02:26:49+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND assignee = \"top assignee\" AND (assignee != \"top assignee\" OR assignee is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:50+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved",
+   "status": 200,
+   "total": 158,
+   "at": "2026-12-09T02:26:52+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND component = \"API\"",
+   "status": 200,
+   "total": 22,
+   "at": "2026-12-09T02:26:53+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND component != \"API\"",
+   "status": 200,
+   "total": 112,
+   "at": "2026-12-09T02:26:55+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND component = \"API\" AND component != \"API\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:26:56+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND component is EMPTY",
+   "status": 200,
+   "total": 24,
+   "at": "2026-12-09T02:26:58+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND (component != \"API\" OR component is EMPTY)",
+   "status": 200,
+   "total": 136,
+   "at": "2026-12-09T02:26:59+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND component = \"API\" AND (component != \"API\" OR component is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:01+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved",
+   "status": 200,
+   "total": 158,
+   "at": "2026-12-09T02:27:02+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND fixVersion = \"18.10.1\"",
+   "status": 200,
+   "total": 1,
+   "at": "2026-12-09T02:27:03+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND fixVersion != \"18.10.1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:05+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND fixVersion = \"18.10.1\" AND fixVersion != \"18.10.1\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:06+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND fixVersion is EMPTY",
+   "status": 200,
+   "total": 157,
+   "at": "2026-12-09T02:27:08+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND (fixVersion != \"18.10.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 157,
+   "at": "2026-12-09T02:27:09+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND fixVersion = \"18.10.1\" AND (fixVersion != \"18.10.1\" OR fixVersion is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:11+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved",
+   "status": 200,
+   "total": 158,
+   "at": "2026-12-09T02:27:13+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND labels = \"nextrendering\"",
+   "status": 200,
+   "total": 7,
+   "at": "2026-12-09T02:27:14+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND labels != \"nextrendering\"",
+   "status": 200,
+   "total": 8,
+   "at": "2026-12-09T02:27:16+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND labels = \"nextrendering\" AND labels != \"nextrendering\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:17+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND labels is EMPTY",
+   "status": 200,
+   "total": 143,
+   "at": "2026-12-09T02:27:19+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND (labels != \"nextrendering\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 151,
+   "at": "2026-12-09T02:27:20+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND labels = \"nextrendering\" AND (labels != \"nextrendering\" OR labels is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:22+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved",
+   "status": 200,
+   "total": 158,
+   "at": "2026-12-09T02:27:23+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND priority = \"Major\"",
+   "status": 200,
+   "total": 117,
+   "at": "2026-12-09T02:27:25+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND priority != \"Major\"",
+   "status": 200,
+   "total": 41,
+   "at": "2026-12-09T02:27:26+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND priority = \"Major\" AND priority != \"Major\"",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:27+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND priority is EMPTY",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:29+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 41,
+   "at": "2026-12-09T02:27:30+00:00"
+  },
+  {
+   "host": "jira.xwiki.org",
+   "jql": "project = XRENDERING AND resolution = Unresolved AND priority = \"Major\" AND (priority != \"Major\" OR priority is EMPTY)",
+   "status": 200,
+   "total": 0,
+   "at": "2026-12-09T02:27:32+00:00"
+  }
+ ]
+}

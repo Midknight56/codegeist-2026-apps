@@ -1,0 +1,81 @@
+{
+ "DELETE /rest/api/3/issue/{}": [
+  "write:jira-work"
+ ],
+ "DELETE /rest/api/3/issue/{}/properties/{}": [
+  "write:jira-work"
+ ],
+ "DELETE /rest/api/3/project/{}": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/api/3/field": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/group/member": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/api/3/groups/picker": [
+  "read:jira-user"
+ ],
+ "GET /rest/api/3/issue/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/issue/{}/properties/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/search": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/project/{}/roledetails": [
+  "read:jira-work"
+ ],
+ "GET /rest/api/3/user": [
+  "read:jira-user"
+ ],
+ "GET /rest/api/3/user/bulk": [
+  "read:jira-user"
+ ],
+ "GET /rest/api/3/user/search": [
+  "read:jira-user"
+ ],
+ "GET /rest/api/3/workflow/{}/projectUsages": [
+  "manage:jira-configuration"
+ ],
+ "GET /rest/servicedeskapi/request/{}/approval": [
+  "read:servicedesk-request"
+ ],
+ "POST /rest/api/3/issue": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/comment": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/issue/{}/notify": [
+  "write:jira-work"
+ ],
+ "POST /rest/api/3/permissions/check": [],
+ "POST /rest/api/3/project": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/project/{}/role/{}": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/search/jql": [
+  "read:jira-work"
+ ],
+ "POST /rest/api/3/workflows": [
+  "manage:jira-configuration"
+ ],
+ "POST /rest/api/3/workflows/update": [
+  "manage:jira-configuration"
+ ],
+ "PUT /rest/api/3/issue/{}": [
+  "write:jira-work"
+ ],
+ "PUT /rest/api/3/issue/{}/properties/{}": [
+  "write:jira-work"
+ ]
+}

@@ -1,0 +1,22 @@
+$ npx vite-node apps/fair-count/tools/pivot-vs-share.ts <cache folder of trackers-fetch.mjs, read 8 December 2026>
+16 projects with two releases of 50 bugs or more, 6826 cells (a release and a component).
+A percentage pivot, read for a kind at least twice as common in a release as in the others: 1151 cells to look at, 766 of them with only 1 or 2 bugs.
+Fair Count marks 217 cells above their fair share.
+
+$ npx vite-node apps/fair-count/tools/pivot-compare.ts   (the 424 starter tickets)
+Tickets: 424 in 3 releases and 6 kinds.
+
+Counts, the biggest release per kind (what a chart or the two dimensional gadget points at):
+  crash on launch: 5.1 (55)
+  layout glitch: 5.1 (19)
+  login loop: 5.1 (20)
+  notification bug: 5.1 (28)
+  payment error: 5.1 (41)
+  slow sync: 5.1 (49)
+
+Pivot with percentages of each release's own tickets, a kind at least twice as common in a release as in the other releases:
+  5.2 login loop: 30% against 7% (19 tickets), Fair Count says: hot
+  1 cells to look at by eye.
+
+Fair Count:
+  5.2 login loop: ratio 4.1, range 2.4 to 7.0

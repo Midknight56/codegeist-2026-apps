@@ -1,0 +1,36 @@
+{
+ "site": "jira.xwiki.org",
+ "read": "2026-12-09 15:53 UTC",
+ "scope": "project in (XWIKI, XCOMMONS, XRENDERING) AND resolution = Unresolved AND fixVersion in unreleasedVersions()",
+ "inScope": 50,
+ "rules": {
+  "developersOnly": {
+   "rule": "component = \"Development Issues only\"",
+   "keeps": 2
+  },
+  "releaseNotes": {
+   "rule": "component != \"Development Issues only\"",
+   "keeps": 46
+  }
+ },
+ "neither": [
+  {
+   "key": "XWIKI-25516",
+   "fixVersions": [
+    "18.10.1"
+   ],
+   "summary": "Introduce a macro to create a page from a template"
+  },
+  {
+   "key": "XWIKI-25313",
+   "fixVersions": [
+    "19.0.0-rc-1",
+    "17.10.16",
+    "18.10.1",
+    "18.4.10"
+   ],
+   "summary": "The search parameter of the REST wiki children resource does not match page titles"
+  }
+ ],
+ "check": true
+}

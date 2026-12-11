@@ -1,0 +1,13 @@
+{
+ "texts": 98,
+ "labelledWeak": 16,
+ "blockers": 15,
+ "blockersLabelledWeak": 15,
+ "blockerPrecision": 1,
+ "blockerRecall": 0.94,
+ "hints": 78,
+ "hintsLabelledWeak": 1,
+ "disagreements": [
+  "not a blocker, labelled weak: Biometric authentication is required."
+ ]
+}

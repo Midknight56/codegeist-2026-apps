@@ -1,0 +1,73 @@
+Copy of docs/reports/out-for-delivery/screens-proof.txt (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+The "Upstream fix" field on the starter project's own screens (9 Dec 2026, development, app version 5.0.0)
+
+Code: apps/out-for-delivery/server/screens.ts (placeField), called by createStarter in apps/out-for-delivery/server/index.ts.
+Test: apps/out-for-delivery/test/screens.test.ts (4 tests: each screen once, a second run adds nothing, a scheme shared with another project is not touched, a screen not named for the project is not touched).
+
+1. Starter project made through the dev-only proof route what=starter&keep=1:
+{
+ "made": {
+  "ok": true,
+  "message": "Created OFDS with 3 work items. Each one tracks a live example. OFDS-1 was woken now: that fix has arrived.",
+  "projectKey": "OFDS",
+  "woke": [
+   "OFDS-1"
+  ]
+ },
+ "tracked": [
+  "OFDS-1 On the registry woken true",
+  "OFDS-2 Fixed woken false",
+  "OFDS-3 Reported woken false"
+ ],
+ "removed": null
+}
+2. Read back through the read-only proof route what=screens&project=OFDS:
+{
+ "project": "OFDS",
+ "scheme": {
+  "id": "10299",
+  "name": "OFDS: Kanban Issue Type Screen Scheme (4)",
+  "projectIds": [
+   "10299"
+  ]
+ },
+ "field": "customfield_10841",
+ "screens": [
+  {
+   "use": "default",
+   "id": 10724,
+   "name": "OFDS: Kanban Default Issue Screen (4)",
+   "field": true
+  },
+  {
+   "use": "default",
+   "id": 10725,
+   "name": "OFDS: Kanban Bug Screen (4)",
+   "field": true
+  },
+  {
+   "use": "default",
+   "id": 10726,
+   "name": "OFDS: Kanban Epic Screen (4)",
+   "field": true
+  }
+ ]
+}
+3. A team managed project, what=screens&project=MOB: scheme null, no screens, nothing changed.
+
+4. Starter project removed through what=remove:
+{
+ "removed": {
+  "ok": true,
+  "message": "Removed 3 work items, 1 project. Nothing else was touched.",
+  "removed": [
+   "83660",
+   "83661",
+   "83662",
+   "10299"
+  ],
+  "failed": []
+ },
+ "targets": []
+}

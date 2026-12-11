@@ -1,0 +1,38 @@
+Copy of docs/reports/out-for-delivery/studies/S3-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T02:54:42.125Z",
+ "closedSince": "2025-12-09",
+ "searched": 3033,
+ "lookedAt": 1693,
+ "kept": 490,
+ "projects": 285,
+ "withARoute": 486,
+ "upstreamItems": 674,
+ "upstreamNotRead": 7,
+ "fixArrivedWhileWaiting": 77,
+ "share": "16%",
+ "firstActionAfterArrival": {
+  "median": 2.8,
+  "q1": 0.5,
+  "q3": 40.3,
+  "over1": 46,
+  "over7": 31,
+  "over30": 21,
+  "total": 7142
+ },
+ "closeAfterArrival": {
+  "median": 10.9,
+  "q3": 140,
+  "over30": 28
+ },
+ "firstActWas": {
+  "comment": 52,
+  "close": 25
+ },
+ "viaRegistry": 18,
+ "viaRelease": 59,
+ "commentsCut": 0,
+ "reads": 3698,
+ "fromCache": 679
+}

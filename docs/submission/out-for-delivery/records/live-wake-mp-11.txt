@@ -1,0 +1,63 @@
+Copy of docs/reports/out-for-delivery/live-wake-mp-11.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-10T01:50Z",
+ "note": "MP-11 waited live on pnpm issue 18816 (fixed by pull request 18817, merged 9 Dec 2026, 1:32 PM UTC) since 9 Dec 2026 (live-wait-mp-10-11.txt). On the build of 10 Dec 2026 (rule 93: the sweep runs every hour) the first hourly sweep queued its next read with a delay, and that read woke it. Checked by hand the same night: GitHub release v12.29.0 published 10 Dec 2026, 12:48:31 AM UTC, not a prerelease; pnpm 12.29.0 on npm since 12:47:55 AM UTC; GitHub's compare of the merge commit with v12.29.0 says ahead 13, behind 0, so the release holds the fix. The wake came about 57 minutes after the npm upload: a merged fix is read every 60 minutes, and the read at 12:45 AM UTC came 3 minutes before the upload.",
+ "forgeLogs": [
+  "2026-12-10T01:30:50Z development deploy of the rule 93 build (Forge CLI 16.1.0)",
+  "2026-12-10T01:33:52.616Z sweep: 0 due, 2 soon, of 18",
+  "2026-12-10T01:40:28.609Z check gitlab:ase/ase!4378: read true, 1 work items, woke 0, stop Fixed",
+  "2026-12-10T01:45:31.878Z check github:pnpm/pnpm#18816: read true, 1 work items, woke 1, stop On the registry"
+ ],
+ "workItem": {
+  "key": "MP-11",
+  "project": "MP",
+  "created": "2026-12-09T12:16:45.375-0500",
+  "summary": "Waiting for pnpm: minimumReleaseAgeExcludePrune ignored from environment variables",
+  "status": "Backlog",
+  "labels": [
+   "od-livewake"
+  ],
+  "description": "Live test of a waiting work item: the fix is merged and not released yet (read 9 Dec 2026). Blocked by https://github.com/pnpm/pnpm/issues/18816.",
+  "upstreamFix": "On the registry",
+  "comments": [
+   {
+    "at": "2026-12-09T20:45:30.899-0500",
+    "by": "out-for-delivery",
+    "accountType": "app",
+    "text": "The fix this work item waits for can be installed now.\nReported 9 Dec 2026Fixed 9 Dec 2026Released v12.29.0 on 10 Dec 2026On the registry as 12.29.0\nInstall: npm install pnpm@12.29.0\nFrom: https://github.com/pnpm/pnpm/issues/18816\nOut for Delivery read this on 10 Dec 2026.",
+    "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 9 Dec 2026</li>\n\t<li>Fixed 9 Dec 2026</li>\n\t<li>Released v12.29.0 on 10 Dec 2026</li>\n\t<li>On the registry as 12.29.0</li>\n</ul>\n\n\n<p>Install: <tt>npm install pnpm@12.29.0</tt></p>\n\n<p>From: <a href=\"https://github.com/pnpm/pnpm/issues/18816\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/pnpm/pnpm/issues/18816</a></p>\n\n<p>Out for Delivery read this on 10 Dec 2026.</p>"
+   }
+  ],
+  "history": [
+   {
+    "at": "2026-12-09T20:45:31.589-0500",
+    "by": "out-for-delivery",
+    "field": "Flagged",
+    "from": "Impediment",
+    "to": ""
+   },
+   {
+    "at": "2026-12-09T20:45:30.188-0500",
+    "by": "out-for-delivery",
+    "field": "Upstream fix",
+    "from": "Fixed",
+    "to": "On the registry"
+   },
+   {
+    "at": "2026-12-09T12:16:53.694-0500",
+    "by": "out-for-delivery",
+    "field": "Upstream fix",
+    "from": "",
+    "to": "Fixed"
+   },
+   {
+    "at": "2026-12-09T12:16:46.621-0500",
+    "by": "out-for-delivery",
+    "field": "Flagged",
+    "from": null,
+    "to": "Impediment"
+   }
+  ]
+ }
+}

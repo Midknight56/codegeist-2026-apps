@@ -1,0 +1,19 @@
+First Pass on a real Jira Cloud site (free developer site, production install), done by hand. Dates and times are UTC.
+Project: FPDEMO (First Pass starter), version 2.4.0.
+
+The change, 9 Dec 2026: in Jira, work item FPDEMO-24 "Backup to the cloud" (label si-sign-in, fix version 2.4.0) was moved from To Do to Done.
+Jira REST read back: status Done, resolved 2026-12-09T18:30:20Z. Then on Answers, "Does the app have a login?" was answered again (Yes kept).
+
+The pictures, 10 Dec 2026 about 2:30 AM, build from main d43a0d22:
+Release desk: "DO NOT SEND. 3 things would fail review. 1 warning." Chips: 3 blockers, 1 warning, 9 stale answers, 2 past rejections.
+"9 stale answers do not change this stamp yet, because 3 things block it. With nothing blocking, an old answer turns it to CHECK FIRST."
+Under STALE ANSWERS: "FPDEMO-24 (sign in) was finished after these 8 answers were given:" with the eight questions and "Answer again".
+Picture: stills/23-real-site-finished-work-item-makes-answers-stale.png
+Answers: "25 of 25 answered, 9 stale", filter "Stale (9)". "Does the app have a login?" reads "answered 2026-12-09" with no stale mark.
+Picture: stills/24-real-site-answered-again-not-stale.png
+The First Pass panel on FPDEMO-3 (the ads work item, Done): "DO NOT SEND 2.4.0 3 things would fail review. 1 warning.", ads ticked, and
+"This work item is done, so these store answers are asked again:" "Does the data form declare ad data?"
+Picture: stills/10-on-a-work-item.png
+
+Not done live: dropping a real public build on Build check. The file picker is a native window inside the app frame, which the browser tool cannot drive.
+The stamp did not change: stale answers are listed, not counted as blockers.

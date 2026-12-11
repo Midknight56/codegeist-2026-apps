@@ -1,0 +1,7 @@
+{
+  "read": "2026-12-09",
+  "source": "https://issues.apache.org/jira/rest/api/2/search (anonymous, maxResults=0, the total field)",
+  "fixed2025": { "jql": "project = HADOOP AND resolution = Fixed AND resolved >= \"2025-01-01\" AND resolved < \"2026-01-01\"", "total": 267 },
+  "fixed2025NoComponent": { "jql": "project = HADOOP AND resolution = Fixed AND resolved >= \"2025-01-01\" AND resolved < \"2026-01-01\" AND component is EMPTY", "total": 24 },
+  "share": "24 of 267, 9.0%. Any queue written as component != X on these tickets leaves all 24 out."
+}

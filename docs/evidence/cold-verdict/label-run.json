@@ -1,0 +1,1970 @@
+{
+ "n": 91,
+ "proposed": 91,
+ "probesOk": 91,
+ "held": 81,
+ "rows": [
+  {
+   "product": "ANECTINE NOV SUCCINYLCHOLINE CHLORIDE SO",
+   "sort": "A",
+   "sentence": "The multi-dose vials are stable for up to 14 days at room temperature without significant loss of potency.",
+   "hours": 336,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "BYDUREON BCise exenatide EXENATIDE EXENA",
+   "sort": "B",
+   "sentence": "• BYDUREON BCISE can be kept at room temperature not to exceed 86°F (30°C) for no more than a total of 4 weeks, if needed.",
+   "hours": 672,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "NEULASTA pegfilgrastim PEGFILGRASTIM PEG",
+   "sort": "A",
+   "sentence": "Discard syringes stored at room temperature for more than 48 hours.",
+   "hours": 48,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "VOXZOGO 0.4mg",
+   "sort": "A",
+   "sentence": "VOXZOGO can be stored at room temperature 20°C to 25°C (68°F to 77°F); excursions permitted to 15°C to 30°C (59°F to 86°F) for 90 days.",
+   "hours": 2160,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Zegalogue",
+   "sort": "A",
+   "sentence": "ZEGALOGUE can be kept at room temperature between 20°C to 25°C (68°F to 77°F) for up to 12 months.",
+   "hours": 8640,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "VOYXACT",
+   "sort": "A",
+   "sentence": "Do not use VOYXACT if it has been at room temperature for 7 days or longer.",
+   "hours": 168,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "TALTZ",
+   "sort": "D",
+   "sentence": "If needed, patients/caregivers may store TALTZ at room temperature up to 30°C (86°F) for up to 5 days in the original carton to protect from light.",
+   "hours": 120,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Acthar",
+   "sort": "A",
+   "sentence": "After removing the single-dose pre-filled SelfJect injector from the refrigerator, it can be stored at room temperature between 20°C to 25°C (68°F to 77°F) for up to 24 hours.",
+   "hours": 24,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Xyntha",
+   "sort": "A",
+   "sentence": "• Within the expiration date, XYNTHA SOLOFUSE also may be stored at room temperature not to exceed 25°C (77°F) for up to 3 months.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "AJOVY",
+   "sort": "A",
+   "sentence": "If necessary, AJOVY may be kept in the original carton at room temperature up to 30°C (86°F) for a maximum of 7 days.",
+   "hours": 168,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ustekinumab",
+   "sort": "C",
+   "sentence": "If needed, individual prefilled syringes may be stored at room temperature up to 30 °C (86 °F) for a maximum single period of up to 30 days in the original carton to protect from light.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Curosurf",
+   "sort": "A",
+   "sentence": "Unopened, unused vials of CUROSURF suspension that have warmed to room temperature can be returned to refrigerated storage within 24 hours for future use.",
+   "hours": 24,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label lets it go back to the fridge once (within 24 hours); the engine has \"not back\" or nothing, so a person holds that part",
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "TOBI Tobramycin TOBRAMYCIN TOBRAMYCIN SO",
+   "sort": "A",
+   "sentence": "Upon removal from the refrigerator, or if refrigeration is unavailable, TOBI pouches (opened or unopened) may be stored at room temperature (up to 25ºC/77ºF) for up to 28 days.",
+   "hours": 672,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Rocuronium ROCURONIUM BROMIDE SODIUM ACE",
+   "sort": "D",
+   "sentence": "Upon removal from refrigeration to room temperature storage conditions (25°C/77°F), use Rocuronium Bromide Injection within 60 days.",
+   "hours": 1440,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Levemir insulin detemir INSULIN DETEMIR",
+   "sort": "D",
+   "sentence": "Unrefrigerated LEVEMIR should be discarded 42 days after it is first kept out of the refrigerator, even if the FlexPen or vial still contains insulin.",
+   "hours": 1008,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "Nplate",
+   "sort": "C",
+   "sentence": "If needed, unopened Nplate vials may be stored in the original carton at room temperature up to a maximum of 25°C (77°F) for a single period of up to 30 days.",
+   "hours": 720,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Bortezomib",
+   "sort": "A",
+   "sentence": "Unopened vials may be stored at room temperature (20ºC to 25ºC [68 ºF to 77 ºF]) for up to 7 days prior to use.",
+   "hours": 168,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Formoterol Fumarate Formoterol Fumarate",
+   "sort": "A",
+   "sentence": "After dispensing to the patient: Store in a refrigerator at 2°C to 8°C (36°F to 46°F) and discard when drug expires or store at room temperature, 20°C to 25°C (68°F to 77°F) and discard if not used after 3 months.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Tobramycin",
+   "sort": "A",
+   "sentence": "Upon removal from the refrigerator, or if refrigeration is unavailable, tobramycin inhalation solution, USP pouches (opened or unopened) may be stored at room temperature [up to 25°C (77°F)] for up to 28 days.",
+   "hours": 672,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Herceptin Hylecta",
+   "sort": "D",
+   "sentence": "Once removed from the refrigerator, HERCEPTIN HYLECTA must be administered within 4 hours and should not be kept above 30°C (86°F).",
+   "hours": 4,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Humulin 70/30 Insulin human Insulin huma",
+   "sort": "A",
+   "sentence": "Room Temperature If stored at room temperature, below 86°F (30°C) the vial must be discarded after 31days.",
+   "hours": 744,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Bivalirudin",
+   "sort": "A",
+   "sentence": "Once removed from the refrigerator, Bivalirudin Injection may be stored at room temperature 20º to 25°C (68º to 77°F) for up to 72 hours) [see Dosage and Administration (2.3)] .",
+   "hours": 72,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "LEQEMBI",
+   "sort": "A",
+   "sentence": "If needed, the autoinjectors can be stored at room temperature up to 25°C (77°F) in the original carton for up to 14 days.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Tocilizumab-anoh tocilizumab tocilizumab",
+   "sort": "A",
+   "sentence": "Once removed from the refrigerator, the prefilled syringe and autoinjector can be stored at room temperature at or below 77°F (25°C) for up to 3 weeks.",
+   "hours": 504,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Praxbind",
+   "sort": "A",
+   "sentence": "PRAXBIND vials may be stored at room temperature, 25°C (77°F), for up to 48 hours in the original carton to protect from light.",
+   "hours": 48,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Adalimumab adalimumab adalimumab adalimu",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, Adalimumab-fkjp may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 14 days, with protection from light.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "AMJEVITA",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, AMJEVITA may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 14 days, with protection from light.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "YESINTEK ustekinumab ustekinumab ustekin",
+   "sort": "C",
+   "sentence": "If needed, individual prefilled syringes may be stored at room temperature up to 30°C (86°F) for a maximum single period of up to 30 days in the original carton to protect from light.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "EVRYSDI",
+   "sort": "B",
+   "sentence": "If refrigeration is not available, EVRYSDI can be kept at room temperature up to 40°C (up to 104°F) for a combined total of 5 days.",
+   "hours": 120,
+   "ceiling": 40,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "siponimod siponimod SIPONIMOD SIPONIMOD",
+   "sort": "A",
+   "sentence": "After dispensed by pharmacy to patient, siponimod tablets 0.25 mg, 1 mg, and 2 mg film coated tablets may be stored at 20°C to 25°C (68°F to 77°F) [see USP Controlled Room Temperature] for up to 3 months.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Avonex",
+   "sort": "C",
+   "sentence": "Should refrigeration be unavailable, a prefilled syringe or autoinjector may be stored at room temperature up to 25°C (77°F) for a period up to 7 days.",
+   "hours": 168,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Cleviprex",
+   "sort": "D",
+   "sentence": "Vials in cartons may be transferred to 25°C (77°F, USP controlled room temperature) for a period not to exceed 2 months.",
+   "hours": 1440,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "NUWIQ Antihemophilic Factor (Recombinant",
+   "sort": "C",
+   "sentence": "During the shelf life, the product may be kept at room temperature [up to 25°C (77°F)] for a single period not exceeding 3 months.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Hemlibra",
+   "sort": "B",
+   "sentence": "The temperature and total combined time out of refrigeration should not exceed 30°C (86°F) and 7 days (at a temperature below 30°C [86°F]), respectively.",
+   "hours": 168,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ZEPBOUND tirzepatide tirzepatide tirzepa",
+   "sort": "B",
+   "sentence": "If needed, each single-dose pen or single-dose vial can be stored unrefrigerated at temperatures not to exceed 30°C (86°F) for up to a total of 21 days.",
+   "hours": 504,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ACTIMMUNE",
+   "sort": "A",
+   "sentence": "An unused vial of ACTIMMUNE can be stored at room temperature up to 12 hours prior to use.",
+   "hours": 12,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "ZARXIO filgrastim-sndz FILGRASTIM FILGRA",
+   "sort": "A",
+   "sentence": "Prior to injection‚ ZARXIO may be allowed to reach room temperature for a maximum of 24 hours.",
+   "hours": 24,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "Fulphila",
+   "sort": "A",
+   "sentence": "Discard syringes stored at room temperature for more than 72 hours.",
+   "hours": 72,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "Imraldi adalimumab Adalimumab Adalimumab",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, IMRALDI may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 14 days, with protection from light.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "INFLECTRA",
+   "sort": "C",
+   "sentence": "If needed, unopened INFLECTRA vials may be stored at room temperature up to a maximum of 30°C (86°F) for a single period up to 6 months but not exceeding the original expiration date.",
+   "hours": 4320,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "GAMMAGARD Liquid ERC",
+   "sort": "A",
+   "sentence": "Room Temperature: up to 25°C (77°F) for up to 24 months.",
+   "hours": 17280,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "HYMPAVZI",
+   "sort": "D",
+   "sentence": "• If needed, HYMPAVZI may be stored one time at room temperature [up to 86°F (30°C)] in its original carton to protect from light for up to 7 days.",
+   "hours": 168,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Ozempic semaglutide SEMAGLUTIDE SEMAGLUT",
+   "sort": "A",
+   "sentence": "If needed, the syringe can be kept from 8°C to 30°C (46°F to 86°F) up to 28 days.",
+   "hours": 672,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Succinylcholine",
+   "sort": "A",
+   "sentence": "The multiple-dose vials are stable for up to 14 days at room temperature without significant loss of potency.",
+   "hours": 336,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "COSENTYX secukinumab SECUKINUMAB SECUKIN",
+   "sort": "A",
+   "sentence": "If removed from refrigeration, COSENTYX Sensoready pen and prefilled syringes (150 mg/mL, 75 mg/0.5 mL): May be stored for up to 4 days at room temperature not to exceed 30°C (86°F).",
+   "hours": 96,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Cablivi",
+   "sort": "C",
+   "sentence": "Unopened vials may be stored in the original carton at room temperature up to 30°C (86°F) for a single period of up to 2 months.",
+   "hours": 1440,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Corifact",
+   "sort": "A",
+   "sentence": "Within the expiration date, CORIFACT may be stored at room temperature not to exceed 25°C (77°F) for up to 6 months.",
+   "hours": 4320,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "RYSTIGGO",
+   "sort": "C",
+   "sentence": "If needed, vials may be stored at room temperature up to 77°F (25°C) for a single period of up to 20 days in the original carton to protect the vial from light.",
+   "hours": 480,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Simlandi",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, SIMLANDI may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 30 days, with protection from light.",
+   "hours": 720,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "EPYSQLI",
+   "sort": "C",
+   "sentence": "Prior to administration, if needed, unopened vials of EPYSQLI may be stored in the original carton at controlled room temperature [not more than 30°C (86°F)] for a single 1 month period and then returned to refrigeration for 3 days.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "VIVITROL",
+   "sort": "A",
+   "sentence": "Unrefrigerated, VIVITROL can be stored at temperatures not exceeding 25 °C (77 °F) for no more than 7 days prior to administration.",
+   "hours": 168,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "VYVGART Hytrulo efgartigimod alfa and hy",
+   "sort": "C",
+   "sentence": "If needed, prefilled syringes may be stored at room temperature at up to 30°C (86°F) in the original carton for a single period of up to 30 days after removing from refrigerator or until expiration date on the carton, whichever occurs first.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "Vasopressin in 0.9% Sodium Chloride",
+   "sort": "A",
+   "sentence": "If needed, Vasopressin in Sodium Chloride Injection may be stored at room temperature up to 25°C (77°F) for up to 6 months.",
+   "hours": 4320,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Yuflyma",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, YUFLYMA may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 31 days, with protection from light.",
+   "hours": 744,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Alyglo",
+   "sort": "A",
+   "sentence": "Room Temperature: 8°C to 25°C [46°F to 77°F] for up to 24 months.",
+   "hours": 17280,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Eticovo etanercept etanercept etanercept",
+   "sort": "C",
+   "sentence": "For convenience, storage of individual single-dose prefilled syringes or single-dose prefilled Auto Injector pens at room temperature between 73°F to 81°F (23°C to 27°C) for a maximum single period of 14 days is permissible, with protection from light and sour",
+   "hours": 336,
+   "ceiling": 27,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Kogenate FS Antihemophilic Factor (Recom",
+   "sort": "C",
+   "sentence": "Within this period, Kogenate FS may be stored for a period of up to 12 months at temperatures up to +25°C or 77°F.",
+   "hours": 8640,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Quelicin Succinylcholine Chloride SODIUM",
+   "sort": "A",
+   "sentence": "The multi-dose vials are stable for up to 14 days at room temperature without significant loss of potency.",
+   "hours": 336,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "Renflexis infliximab infliximab inflixim",
+   "sort": "C",
+   "sentence": "If needed, unopened RENFLEXIS vials may be stored at room temperatures up to a maximum of 30ºC (86°F) for a single period of up to 6 months but not exceeding the original expiration date.",
+   "hours": 4320,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "Siliq",
+   "sort": "C",
+   "sentence": "• When necessary, prefilled syringes can be stored at room temperature up to a maximum of 77°F (25°C) in the original carton for a maximum single period of 14 days with protection from light and sources of heat.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Casirivimab Casirivimab Casirivimab Casi",
+   "sort": "A",
+   "sentence": "Unopened vials may be stored in the original carton at room temperature [up to 25°C (77°F)] and must be used within 30 days.",
+   "hours": 720,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ARMLUPEG",
+   "sort": "A",
+   "sentence": "Discard syringes stored at room temperature for more than 48 hours.",
+   "hours": 48,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "Mounjaro tirzepatide tirzepatide tirzepa",
+   "sort": "B",
+   "sentence": "If needed, each single-dose pen or single-dose vial can be stored unrefrigerated at temperatures not to exceed 30°C (86°F) for up to a total of 21 days.",
+   "hours": 504,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "PROCYSBI Delayed-release cysteamine bita",
+   "sort": "D",
+   "sentence": "Each bottle contains one desiccant canister and two oxygen absorber canisters. 16.2 Instructions for the Pharmacist Dispense PROCYSBI with a 4 month expiration date Specify \"Store at room temperature, 20°C to 25°C (68°F to 77°F).\" Dispense only in original pac",
+   "hours": 2880,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "BEYFORTUS",
+   "sort": "A",
+   "sentence": "BEYFORTUS may be kept at room temperature 68°F to 77°F (20°C to 25°C) for a maximum of 48 hours.",
+   "hours": 48,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Trulicity Dulaglutide Dulaglutide Dulagl",
+   "sort": "B",
+   "sentence": "If needed, each single-dose pen can be kept at room temperature, not to exceed 86°F (30°C) for a total of 14 days.",
+   "hours": 336,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "YUSIMRY",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, YUSIMRY may be stored at room temperature up to a maximum of 77°F (25°C) for a period of up to 14 days, with protection from light.",
+   "hours": 336,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "EMGALITY",
+   "sort": "A",
+   "sentence": "EMGALITY may be stored out of refrigeration in the original carton at temperatures up to 30°C (86°F) for up to 7 days.",
+   "hours": 168,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "IZERVAY",
+   "sort": "A",
+   "sentence": "Prior to use, the unopened glass vial of IZERVAY may be kept at room temperature, 20°C to 25°C (68°F to 77°F), for up to 24 hours.",
+   "hours": 24,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "IMULDOSA",
+   "sort": "C",
+   "sentence": "If needed, individual prefilled syringes may be stored at room temperature up to 30°C (86°F) for a maximum single period of up to 30 days in the original carton to protect from light.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ELOCTATE",
+   "sort": "C",
+   "sentence": "ELOCTATE may be stored at room temperature, not to exceed 30°C (86°F), for a single period of up to 6 months, within the expiration date printed on the label.",
+   "hours": 4320,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "ZANVASTRO",
+   "sort": "A",
+   "sentence": "Once taken out of the refrigerator, the ZANVASTRO vial and diluent vial can be stored at room temperature up to 30°C (86°F) in the original carton for up to 14 days.",
+   "hours": 336,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Trazimera",
+   "sort": "C",
+   "sentence": "If needed, unopened TRAZIMERA vials may be removed from the refrigerator and stored at room temperature up to 30°C (86°F) for a single period of up to 3 months in the original carton to protect from light.",
+   "hours": 2160,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Lanreotide Acetate lanreotide acetate LA",
+   "sort": "A",
+   "sentence": "Product left in its sealed pouch at room temperature (not to exceed 104°F or 40°C) for up to 24 hours may be returned to the refrigerator for continued storage and use at a later time.",
+   "hours": 24,
+   "ceiling": 40,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Adbry",
+   "sort": "D",
+   "sentence": "If necessary, ADBRY may be kept at room temperature up to 30°C (86°F) for a maximum of 14 days in the original carton.",
+   "hours": 336,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "LEROCHOL",
+   "sort": "D",
+   "sentence": "If needed, LEROCHOL may be kept at room temperature up to 25°C (77°F) in the original carton and must be used within 3 months of being removed from the refrigerator.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Wilate - von Willebrand Factor/Coagulati",
+   "sort": "C",
+   "sentence": "Within this period, Wilate may be stored for a period of up to 6 months at room temperature (maximum of +25°C or 77°F).",
+   "hours": 4320,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Eptifibatide Eptifibatide Eptifibatide E",
+   "sort": "A",
+   "sentence": "Vials may be transferred to 25°C (77°F) [see USP Controlled Room Temperature]; for up to 2 months.",
+   "hours": 1440,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Aduhelm Aducanumab aducanumab aducanumab",
+   "sort": "B",
+   "sentence": "If no refrigeration is available, ADUHELM may be stored unopened in its original carton to protect from light at room temperature up to 25°C (77°F) for up to 3 days.",
+   "hours": 72,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Monoclate-P ANTIHEMOPHILIC FACTOR HUMAN",
+   "sort": "A",
+   "sentence": "Within this period, Monoclate-P ® may be stored at room temperature not to exceed 25°C (77°F), for up to 6 months.",
+   "hours": 4320,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "VELTASSA",
+   "sort": "D",
+   "sentence": "If stored at room temperature (25°C ± 2°C [77°F ± 4°F]), Veltassa must be used within 3 months of being taken out of the refrigerator.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "CUVITRU",
+   "sort": "A",
+   "sentence": "Room temperature: not to exceed 25°C for up to 24 months.",
+   "hours": 17280,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "AMZEEQ Minocycline MINOCYCLINE HYDROCHLO",
+   "sort": "D",
+   "sentence": "Once dispensed, the patient is to store AMZEEQ at room temperature below 25ºC (77ºF) for 90 days.",
+   "hours": 2160,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Qfitlia",
+   "sort": "C",
+   "sentence": "QFITLIA may be stored at room temperature between 15°C to 30°C (59°F to 86°F) for a single period of up to 3 months within the expiration date printed on the label.",
+   "hours": 2160,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  },
+  {
+   "product": "Omalizumab-igec omalizumab-igec omalizum",
+   "sort": "B",
+   "sentence": "The total combined time out of the refrigerator may not be more than 7 days.",
+   "hours": 168,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "SUSTOL",
+   "sort": "A",
+   "sentence": "SUSTOL can remain at room temperature for up to a maximum of 7 days.",
+   "hours": 168,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "UDENYCA",
+   "sort": "A",
+   "sentence": "Discard UDENYCA stored at room temperature for more than 48 hours.",
+   "hours": 48,
+   "ceiling": null,
+   "ceilingFromLabel": false,
+   "handling": [],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4"
+   },
+   "probesOk": true,
+   "person": [
+    "the label gives no temperature number; 25 degrees (room temperature) was taken and a person confirms it"
+   ]
+  },
+  {
+   "product": "ABRILADA",
+   "sort": "C",
+   "sentence": "If needed, for example when traveling, ABRILADA may be stored at room temperature up to a maximum of 86°F (30°C) for a period of up to 30 days, with protection from light.",
+   "hours": 720,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Helixate FS Antihemophilic Factor, Recom",
+   "sort": "C",
+   "sentence": "Within this period, Helixate FS may be stored for a period of up to 12 months at temperatures up to +25°C or 77°F.",
+   "hours": 8640,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "Evenity",
+   "sort": "D",
+   "sentence": "If removed from the refrigerator, EVENITY can be kept at room temperature up to 25°C (77°F) in the original carton and must be used within 30 days.",
+   "hours": 720,
+   "ceiling": 25,
+   "ceilingFromLabel": true,
+   "handling": [
+    "days from removal"
+   ],
+   "expiryCap": false,
+   "proposal": "Proposed",
+   "held": true,
+   "probes": {
+    "in": "release 7",
+    "hot": "hold 4",
+    "late": "hold 6d"
+   },
+   "probesOk": true,
+   "person": []
+  },
+  {
+   "product": "ADYNOVATE antihemophilic factor (recombi",
+   "sort": "C",
+   "sentence": "ADYNOVATE may be stored at room temperature not to exceed 30°C (86°F) for a period of up to 3 months not to exceed the expiration date.",
+   "hours": 2160,
+   "ceiling": 30,
+   "ceilingFromLabel": true,
+   "handling": [
+    "one time",
+    "not back"
+   ],
+   "expiryCap": true,
+   "proposal": "Proposed",
+   "held": false,
+   "probes": {
+    "in": "release 7",
+    "over": "hold 6a",
+    "hot": "hold 4",
+    "twice": "hold 6d",
+    "back": "hold 6d"
+   },
+   "probesOk": true,
+   "person": [
+    "the label also caps the time by its printed expiry date; a person checks the date"
+   ]
+  }
+ ]
+}

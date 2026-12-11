@@ -1,0 +1,29 @@
+{
+  "name": "@cg/app-between-queues",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:ui": "vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit"
+  },
+  "dependencies": {
+    "@cg/engine-between-queues": "*",
+    "@cg/kit": "*",
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/resolver": "2.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.50.0",
+    "vite": "^6.0.0"
+  }
+}

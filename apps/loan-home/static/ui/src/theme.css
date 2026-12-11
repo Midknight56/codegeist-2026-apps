@@ -1,0 +1,36 @@
+/*
+ * Loan Home's look: a gallery wall. Deep green, cream, brass, serif type.
+ * Every colour and face of the app is named here; the style sheet and the screens use only these names.
+ * Text on its surface reads at 7 to 1 or more (6.5 for the dark text on the brass badge, which cannot reach 7 on that brass) (test/theme.test.ts). Brass itself is for lines and fills:
+ * as text on green it is too faint, so words use brass-text.
+ */
+:root {
+  --ground: #1f3a2e;
+  --text: #f3ead3;
+  --brass: #b08d57;
+
+  --soft: #e2ddc8;
+  --brass-text: #f0d9ab;
+  --on-brass: #000000;
+
+  --panel: #274537;
+  --panel-warn: #3a4a2c;
+  --panel-alert: #46372c;
+  --line: #4d6b59;
+
+  --alert: #ffd6cc;
+  --on-alert: #2b0d07;
+  --warn: #fbe3ac;
+  --good: #c6efd0;
+
+  /* the museum label: a cream card with dark ink */
+  --label: #f3ead3;
+  --label-ink: #1f3a2e;
+  --label-soft: #3f463a;
+  --label-brass: #573d0e;
+  --label-alert: #7c2310;
+  --label-line: #cdbd93;
+
+  --face: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --body: Cambria, Georgia, 'Times New Roman', serif;
+}

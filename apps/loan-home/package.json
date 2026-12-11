@@ -1,0 +1,37 @@
+{
+  "name": "@cg/app-loan-home",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "e2e:arrivals-lot-line-and-many-files": "node test/arrivals-lot-line-and-many-files.e2e.mjs",
+    "e2e:first-screen-and-note-check": "node test/first-screen-and-note-check.e2e.mjs",
+    "e2e:record-screen-and-work-item-box": "node test/record-screen-and-work-item-box.e2e.mjs",
+    "e2e:templates-and-team-for-holds": "node test/templates-and-team-for-holds.e2e.mjs",
+    "e2e:upload": "node test/upload.e2e.mjs",
+    "e2e:holds-screen-rename-and-look-ahead": "node test/holds-screen-rename-and-look-ahead.e2e.mjs",
+    "e2e:file-on-open-turned-down-note-and-holds": "node test/file-on-open-turned-down-note-and-holds.e2e.mjs",
+    "e2e:judges": "node test/judges.e2e.mjs",
+    "e2e:listing": "node test/listing.e2e.mjs",
+    "e2e:work-item-file-and-hold-decision": "node test/work-item-file-and-hold-decision.e2e.mjs",
+    "e2e:work-item-box-rejected-lot-and-dates": "node test/work-item-box-rejected-lot-and-dates.e2e.mjs"
+  },
+  "dependencies": {
+    "@cg/engine-loan-home": "*",
+    "@cg/kit": "*",
+    "@forge/bridge": "7.5.0",
+    "@forge/kvs": "2.1.4",
+    "@forge/resolver": "2.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.2"
+  }
+}

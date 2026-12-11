@@ -1,0 +1,56 @@
+Copy of docs/reports/out-for-delivery/studies/S5-summary-tuned-rule-26.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T10:51:51.214Z",
+ "windowDays": 30,
+ "pairs": 1894,
+ "judged": 918,
+ "skipped": {
+  "started under 30 days ago: the outcome is not seen yet": 488,
+  "upstream item reported after the wait began": 407,
+  "already out on that day: no prediction": 55,
+  "reopened: its stops on that day cannot be told": 26
+ },
+ "wait": {
+  "count": 32,
+  "by": {
+   "S3": 16,
+   "S1": 16
+  },
+  "right": 16,
+  "share": "50%",
+  "dueVsActualMedianDaysOff": 7.1,
+  "withDue": 22
+ },
+ "workAround": {
+  "count": 240,
+  "by": {
+   "S3": 74,
+   "S1": 166
+  },
+  "right": 234,
+  "share": "98%"
+ },
+ "notSure": {
+  "count": 646,
+  "by": {
+   "S3": 256,
+   "S1": 390
+  },
+  "fixedIn30": 78,
+  "share": "12%"
+ },
+ "notSureOnAFix": {
+  "count": 63,
+  "outIn30": 7,
+  "share": "11%"
+ },
+ "notSureOnAnOpenIssue": {
+  "count": 583,
+  "fixedIn30": 78,
+  "share": "13%"
+ },
+ "lookFirst": 0,
+ "reads": 26,
+ "fromCache": 7073
+}

@@ -1,0 +1,4 @@
+Filter edit run, development site, version 8.7.0, 10 Dec 2026. Read by the project lead with forge logs -e development.
+Filter 10319 "BQL every other label": set to project = BQL AND (labels != common OR labels is EMPTY) at 3:01:40 PM site time (UTC-5), then back to project = BQL AND labels != common at 3:02:30 PM.
+{"filter":"10319","checked":1,"warned":0,"at":"2026-12-10T20:01:40.216Z"}
+{"filter":"10319","checked":1,"warned":1,"at":"2026-12-10T20:02:30.566Z"}

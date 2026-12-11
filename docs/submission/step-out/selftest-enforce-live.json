@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": "the project is not enforced before the press",
+      "ok": true,
+      "detail": {
+        "enforced": false,
+        "message": "Not enforced: Jira does not yet stop a person with a declared interest who never presses Hand over. A site admin adds the rule in Settings and privacy, step 3."
+      }
+    },
+    {
+      "step": "the press adds the rule",
+      "ok": true,
+      "detail": "Done. In Commercial Legal Service Desk, a person who stepped out can no longer move a work item into Done."
+    },
+    {
+      "step": "the project reads as enforced",
+      "ok": true,
+      "detail": {
+        "enforced": true,
+        "message": "Enforced: a person who declared an interest cannot move a work item here into Done, whether or not they pressed Hand over."
+      }
+    },
+    {
+      "step": "Jira refuses with no Hand over (400), and lets a firm nobody declared through (204)",
+      "ok": true,
+      "detail": [
+        {
+          "step": "Jira refuses the conflicted approver with no Hand over",
+          "ok": true,
+          "detail": {
+            "status": 400,
+            "said": "{\"errorMessages\":[\"You stepped out of this decision. Someone else must make this change.\"],\"errors\":{}}"
+          }
+        },
+        {
+          "step": "the approver list is unchanged and nothing was written to stepout.excluded",
+          "ok": true,
+          "detail": {
+            "excludedStatus": 404
+          }
+        },
+        {
+          "step": "and lets the same approver through when the vendor is a firm nobody declared",
+          "ok": true,
+          "detail": {
+            "status": 204
+          }
+        }
+      ]
+    },
+    {
+      "step": "taking the rule off puts the project back",
+      "ok": true,
+      "detail": {
+        "off": "Done. The rule is off in Commercial Legal Service Desk.",
+        "status": {
+          "enforced": false,
+          "message": "Not enforced: Jira does not yet stop a person with a declared interest who never presses Hand over. A site admin adds the rule in Settings and privacy, step 3."
+        }
+      }
+    }
+  ]
+}

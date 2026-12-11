@@ -1,0 +1,28 @@
+# GitHub Actions: fail a pull request that adds a runtime past its end of support with nobody's signature on the register.
+# Setup, once:
+#   1. In Support Clock press "Copy the register (CSV)" on the List tab and commit it as .support-clock/register.csv.
+#   2. Copy check-pull-request.mjs (from apps/support-clock/tools in the public repo) to .support-clock/check-pull-request.mjs.
+#   3. Put this file in .github/workflows/. Commit a new register when a signature is added or ends.
+name: support-clock
+on:
+  pull_request:
+    paths:
+      - '**/Dockerfile*'
+      - '**/.nvmrc'
+      - '**/go.mod'
+      - '**/docker-compose*.y*ml'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the runtimes in the changed files
+        run: |
+          files=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD | grep -E '(^|/)(Dockerfile[^/]*|\.nvmrc|go\.mod|docker-compose[^/]*\.ya?ml)$' || true)
+          if [ -z "$files" ]; then echo "No runtime files changed."; exit 0; fi
+          node .support-clock/check-pull-request.mjs --register .support-clock/register.csv $files

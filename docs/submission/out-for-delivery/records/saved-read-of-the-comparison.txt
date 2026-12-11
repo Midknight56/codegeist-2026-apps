@@ -1,0 +1,101 @@
+Copy of apps/out-for-delivery/server/compare-saved.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "routes": [
+  {
+   "asked": "https://github.com/aio-libs/aiohttp/issues/13830",
+   "url": "https://github.com/aio-libs/aiohttp/pull/13830",
+   "target": {
+    "host": "github",
+    "owner": "aio-libs",
+    "repo": "aiohttp",
+    "number": 13830
+   },
+   "kind": "pull",
+   "title": "Fix secure shared cookie",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-09-27T18:15:03Z",
+   "fixed": {
+    "at": "2026-09-27T19:36:59Z",
+    "commit": "e11d2836203a21bec59095498e578d37801027e7",
+    "pull": 13830,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "v3.14.4",
+    "at": "2026-10-05T17:34:36Z",
+    "url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.4",
+    "prerelease": false,
+    "how": "notes",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "aiohttp",
+    "version": "3.14.4",
+    "at": "2026-10-05T17:37:45.079081Z",
+    "url": "https://pypi.org/project/aiohttp/3.14.4/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [
+    "The notes of v3.14.4 name pull request 13830. The fix was copied to that release line."
+   ],
+   "readAt": "2026-12-09T17:18:51.836Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/rails/rails/issues/58875",
+   "url": "https://github.com/rails/rails/pull/58875",
+   "target": {
+    "host": "github",
+    "owner": "rails",
+    "repo": "rails",
+    "number": 58875
+   },
+   "kind": "pull",
+   "title": "Schema-qualify the regclass cast in check_all_foreign_keys_valid!",
+   "stop": "fixed",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-09-25T07:54:10Z",
+   "fixed": {
+    "at": "2026-09-25T10:32:13Z",
+    "commit": "806c6a9ca90b4fb63ca9debeee2784d01ce35346",
+    "pull": 58875,
+    "how": "merged"
+   },
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [
+    "v8.0.5.2",
+    "v8.1.4.1"
+   ],
+   "notes": [
+    "Fixed on 25 Sep 2026. Not in a release yet."
+   ],
+   "readAt": "2026-12-08T18:30:22.724Z",
+   "couldNotRead": null
+  }
+ ],
+ "history": [
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": {
+    "tooFew": false,
+    "count": 30,
+    "medianDays": 33,
+    "lowDays": 12,
+    "highDays": 67,
+    "lastDaysAgo": 34
+   },
+   "odds": null
+  }
+ ]
+}

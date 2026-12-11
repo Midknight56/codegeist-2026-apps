@@ -1,0 +1,2 @@
+Component,Product,Version,Owner,Where,Matters,Support ends,State,Work item,Decisions
+Node.js 20 on the billing service,nodejs,20,,,normal,2026-04-30,Held,,exception 2026-12-10 to 2027-03-15 by Dana Okafor: The vendor ships the fix in March

@@ -1,0 +1,20 @@
+{
+  "readAt": "2026-12-09T16:25:12Z",
+  "site": "one-atlas-jxyk.atlassian.net (development site, version 7.0.0)",
+  "desk": "FAC Facilities (service desk 5)",
+  "scope": "project = FAC AND resolution = Unresolved",
+  "open": 21,
+  "skipped": [
+    { "name": "All open", "jiraCount": 21, "why": "shows every open request" },
+    { "name": "Assigned to me", "jiraCount": 0, "why": "shows each person their own" }
+  ],
+  "teamQueues": [
+    { "name": "Questions for facilities", "jql": "project = FAC AND resolution = Unresolved AND issuetype = \"Questions for facilities\"", "jiraCount": 0, "read": 0 },
+    { "name": "AMER Team", "jql": "project = FAC AND resolution = Unresolved AND Region in iqlFunction(\"Name = AMER\")", "jiraCount": 0, "read": 0 },
+    { "name": "EMEA Team", "jql": "project = FAC AND resolution = Unresolved AND Region in iqlFunction(\"Name = EMEA\")", "jiraCount": 0, "read": 0 },
+    { "name": "APAC Team", "jql": "project = FAC AND resolution = Unresolved AND Region in iqlFunction(\"Name = APAC\")", "jiraCount": 0, "read": 0 },
+    { "name": "Maintenance Requests", "jql": "project = FAC AND resolution = Unresolved AND \"request type\" in (\"Report a maintenance issue (FAC)\", \"Routine maintenance (FAC)\")", "jiraCount": 5, "read": 5, "keys": ["FAC-272", "FAC-271", "FAC-267", "FAC-266", "FAC-265"] }
+  ],
+  "inNoTeamQueue": ["FAC-268", "FAC-247", "FAC-242", "FAC-188", "FAC-187", "FAC-186", "FAC-185", "FAC-183", "FAC-180", "FAC-179", "FAC-177", "FAC-172", "FAC-169", "FAC-167", "FAC-165", "FAC-163"],
+  "how": "The app's Explore task 'Find requests no team queue shows' on the live site gave 21 open and 16 in no team queue (still 28). The same lists read again straight from /rest/api/3/search/jql and /rest/servicedeskapi/servicedesk/5/queue in the same browser gave the same 16 keys. jiraCount is Jira's own queue count (includeCount=true)."
+}

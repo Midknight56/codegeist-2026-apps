@@ -1,0 +1,266 @@
+The development-only self test's raw answer for the live write and undo (phase=write&keep=1), 2026-12-09T10:58:04.004Z UTC, on one-atlas-jxyk.atlassian.net. It ran on the version 6 sample, whose filters read component; version 7 adds the sample with labels instead (JUDGES.md A1, stills 09 and 10).
+
+{
+ "phase": "write",
+ "before": {
+  "filter": "BQ every other component",
+  "jql": "project = BQ AND component != common",
+  "line": "10 tickets. 4 missing. 0 in both queues.",
+  "missing": [
+   "BQ-5",
+   "BQ-3",
+   "BQ-2",
+   "BQ-1"
+  ]
+ },
+ "saved": {
+  "remembered": [
+   "BQ-5",
+   "BQ-3",
+   "BQ-2",
+   "BQ-1"
+  ]
+ },
+ "preview": {
+  "confirmText": "project = BQ AND (component != common OR component is EMPTY)",
+  "afterLine": "10 tickets. 0 missing. 0 in both queues."
+ },
+ "refusedOtherText": "The repair changed since you looked, so nothing was written. Preview the repair again.",
+ "written": {
+  "old": "project = BQ AND component != common",
+  "stored": "project = BQ AND (component != common OR component is EMPTY)",
+  "readBack": "project = BQ AND (component != common OR component is EMPTY)",
+  "sameAsAsked": true,
+  "afterLine": "10 tickets. 0 missing. 0 in both queues."
+ },
+ "runAfterWrite": "Passed. All 4 remembered tickets reach one queue each.",
+ "watchAfterWrite": {
+  "tally": {
+   "at": "2026-12-09T10:58:04.004Z",
+   "owners": 1,
+   "checked": 1,
+   "passed": 1,
+   "failed": 0,
+   "unread": 0,
+   "stopped": false,
+   "ms": 1087
+  },
+  "watch": {
+   "at": "2026-12-09T10:58:03.978Z",
+   "failed": 0,
+   "failing": [],
+   "lastPassed": {
+    "at": "2026-12-09T10:58:03.978Z",
+    "rules": {
+     "first": "project = BQ AND component = common",
+     "second": "project = BQ AND (component != common OR component is EMPTY)"
+    }
+   },
+   "line": "Passed. All 4 remembered tickets reach one queue each.",
+   "pass": true,
+   "rules": {
+    "first": "project = BQ AND component = common",
+    "second": "project = BQ AND (component != common OR component is EMPTY)"
+   }
+  }
+ },
+ "undone": {
+  "restored": {
+   "filterId": "10313",
+   "name": "BQ every other component",
+   "jql": "project = BQ AND component != common"
+  },
+  "readBack": "project = BQ AND component != common"
+ },
+ "afterUndo": {
+  "line": "10 tickets. 4 missing. 0 in both queues.",
+  "missing": [
+   "BQ-5",
+   "BQ-3",
+   "BQ-2",
+   "BQ-1"
+  ]
+ },
+ "watchAfterUndo": {
+  "tally": {
+   "at": "2026-12-09T10:58:07.517Z",
+   "owners": 1,
+   "checked": 1,
+   "passed": 0,
+   "failed": 1,
+   "unread": 0,
+   "stopped": false,
+   "ms": 1068
+  },
+  "watch": {
+   "at": "2026-12-09T10:58:07.487Z",
+   "change": {
+    "from": "project = BQ AND (component != common OR component is EMPTY)",
+    "passedAt": "2026-12-09T10:58:03.978Z",
+    "side": "second",
+    "to": "project = BQ AND component != common"
+   },
+   "failed": 4,
+   "failing": [
+    {
+     "expect": "second",
+     "got": "neither",
+     "key": "BQ-5"
+    },
+    {
+     "expect": "second",
+     "got": "neither",
+     "key": "BQ-3"
+    },
+    {
+     "expect": "second",
+     "got": "neither",
+     "key": "BQ-2"
+    },
+    {
+     "expect": "second",
+     "got": "neither",
+     "key": "BQ-1"
+    }
+   ],
+   "lastPassed": {
+    "at": "2026-12-09T10:58:03.978Z",
+    "rules": {
+     "first": "project = BQ AND component = common",
+     "second": "project = BQ AND (component != common OR component is EMPTY)"
+    }
+   },
+   "line": "Failed. 4 of 4 remembered tickets are in the wrong place: BQ-5, BQ-3, BQ-2, BQ-1.",
+   "pass": false,
+   "rules": {
+    "first": "project = BQ AND component = common",
+    "second": "project = BQ AND component != common"
+   }
+  }
+ },
+ "runAfterUndo": {
+  "pass": false,
+  "line": "Failed. BQ-5 is in neither queue, it should be in the second queue. BQ-3 is in neither queue, it should be in the second queue. BQ-2 is in neither queue, it should be in the second queue. BQ-1 is in neither queue, it should be in the second queue.",
+  "failing": [
+   {
+    "key": "BQ-5",
+    "expect": "second",
+    "got": "neither"
+   },
+   {
+    "key": "BQ-3",
+    "expect": "second",
+    "got": "neither"
+   },
+   {
+    "key": "BQ-2",
+    "expect": "second",
+    "got": "neither"
+   },
+   {
+    "key": "BQ-1",
+    "expect": "second",
+    "got": "neither"
+   }
+  ]
+ },
+ "handedToHourly": {
+  "id": "cee6b380-f9b6-4418-bf4b-de6085af6d38",
+  "at": "2026-12-09T10:58:09.295Z"
+ },
+ "undoLeft": 0,
+ "ms": 16964
+}
+
+Then the real scheduled watch run (before version 7.31.0 made the watch daily), read back with phase=read-watch, and its line from forge logs:
+
+{
+ "phase": "read-watch",
+ "checks": [
+  {
+   "id": "cee6b380-f9b6-4418-bf4b-de6085af6d38",
+   "name": "Live write and undo",
+   "lastRun": {
+    "at": "2026-12-09T10:58:08.821Z",
+    "failing": [
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-5"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-3"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-2"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-1"
+     }
+    ],
+    "line": "Failed. BQ-5 is in neither queue, it should be in the second queue. BQ-3 is in neither queue, it should be in the second queue. BQ-2 is in neither queue, it should be in the second queue. BQ-1 is in neither queue, it should be in the second queue.",
+    "pass": false
+   },
+   "watch": {
+    "at": "2026-12-09T11:06:00.918Z",
+    "change": {
+     "from": "project = BQ AND (component != common OR component is EMPTY)",
+     "passedAt": "2026-12-09T10:58:03.978Z",
+     "side": "second",
+     "to": "project = BQ AND component != common"
+    },
+    "failed": 4,
+    "failing": [
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-5"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-3"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-2"
+     },
+     {
+      "expect": "second",
+      "got": "neither",
+      "key": "BQ-1"
+     }
+    ],
+    "lastPassed": {
+     "at": "2026-12-09T10:58:03.978Z",
+     "rules": {
+      "first": "project = BQ AND component = common",
+      "second": "project = BQ AND (component != common OR component is EMPTY)"
+     }
+    },
+    "line": "Failed. 4 of 4 remembered tickets are in the wrong place: BQ-5, BQ-3, BQ-2, BQ-1.",
+    "pass": false,
+    "rules": {
+     "first": "project = BQ AND component = common",
+     "second": "project = BQ AND component != common"
+    }
+   }
+  }
+ ],
+ "ms": 194,
+ "handedToHourlyAt": "2026-12-09T10:58:09.295Z",
+ "scheduledRun": {
+  "source": "forge logs -e development --verbose --since 20m",
+  "functionKey": "watchFn",
+  "invocationId": "bcf27073-fe55-4f48-9dd9-94d0057d2d9b",
+  "ts": "2026-12-09T11:06:00.953Z",
+  "message": "watch site: {\"at\":\"2026-12-09T11:06:00.952Z\",\"owners\":1,\"checked\":1,\"passed\":0,\"failed\":1,\"unread\":0,\"stopped\":false,\"ms\":2588}"
+ }
+}

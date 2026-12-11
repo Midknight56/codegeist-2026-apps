@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": "the rule is not on the project before the press",
+      "ok": true,
+      "detail": {
+        "stepsIntoDone": 1
+      }
+    },
+    {
+      "step": "the press answers that the rule is on",
+      "ok": true,
+      "detail": "The rule is on this project's workflow. Jira now refuses Resolved until the documents are complete."
+    },
+    {
+      "step": "Jira's own workflow holds the rule on every step into Done",
+      "ok": true,
+      "detail": {
+        "stepsIntoDone": 1
+      }
+    },
+    {
+      "step": "a second press changes nothing",
+      "ok": true,
+      "detail": "The rule is on this project's workflow. Jira now refuses Resolved until the documents are complete."
+    },
+    {
+      "step": "the project is put back (rule off, mark gone, work item deleted)",
+      "ok": true,
+      "detail": "CLSD-28"
+    }
+  ]
+}

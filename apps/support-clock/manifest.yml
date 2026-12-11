@@ -1,0 +1,271 @@
+modules:
+  rovo:agent:
+    - key: support-clock-agent
+      name: Support Clock
+      description: "Says what loses its maker's support and when. Adds components, drafts upgrade work and records exception requests. Code owns every date."
+      prompt: |
+        You help a team see what loses support and when. You never write a date yourself.
+        Use support-status or list-ending for any date, and report what the action returns, word for word.
+        Add a component with propose-component. When it says Not saved, say so and give its reason.
+        An exception is only a request. A named approver approves it in the app.
+        Never choose an end date for the person. If they gave none, ask which date they want before anything else.
+        When an action answers Not saved, show its answer word for word and stop. Do not call it again with a changed name or date unless the person gives you the new one.
+        Use a component name exactly as the person or the list says it. If it is refused, show the closest names and ask.
+      conversationStarters:
+        - "What ends in the next 90 days?"
+        - "Check this Dockerfile"
+        - "Add our Node 20 workers"
+        - "Request an exception for a component"
+      actions:
+        - propose-component
+        - list-ending
+        - draft-upgrade-item
+        - request-exception
+        - support-status
+        - components-past-support
+        - days-left
+        - open-exceptions
+        - check-a-file
+      skills:
+        - check-our-files
+        - add-what-we-run
+        - plan-an-upgrade
+        - review-exceptions
+  rovo:skill:
+    - key: check-our-files
+      source:
+        dir: skills/check-our-files
+      dependencies:
+        tools:
+          - check-a-file
+          - support-status
+          - open-exceptions
+    - key: add-what-we-run
+      source:
+        dir: skills/add-what-we-run
+      dependencies:
+        tools:
+          - propose-component
+          - support-status
+    - key: plan-an-upgrade
+      source:
+        dir: skills/plan-an-upgrade
+      dependencies:
+        tools:
+          - list-ending
+          - components-past-support
+          - days-left
+          - draft-upgrade-item
+    - key: review-exceptions
+      source:
+        dir: skills/review-exceptions
+      dependencies:
+        tools:
+          - open-exceptions
+          - request-exception
+  rovo:mcp:
+    - key: support-clock-mcp
+      name: Support Clock
+      tools:
+        - support-status
+        - components-past-support
+        - days-left
+        - open-exceptions
+        - check-a-file
+  action:
+    - key: propose-component
+      name: Add a component
+      function: proposeComponent
+      actionVerb: CREATE
+      description: "Adds a component the team runs. Refused when the product is not in the public list or the version matches no release."
+      inputs:
+        product:
+          title: Product
+          type: string
+          required: true
+          description: "For example node or postgres"
+        version:
+          title: Version
+          type: string
+          required: true
+          description: "For example 20"
+        name:
+          title: Name
+          type: string
+          required: true
+          description: "What this component is, in the team's words"
+    - key: list-ending
+      name: What ends soon
+      function: listEnding
+      actionVerb: GET
+      description: "The components that end within a number of days, from the code."
+      inputs:
+        days:
+          title: Days
+          type: string
+          required: false
+          description: "90 when not given"
+    - key: draft-upgrade-item
+      name: Draft an upgrade work item
+      function: draftUpgradeItem
+      actionVerb: GET
+      description: "Returns the text of an upgrade work item. Dates and release names come from code. Nothing is created."
+      inputs:
+        component:
+          title: Component
+          type: string
+          required: true
+          description: "The component name as the list shows it"
+    - key: request-exception
+      name: Request an exception
+      function: requestException
+      actionVerb: CREATE
+      description: "Records an exception request. The person gives the end date; never choose one. Refused with no date, a date past the limit or a name that is not exact. Show a refusal word for word and do not retry."
+      inputs:
+        component:
+          title: Component
+          type: string
+          required: true
+          description: "The component name as the list shows it"
+        reason:
+          title: Reason
+          type: string
+          required: true
+          description: "Why it stays"
+        until:
+          title: Until
+          type: string
+          required: false
+          description: "The end date the person gave, as year, month, day. Leave empty when they gave none. Never invent one."
+    - key: support-status
+      name: Is this version still supported
+      function: supportStatus
+      actionVerb: GET
+      description: "The end of support date of a product version, with its source."
+      inputs:
+        product:
+          title: Product
+          type: string
+          required: true
+          description: "The product"
+        version:
+          title: Version
+          type: string
+          required: true
+          description: "The version"
+    - key: components-past-support
+      name: Components past support
+      function: componentsPastSupport
+      actionVerb: GET
+      description: "The components that are past their end of support."
+      inputs: {}
+    - key: days-left
+      name: Days left for a component
+      function: daysLeft
+      actionVerb: GET
+      description: "The days left before a component loses support."
+      inputs:
+        component:
+          title: Component
+          type: string
+          required: true
+          description: "The component name as the list shows it"
+    - key: open-exceptions
+      name: Open exceptions
+      function: openExceptions
+      actionVerb: GET
+      description: "The exceptions that are requested or running."
+      inputs: {}
+    - key: check-a-file
+      name: Check a file against support dates
+      function: checkAFile
+      actionVerb: GET
+      description: "Reads a package.json, .nvmrc, Dockerfile, runtime.txt or manifest.yml and gives each runtime an answer to repeat word for word: whether to use it, who signed if it is past support, and what to use instead. Saves nothing."
+      inputs:
+        file:
+          title: File name
+          type: string
+          required: true
+          description: "For example Dockerfile"
+        text:
+          title: Text of the file
+          type: string
+          required: true
+          description: "The whole file, at most 50,000 characters"
+  jira:globalPage:
+    - key: support-clock-board
+      resource: desk
+      resolver:
+        function: resolver
+      title: Support Clock
+  jira:issuePanel:
+    - key: support-clock-panel
+      resource: desk
+      resolver:
+        function: resolver
+      title: Support Clock
+      icon: resource:desk;icon.svg
+  scheduledTrigger:
+    - key: support-clock-erase
+      function: erase-fn
+      interval: week
+    - key: support-clock-daily
+      function: daily-fn
+      interval: day
+  function:
+    - key: erase-fn
+      handler: index.eraseClosedAccounts
+    - key: daily-fn
+      handler: index.dailyRun
+    - key: proposeComponent
+      handler: index.proposeComponentAction
+    - key: listEnding
+      handler: index.listEndingAction
+    - key: draftUpgradeItem
+      handler: index.draftUpgradeItemAction
+    - key: requestException
+      handler: index.requestExceptionAction
+    - key: supportStatus
+      handler: index.supportStatusAction
+    - key: componentsPastSupport
+      handler: index.componentsPastSupportAction
+    - key: daysLeft
+      handler: index.daysLeftAction
+    - key: openExceptions
+      handler: index.openExceptionsAction
+    - key: checkAFile
+      handler: index.checkAFileAction
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: desk
+    path: static/desk/build
+permissions:
+  scopes:
+    - read:jira-work
+    - read:graph:user:atlassian
+    - read:graph:team:atlassian
+    - manage:jira-configuration
+    - read:jira-user
+    - write:jira-work
+    - storage:app
+    - report:personal-data
+  external:
+    fetch:
+      backend:
+        - address: endoflife.date
+          inScopeEUD: false
+app:
+  rovo:
+    tag: support
+    description: "See what loses its maker's support and when, plan upgrades and ask for exceptions"
+    keywords:
+      - eol
+      - upgrade
+      - runtime
+      - lifecycle
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/25de9cef-6a45-449d-a201-12b83818ff97

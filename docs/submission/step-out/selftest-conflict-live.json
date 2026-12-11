@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": "Jira refuses the conflicted approver with no Hand over",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "said": "{\"errorMessages\":[\"You stepped out of this decision. Someone else must make this change.\"],\"errors\":{}}"
+      }
+    },
+    {
+      "step": "the approver list is unchanged and nothing was written to stepout.excluded",
+      "ok": true,
+      "detail": {
+        "excludedStatus": 404
+      }
+    },
+    {
+      "step": "and lets the same approver through when the vendor is a firm nobody declared",
+      "ok": true,
+      "detail": {
+        "status": 204
+      }
+    }
+  ]
+}

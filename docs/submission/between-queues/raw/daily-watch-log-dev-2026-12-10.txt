@@ -1,0 +1,4 @@
+# forge logs -e development, the first run of the daily watch after version 7.31.0 made the watch daily
+# (deployed 10 Dec 2026, 01:24 UTC). "at" is when the run ended: the code sets it after the last check, and the
+# line is logged at that same moment. "ms" 8135 puts the start about 8 s earlier. UTC.
+INFO    2026-12-10T13:27:09.814Z 365e3524-78e1-4512-ba81-6dbef1d338a1 watch site: {"at":"2026-12-10T13:27:09.814Z","owners":1,"checked":3,"passed":0,"failed":2,"unread":1,"waiting":0,"stopped":false,"ms":8135}

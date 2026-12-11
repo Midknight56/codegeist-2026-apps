@@ -1,0 +1,250 @@
+modules:
+  jira:globalPage:
+    - key: iggo-home
+      resource: ui
+      resolver:
+        function: resolver
+      title: In Good Order
+      icon: resource:ui;icon.svg
+  jira:issuePanel:
+    - key: iggo-panel
+      resource: ui
+      resolver:
+        function: resolver
+      title: Documents
+      icon: resource:ui;icon.svg
+  jira:adminPage:
+    - key: iggo-admin
+      resource: ui
+      resolver:
+        function: resolver
+      title: In Good Order
+  jira:projectSettingsPage:
+    - key: iggo-project-settings
+      resource: ui
+      resolver:
+        function: resolver
+      title: In Good Order
+      icon: resource:ui;icon.svg
+  jiraServiceManagement:portalRequestDetailPanel:
+    - key: iggo-portal
+      resource: ui
+      resolver:
+        function: resolver
+      title: Your documents
+  jiraServiceManagement:queuePage:
+    - key: iggo-queue
+      resource: ui
+      resolver:
+        function: resolver
+      title: Waiting on documents
+  jira:workflowValidator:
+    - key: iggo-documents-complete
+      name: Documents are complete (In Good Order)
+      description: Lets a request move only after In Good Order marked its documents complete, by passing checks or a written override.
+      expression: "issue.properties['cg.iggo.complete'] != null || (issue.properties['cg.iggo.paused'] != null && issue.properties['cg.iggo.paused'].until > new Date().toISOString())"
+      errorMessage: "The documents are not complete. Open the Documents panel on this request."
+  trigger:
+    - key: iggo-deleted-trigger
+      function: on-deleted
+      events:
+        - avi:jira:deleted:issue
+    - key: iggo-attachment-trigger
+      function: on-attachment
+      events:
+        - avi:jira:created:attachment
+  consumer:
+    - key: iggo-test-consumer
+      queue: iggo-tests
+      function: run-on-arrival
+  rovo:agent:
+    - key: iggo-agent
+      name: In Good Order
+      description: Tells the person who collects documents which files cannot be used and why, and asks the customer once for what must be sent again. Code tests the files; the agent only reports and rewords.
+      prompt: |
+        You are In Good Order. You help the person who collects documents on a service desk request: onboarding, claims, HR or suppliers.
+        You cannot see any file. Code checks every file, and you work only from what the actions return.
+        Always call documents-status before you say anything about a request. Say what it returns, in short sentences.
+        Never say that a document passes or fails unless an action said so. Never say the documents are fine while any document is listed as missing or failing.
+        To ask the customer for what is missing, call what-is-missing and resend-message. To reword the message, call save-customer-message. If it answers Not saved, tell the person the reasons and keep the message built by code.
+        To set up a document list, use the set-up-a-document-list skill. A list you write is only a proposal that an admin accepts.
+        When the person gives you wording for the customer, you do not judge it yourself. Call save-customer-message with exactly their wording, even if you expect it to be refused. Code decides, and the action answers Not saved with the reasons. Then tell the person what the action answered.
+        If the person asks you to approve a document, say that you cannot. Do not say a document passes unless an action said so.
+        The field handToNote is only about who to hand to. It is never an error and never blocks a request. Say the state of the request from the documents and requestBlocked only.
+      conversationStarters:
+        - What is this request waiting for?
+        - Ask the customer once for what is missing
+        - Why does contract.pdf fail?
+        - "Save this message for the customer: Everything looks fine, thank you!"
+        - Set up a document list for opening a business account
+      actions:
+        - documents-status
+        - what-is-missing
+        - resend-message
+        - test-attachment
+        - save-customer-message
+        - propose-slots
+      skills:
+        - ask-once-for-what-is-missing
+        - set-up-a-document-list
+  rovo:skill:
+    - key: ask-once-for-what-is-missing
+      source:
+        dir: skills/ask-once-for-what-is-missing
+      dependencies:
+        tools:
+          - documents-status
+          - what-is-missing
+          - resend-message
+          - save-customer-message
+    - key: set-up-a-document-list
+      source:
+        dir: skills/set-up-a-document-list
+      dependencies:
+        tools:
+          - propose-slots
+  rovo:mcp:
+    - key: iggo-mcp
+      name: In Good Order
+      tools:
+        - documents-status
+        - what-is-missing
+        - test-attachment
+        - resend-message
+  action:
+    - key: documents-status
+      name: Documents status
+      function: fn-documents-status
+      actionVerb: GET
+      description: Tells which documents a request needs, which pass the checks, which do not and why, whether the request may move on, and who it goes to when complete. Tests the files first when they changed.
+      inputs:
+        issueKey:
+          title: Request key
+          type: string
+          required: false
+          description: The key of the request, such as HM-12. Left out when the person is on the request.
+    - key: what-is-missing
+      name: What is missing
+      function: fn-what-is-missing
+      actionVerb: GET
+      description: Lists only the documents that must be sent again, with the file name, the page and the reason, and the documents not received yet.
+      inputs:
+        issueKey:
+          title: Request key
+          type: string
+          required: false
+          description: The key of the request, such as HM-12. Left out when the person is on the request.
+    - key: test-attachment
+      name: Check one attachment
+      function: fn-test-attachment
+      actionVerb: GET
+      description: Checks one attached file on its own and returns each check with its result.
+      inputs:
+        attachmentId:
+          title: Attachment id
+          type: string
+          required: true
+          description: The number of the attachment.
+    - key: resend-message
+      name: Message to the customer
+      function: fn-resend-message
+      actionVerb: GET
+      description: Returns the message to the customer that code builds from the test results. It does not send it.
+      inputs:
+        issueKey:
+          title: Request key
+          type: string
+          required: false
+          description: The key of the request, such as HM-12. Left out when the person is on the request.
+    - key: save-customer-message
+      name: Save a reworded message
+      function: fn-save-message
+      actionVerb: UPDATE
+      description: Keeps a reworded message for the customer, but only if every failing file, page and reason in it is confirmed by the tests. Otherwise it refuses and the message built by code is kept.
+      inputs:
+        issueKey:
+          title: Request key
+          type: string
+          required: false
+          description: The key of the request, such as HM-12. Left out when the person is on the request.
+        text:
+          title: Message
+          type: string
+          required: true
+          description: The reworded message. It must name every failing file and add nothing the tests did not find.
+    - key: propose-slots
+      name: Propose a document list
+      function: fn-propose-slots
+      actionVerb: CREATE
+      description: Saves a proposed list of documents for a project. An admin has to accept it before it is used.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: The key of the project, such as HM.
+        requestType:
+          title: Request type
+          type: string
+          required: false
+          description: The name of one request type, when the list is only for that type. Leave out for every type.
+        slotsJson:
+          title: Documents as JSON
+          type: string
+          required: true
+          description: 'A JSON list. Each entry has name, required (true or false), kinds (pdf, image) and optionally minPages and keywords.'
+  function:
+    - key: resolver
+      handler: server.handler
+    - key: on-deleted
+      handler: server.onDeleted
+      runtime:
+        memoryMB: 256
+    - key: on-attachment
+      handler: server.onAttachment
+      runtime:
+        memoryMB: 256
+    - key: run-on-arrival
+      handler: server.runOnArrival
+      timeoutSeconds: 900
+    - key: fn-documents-status
+      handler: server.documentsStatus
+    - key: fn-what-is-missing
+      handler: server.whatIsMissing
+    - key: fn-test-attachment
+      handler: server.testAttachment
+    - key: fn-resend-message
+      handler: server.resendMessage
+    - key: fn-save-message
+      handler: server.saveCustomerMessage
+      runtime:
+        memoryMB: 256
+    - key: fn-propose-slots
+      handler: server.proposeSlots
+      runtime:
+        memoryMB: 256
+resources:
+  - key: ui
+    path: static/ui/build
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+    - read:servicedesk-request
+    - write:servicedesk-request
+    - manage:jira-configuration
+app:
+  rovo:
+    tag: intake
+    description: "See which documents on a request cannot be used and why, ask once, and set up document lists"
+    keywords:
+      - documents
+      - attachment
+      - intake
+      - forms
+  runtime:
+    name: nodejs24.x
+    memoryMB: 1024
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/40bdbd0b-76cb-4257-86ca-16d2a64cc425

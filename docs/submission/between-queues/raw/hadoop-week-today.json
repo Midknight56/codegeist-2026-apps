@@ -1,0 +1,110 @@
+{
+ "read": "2026-12-09",
+ "request": "GET https://issues.apache.org/jira/rest/api/2/search?jql=key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) ORDER BY key&fields=components,resolution,status,issuetype&maxResults=20",
+ "status": 200,
+ "why": "The week of Hadoop tickets the app opens with, read again on the live public site: is each still open, does it still have no component, and what work type is it?",
+ "tickets": [
+  {
+   "key": "HADOOP-16295",
+   "type": "Sub-task",
+   "status": "Open",
+   "resolution": null,
+   "components": []
+  },
+  {
+   "key": "HADOOP-16296",
+   "type": "Sub-task",
+   "status": "Open",
+   "resolution": null,
+   "components": []
+  },
+  {
+   "key": "HADOOP-16297",
+   "type": "Sub-task",
+   "status": "Open",
+   "resolution": null,
+   "components": []
+  },
+  {
+   "key": "HADOOP-16298",
+   "type": "Improvement",
+   "status": "Patch Available",
+   "resolution": null,
+   "components": [
+    "security"
+   ]
+  },
+  {
+   "key": "HADOOP-16300",
+   "type": "Bug",
+   "status": "Open",
+   "resolution": null,
+   "components": []
+  },
+  {
+   "key": "HADOOP-16303",
+   "type": "Bug",
+   "status": "Open",
+   "resolution": null,
+   "components": [
+    "common",
+    "test"
+   ]
+  },
+  {
+   "key": "HADOOP-16304",
+   "type": "Bug",
+   "status": "Open",
+   "resolution": null,
+   "components": [
+    "test",
+    "util"
+   ]
+  },
+  {
+   "key": "HADOOP-16305",
+   "type": "Bug",
+   "status": "Open",
+   "resolution": null,
+   "components": [
+    "common"
+   ]
+  },
+  {
+   "key": "HADOOP-16308",
+   "type": "Bug",
+   "status": "Resolved",
+   "resolution": "Fixed",
+   "components": [
+    "fs/s3",
+    "test"
+   ]
+  },
+  {
+   "key": "HADOOP-16309",
+   "type": "Bug",
+   "status": "Open",
+   "resolution": null,
+   "components": [
+    "build"
+   ]
+  }
+ ],
+ "two_part_counts": {
+  "open": {
+   "jql": "project = HADOOP AND resolution = Unresolved",
+   "status": 200,
+   "total": 3004
+  },
+  "open bugs with no component (in both queues under the usual fix)": {
+   "jql": "project = HADOOP AND resolution = Unresolved AND issuetype = Bug AND component is EMPTY",
+   "status": 200,
+   "total": 421
+  },
+  "open, not a bug, no component (missing as written)": {
+   "jql": "project = HADOOP AND resolution = Unresolved AND issuetype != Bug AND component is EMPTY",
+   "status": 200,
+   "total": 555
+  }
+ }
+}

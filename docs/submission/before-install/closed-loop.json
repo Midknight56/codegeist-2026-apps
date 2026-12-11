@@ -1,0 +1,43 @@
+{
+ "findings": [
+  {
+   "rule": "S1",
+   "file": "(files)",
+   "line": 0,
+   "text": "1 file added: scripts/build.js",
+   "isNew": true,
+   "atInstall": false
+  },
+  {
+   "rule": "I1",
+   "file": "package.json",
+   "line": 9,
+   "text": "\"postinstall\": \"node scripts/build.js\"",
+   "isNew": true,
+   "atInstall": false
+  },
+  {
+   "rule": "I2",
+   "file": "scripts/build.js",
+   "line": 0,
+   "text": "reached from the postinstall script",
+   "isNew": true,
+   "atInstall": true
+  },
+  {
+   "rule": "X1",
+   "file": "scripts/build.js",
+   "line": 7,
+   "text": "const node = require('child_process').execSync('node --version').toString().trim();",
+   "isNew": true,
+   "atInstall": true
+  }
+ ],
+ "approved": "garden-seed-index 1.0.1",
+ "by": "Dana Okafor",
+ "reason": "The script builds the seed list once, from rows inside the package. We read scripts/build.js",
+ "allowScripts": "\"allowScripts\": {\n  \"garden-seed-index@1.0.1\": true\n}",
+ "command": "node check-approved.mjs",
+ "output": "Before Install: 1 to decide.\ngarden-utils 2.3.1: was refused",
+ "exit": 1
+}

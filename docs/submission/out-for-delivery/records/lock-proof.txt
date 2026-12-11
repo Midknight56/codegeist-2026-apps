@@ -1,0 +1,18 @@
+Copy of docs/reports/out-for-delivery/lock-proof.txt (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+One wake comment per fix, under real concurrency (9 Dec 2026)
+
+The claim before a wake comment is one atomic write to Forge storage: kvs.set(key, value, { keyPolicy: 'FAIL_IF_EXISTS' })
+(@forge/kvs 2.1.4, out/interfaces/types.d.ts: "keyPolicy: 'OVERRIDE' | 'FAIL_IF_EXISTS'"). Code: apps/out-for-delivery/server/jira.ts
+(kvPort.setIfAbsent) and apps/out-for-delivery/server/tracking.ts (claim).
+
+Live, on the development site, through the dev-only proof route what=lock: 20 writes of one new key started at once.
+
+run 1: {"tries":20,"winners":1,"kept":"w3","refusedSecondWrite":{"code":"KEY_CONFLICT","message":"Provided key already exists and cannot be overwritten","status":409}}
+run 2: {"tries":20,"winners":1,"kept":"w1","refusedSecondWrite":{"code":"KEY_CONFLICT","message":"Provided key already exists and cannot be overwritten","status":409}}
+run 3: {"tries":20,"winners":1,"kept":"w1","refusedSecondWrite":{"code":"KEY_CONFLICT","message":"Provided key already exists and cannot be overwritten","status":409}}
+
+Test: apps/out-for-delivery/test/tracking.test.ts, "rule 12 under real concurrency: one comment per fix". 20 checks of the same
+arrived fix run at once; every check reads the lock key before any write lands, then the writes land 5 ms apart.
+With the atomic write: 1 comment. With the old read, write, read back lock (setIfAbsent taken out of the fake): the test fails,
+more than one check comments. Both runs on 9 Dec 2026.

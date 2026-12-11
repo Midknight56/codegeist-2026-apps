@@ -1,0 +1,122 @@
+{
+ "about": "Per thread: the link, the title, the day we read it, and our own counts and note. Atlassian's Community terms (https://www.atlassian.com/legal/community-platform-terms-of-use, sections 1 and 9) do not let us copy or pass on posts, so the post text and the rules as run are kept in the private repository, not in the public copy.",
+ "totals": {
+  "askerRules": 11,
+  "askerWrong": 8,
+  "answers": 13,
+  "answersWrong": 6,
+  "unread": 1
+ },
+ "threads": [
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/Query-quot-assignee-currentUser-quot-doesn-t-return-the-right/qaq-p/1044092",
+   "title": "Query \"assignee != currentUser()\" doesn't return the right issues",
+   "read": "2026-12-09",
+   "askerRules": 1,
+   "askerWrong": 1,
+   "answers": 1,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "owner != me inside one project; the accepted answer adds OR owner empty in brackets"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/Is-it-possible-to-filter-by-Assignee-is-NOT-User/qaq-p/965038",
+   "title": "Is it possible to filter by Assignee is NOT User?",
+   "read": "2026-12-09",
+   "askerRules": 1,
+   "askerWrong": 1,
+   "answers": 5,
+   "answersWrong": 2,
+   "unread": 1,
+   "note": "owner != one person; most answers repeat the trap, one uses a group function the app cannot read"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/JQL-for-component-does-not-equal-quot-quot-but-includes-all/qaq-p/2276735",
+   "title": "JQL for (component does not equal \"\" but includes all other components, as well as empty)",
+   "read": "2026-12-09",
+   "askerRules": 0,
+   "askerWrong": 0,
+   "answers": 3,
+   "answersWrong": 1,
+   "unread": 0,
+   "note": "component not in two values; one answer joins two != with OR and takes both values"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/JQL-show-all-issues-But-not-assigned-Jack-Jill-and-also/qaq-p/2558877",
+   "title": "JQL - show all issues (But not assigned Jack, Jill) and also unassigned",
+   "read": "2026-12-09",
+   "askerRules": 1,
+   "askerWrong": 1,
+   "answers": 1,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "the asker added OR owner empty without brackets and got tickets from every project; the answer adds brackets"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/Jira-filter-doesn-t-show-items-with-empty-parameter-if-use/qaq-p/1821003",
+   "title": "Jira filter doesn't show items with empty parameter if use '!='",
+   "read": "2026-12-09",
+   "askerRules": 2,
+   "askerWrong": 1,
+   "answers": 0,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "labels != one label inside one project; the asker found the OR empty fix"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/Why-my-JQL-search-with-quot-not-in-quot-or-quot-quot-not-equals/qaq-p/2970535",
+   "title": "Why my JQL search with \"not in\" or \"!=\" (not equals) operators has issues missing (1018766307)",
+   "read": "2026-12-09",
+   "askerRules": 0,
+   "askerWrong": 0,
+   "answers": 0,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "asks why not in and != hide empty fields; no rule the app can run is posted"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/Jira-questions/to-exclude-values-also-excludes-the-empty-value/qaq-p/1465320",
+   "title": "!= to exclude values also excludes the empty value",
+   "read": "2026-12-09",
+   "askerRules": 2,
+   "askerWrong": 1,
+   "answers": 0,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "labels not in two values; the asker found the OR empty fix"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/discussion/1230564/jira-filtering-out-empty-when-using-not-in",
+   "title": "JIRA filtering out EMPTY when using not in",
+   "read": "2026-12-09",
+   "askerRules": 2,
+   "askerWrong": 1,
+   "answers": 0,
+   "answersWrong": 0,
+   "unread": 0,
+   "note": "component not in two values; the asker found the OR empty fix"
+  },
+  {
+   "url": "https://community.atlassian.com/forums/discussion/393249/why-in-jql-not-equal-value-does-not-return-fields-that-are-empty",
+   "title": "Why in JQL not equal value does not return fields that are empty?",
+   "read": "2026-12-09",
+   "askerRules": 1,
+   "askerWrong": 1,
+   "answers": 1,
+   "answersWrong": 1,
+   "unread": 0,
+   "note": "fixVersion = and != one version do not add up to the project; an answer joins the two halves with AND and finds nothing"
+  },
+  {
+   "url": "https://community.atlassian.com/t5/Jira-Software-questions/How-do-I-create-JQL-filter-that-excludes-certain-values-in-a/qaq-p/1343713",
+   "title": "How do I create JQL filter that excludes certain values in a field, but includes \"blank\" values?",
+   "read": "2026-12-09",
+   "askerRules": 1,
+   "askerWrong": 1,
+   "answers": 2,
+   "answersWrong": 2,
+   "unread": 0,
+   "note": "labels not in two values; the answers add OR empty without brackets and reach other projects"
+  }
+ ]
+}

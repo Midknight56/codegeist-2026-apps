@@ -1,0 +1,1450 @@
+{
+ "asked": "https://github.com/mikedh/trimesh/issues/2488",
+ "readAt": "2026-12-08T18:30:02.879Z",
+ "answers": {
+  "https://api.github.com/repos/mikedh/trimesh/issues/2488": {
+   "status": 200,
+   "json": {
+    "number": 2488,
+    "state": "closed",
+    "state_reason": "completed",
+    "html_url": "https://github.com/mikedh/trimesh/issues/2488",
+    "title": "Error calling projected with very niche inputs",
+    "created_at": "2025-12-01T17:16:14Z",
+    "closed_at": "2025-12-07T00:05:09Z",
+    "comments": 5,
+    "reactions": {
+     "total_count": 0
+    }
+   }
+  },
+  "https://api.github.com/repos/mikedh/trimesh/issues/2488/timeline?per_page=100&page=1": {
+   "status": 200,
+   "json": [
+    {
+     "event": "cross-referenced",
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2025-12-02T21:39:10Z",
+     "source": {
+      "issue": {
+       "number": 2490,
+       "state": "closed",
+       "pull_request": {
+        "merged_at": "2025-12-03T19:59:19Z"
+       },
+       "repository": {
+        "full_name": "mikedh/trimesh"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2025-12-03T20:14:21Z",
+     "source": {
+      "issue": {
+       "number": 2491,
+       "state": "closed",
+       "pull_request": {
+        "merged_at": "2025-12-07T00:05:08Z"
+       },
+       "repository": {
+        "full_name": "mikedh/trimesh"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2025-12-04T19:46:27Z",
+     "source": {
+      "issue": {
+       "number": 2358,
+       "state": "open",
+       "repository": {
+        "full_name": "shapely/shapely"
+       }
+      }
+     }
+    },
+    {
+     "event": "closed",
+     "commit_id": "ef164d5f72ccdb4f558d5d5f606dbae376c9fa56",
+     "commit_url": "https://api.github.com/repos/mikedh/trimesh/commits/ef164d5f72ccdb4f558d5d5f606dbae376c9fa56",
+     "created_at": "2025-12-07T00:05:10Z"
+    },
+    {
+     "event": "cross-referenced",
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2025-12-09T13:05:46Z",
+     "source": {
+      "issue": {
+       "number": 1338,
+       "state": "open",
+       "repository": {
+        "full_name": "libgeos/geos"
+       }
+      }
+     }
+    },
+    {
+     "event": "_page",
+     "count": 13
+    }
+   ]
+  },
+  "https://api.github.com/repos/mikedh/trimesh/releases?per_page=100&page=1": {
+   "status": 200,
+   "json": [
+    {
+     "tag_name": "5.2.2",
+     "name": "Release 5.2.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-22T02:23:20Z",
+     "created_at": "2026-11-22T01:58:14Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.2.2",
+     "refs": [
+      2677,
+      2681,
+      2674,
+      2678,
+      2661,
+      2676,
+      2662,
+      2683,
+      2686,
+      2684
+     ]
+    },
+    {
+     "tag_name": "5.2.1",
+     "name": "Release 5.2.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-12T17:37:49Z",
+     "created_at": "2026-11-12T17:09:15Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.2.1",
+     "refs": [
+      2645,
+      2641,
+      2640,
+      2637,
+      2648,
+      2650,
+      2638,
+      2660,
+      2657,
+      2659,
+      2643,
+      2635,
+      2618,
+      2642,
+      2653,
+      2631,
+      2656,
+      2651,
+      2658,
+      2614,
+      2654,
+      2655,
+      2649,
+      2672,
+      2647
+     ]
+    },
+    {
+     "tag_name": "5.2.0",
+     "name": "Release 5.2.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-24T01:10:40Z",
+     "created_at": "2026-10-24T00:53:13Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.2.0",
+     "refs": [
+      2624,
+      2623,
+      2621,
+      2619,
+      2617,
+      2627,
+      2616,
+      2630,
+      2629,
+      2634,
+      2625
+     ]
+    },
+    {
+     "tag_name": "5.1.1",
+     "name": "Release 5.1.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-02T21:06:17Z",
+     "created_at": "2026-10-02T20:45:24Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.1.1",
+     "refs": [
+      2596,
+      2600,
+      2593,
+      2578,
+      2602,
+      2605,
+      2606,
+      2608,
+      2599,
+      2256,
+      2573,
+      2609,
+      2610,
+      2612,
+      2598
+     ]
+    },
+    {
+     "tag_name": "5.1.0",
+     "name": "Release 5.1.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-31T18:29:06Z",
+     "created_at": "2026-08-31T18:12:07Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.1.0",
+     "refs": [
+      2584,
+      2587,
+      2586,
+      2590,
+      2591,
+      2592,
+      2595,
+      2589
+     ]
+    },
+    {
+     "tag_name": "5.0.0",
+     "name": "Release 5.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-01T00:05:38Z",
+     "created_at": "2026-07-31T23:47:11Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.0.0",
+     "refs": [
+      2525,
+      2540,
+      2541,
+      2543,
+      2544,
+      2539,
+      2545,
+      2445,
+      2551,
+      2567,
+      2439,
+      2559,
+      2569,
+      2570,
+      2576,
+      2577,
+      2581,
+      2579,
+      2568
+     ]
+    },
+    {
+     "tag_name": "5.0.0rc1",
+     "name": "Release 5.0.0rc1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-24T04:58:46Z",
+     "created_at": "2026-06-24T04:30:32Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.0.0rc1",
+     "refs": [
+      2567,
+      2569,
+      2570
+     ]
+    },
+    {
+     "tag_name": "5.0.0rc0",
+     "name": "Release 5.0.0rc0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-15T20:55:56Z",
+     "created_at": "2026-06-15T20:40:00Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/5.0.0rc0",
+     "refs": [
+      2525,
+      2540,
+      2541,
+      2543,
+      2544,
+      2539
+     ]
+    },
+    {
+     "tag_name": "4.12.2",
+     "name": "Release 4.12.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-01T00:57:59Z",
+     "created_at": "2026-05-01T00:27:43Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.12.2",
+     "refs": [
+      2535,
+      2536
+     ]
+    },
+    {
+     "tag_name": "4.12.1",
+     "name": "Release 4.12.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-24T20:59:29Z",
+     "created_at": "2026-04-24T20:26:49Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.12.1",
+     "refs": [
+      2531,
+      2532
+     ]
+    },
+    {
+     "tag_name": "4.12.0",
+     "name": "Release 4.12.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-23T23:44:30Z",
+     "created_at": "2026-04-23T20:43:54Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.12.0",
+     "refs": [
+      2504,
+      2524,
+      2526,
+      2520,
+      2529,
+      2530
+     ]
+    },
+    {
+     "tag_name": "4.11.5",
+     "name": "Release 4.11.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-25T01:08:32Z",
+     "created_at": "2026-03-25T00:26:25Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.5",
+     "refs": [
+      2518,
+      2516
+     ]
+    },
+    {
+     "tag_name": "4.11.4",
+     "name": "Release 4.11.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-18T22:59:20Z",
+     "created_at": "2026-03-18T22:04:08Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.4",
+     "refs": [
+      2512,
+      2511,
+      2510,
+      2506,
+      2514
+     ]
+    },
+    {
+     "tag_name": "4.11.3",
+     "name": "Release 4.11.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-06T01:16:25Z",
+     "created_at": "2026-03-05T19:28:31Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.3",
+     "refs": [
+      2507,
+      2505
+     ]
+    },
+    {
+     "tag_name": "4.11.2",
+     "name": "Release 4.11.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-02-10T16:00:40Z",
+     "created_at": "2026-02-10T15:30:27Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.2",
+     "refs": [
+      2503
+     ]
+    },
+    {
+     "tag_name": "4.11.1",
+     "name": "Release 4.11.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-01-17T16:38:12Z",
+     "created_at": "2026-01-16T21:57:29Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.1",
+     "refs": [
+      2499,
+      2498
+     ]
+    },
+    {
+     "tag_name": "4.11.0",
+     "name": "Release 4.11.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-01-07T19:52:06Z",
+     "created_at": "2026-01-07T19:28:15Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.11.0",
+     "refs": [
+      2497,
+      2495,
+      2492,
+      2493
+     ]
+    },
+    {
+     "tag_name": "4.10.1",
+     "name": "Release 4.10.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-12-07T00:39:15Z",
+     "created_at": "2025-12-07T00:05:08Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.10.1",
+     "refs": [
+      2491,
+      2490,
+      2488,
+      2487
+     ]
+    },
+    {
+     "tag_name": "4.10.0",
+     "name": "Release 4.10.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-11-24T19:58:05Z",
+     "created_at": "2025-11-24T18:44:55Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.10.0",
+     "refs": [
+      2479,
+      2475,
+      2474,
+      2483,
+      2481,
+      2486,
+      2480,
+      5
+     ]
+    },
+    {
+     "tag_name": "4.9.0",
+     "name": "Release 4.9.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-10-22T17:42:42Z",
+     "created_at": "2025-10-22T14:55:22Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.9.0",
+     "refs": [
+      2468,
+      13045,
+      2470,
+      2457,
+      2472,
+      2473
+     ]
+    },
+    {
+     "tag_name": "4.8.3",
+     "name": "Release 4.8.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-09-26T20:08:10Z",
+     "created_at": "2025-09-26T18:45:27Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.8.3",
+     "refs": [
+      2465,
+      2464,
+      2460,
+      2466,
+      2458
+     ]
+    },
+    {
+     "tag_name": "4.8.2",
+     "name": "Release 4.8.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-09-17T21:44:37Z",
+     "created_at": "2025-09-17T20:34:54Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.8.2",
+     "refs": [
+      2455,
+      2453,
+      2456,
+      2457
+     ]
+    },
+    {
+     "tag_name": "4.8.1",
+     "name": "Release 4.8.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-09-02T20:29:43Z",
+     "created_at": "2025-09-02T20:03:49Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.8.1",
+     "refs": [
+      2451,
+      2450
+     ]
+    },
+    {
+     "tag_name": "4.8.0",
+     "name": "Release 4.8.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-09-01T19:48:31Z",
+     "created_at": "2025-09-01T19:19:32Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.8.0",
+     "refs": [
+      2444,
+      2438,
+      2441,
+      2449,
+      2446
+     ]
+    },
+    {
+     "tag_name": "4.7.4",
+     "name": "Release 4.7.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-08-14T20:14:03Z",
+     "created_at": "2025-08-14T19:38:50Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.7.4",
+     "refs": [
+      2440
+     ]
+    },
+    {
+     "tag_name": "4.7.3",
+     "name": "Release 4.7.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-08-11T17:26:36Z",
+     "created_at": "2025-08-11T17:03:38Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.7.3",
+     "refs": [
+      2430,
+      2419,
+      2432
+     ]
+    },
+    {
+     "tag_name": "4.7.1",
+     "name": "Release 4.7.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-07-16T20:25:01Z",
+     "created_at": "2025-07-16T19:52:43Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.7.1",
+     "refs": [
+      2427,
+      2426
+     ]
+    },
+    {
+     "tag_name": "4.7.0",
+     "name": "Release 4.7.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-07-09T19:01:44Z",
+     "created_at": "2025-07-09T18:40:43Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.7.0",
+     "refs": [
+      2422,
+      2423,
+      2424
+     ]
+    },
+    {
+     "tag_name": "4.6.13",
+     "name": "Release 4.6.13",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-27T18:34:40Z",
+     "created_at": "2025-06-27T17:40:37Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.13",
+     "refs": [
+      2418,
+      2416,
+      2420
+     ]
+    },
+    {
+     "tag_name": "4.6.12",
+     "name": "Release 4.6.12",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-11T22:24:04Z",
+     "created_at": "2025-06-11T21:14:28Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.12",
+     "refs": [
+      2417,
+      2416,
+      2415
+     ]
+    },
+    {
+     "tag_name": "4.6.11",
+     "name": "Release 4.6.11",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-06-04T21:00:57Z",
+     "created_at": "2025-06-04T20:37:04Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.11",
+     "refs": [
+      2411,
+      2410,
+      2409,
+      2408,
+      2404,
+      5
+     ]
+    },
+    {
+     "tag_name": "4.6.10",
+     "name": "Release 4.6.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-19T20:19:52Z",
+     "created_at": "2025-05-19T19:57:57Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.10",
+     "refs": [
+      2406,
+      2405,
+      2349
+     ]
+    },
+    {
+     "tag_name": "4.6.9",
+     "name": "Release 4.6.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-05-13T19:49:11Z",
+     "created_at": "2025-05-13T19:21:37Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.9",
+     "refs": [
+      2397,
+      2395,
+      2401,
+      2253,
+      2379,
+      2402,
+      2403
+     ]
+    },
+    {
+     "tag_name": "4.6.8",
+     "name": "Release 4.6.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-17T00:22:54Z",
+     "created_at": "2025-04-16T23:58:29Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.8",
+     "refs": [
+      2393,
+      2392
+     ]
+    },
+    {
+     "tag_name": "4.6.7",
+     "name": "Release 4.6.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-04-16T18:02:55Z",
+     "created_at": "2025-04-16T17:01:23Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.7",
+     "refs": [
+      2391,
+      2387,
+      2389
+     ]
+    },
+    {
+     "tag_name": "4.6.6",
+     "name": "Release 4.6.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-03-29T19:52:18Z",
+     "created_at": "2025-03-29T19:23:51Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.6",
+     "refs": []
+    },
+    {
+     "tag_name": "4.6.5",
+     "name": "Release 4.6.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-03-19T18:41:33Z",
+     "created_at": "2025-03-19T18:18:23Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.5",
+     "refs": [
+      2371,
+      2367
+     ]
+    },
+    {
+     "tag_name": "4.6.4",
+     "name": "Release 4.6.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-02-27T21:26:21Z",
+     "created_at": "2025-02-27T21:08:32Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.4",
+     "refs": [
+      2363,
+      2361,
+      2362
+     ]
+    },
+    {
+     "tag_name": "4.6.3",
+     "name": "Release 4.6.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-02-20T17:19:58Z",
+     "created_at": "2025-02-20T16:59:50Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.3",
+     "refs": [
+      2360,
+      2359,
+      2356
+     ]
+    },
+    {
+     "tag_name": "4.6.2",
+     "name": "Release 4.6.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-02-12T18:15:27Z",
+     "created_at": "2025-02-12T04:35:32Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.2",
+     "refs": [
+      2354,
+      2345,
+      2352,
+      2348,
+      2355
+     ]
+    },
+    {
+     "tag_name": "4.6.1",
+     "name": "Release 4.6.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-01-30T21:12:30Z",
+     "created_at": "2025-01-30T20:55:53Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.1",
+     "refs": [
+      2347
+     ]
+    },
+    {
+     "tag_name": "4.6.0",
+     "name": "Release 4.6.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2025-01-21T20:35:51Z",
+     "created_at": "2025-01-21T20:19:51Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.6.0",
+     "refs": [
+      2241,
+      2239,
+      2335,
+      2330,
+      2313,
+      2327,
+      2336,
+      2339
+     ]
+    },
+    {
+     "tag_name": "4.5.3",
+     "name": "Release 4.5.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-28T00:29:18Z",
+     "created_at": "2024-11-28T00:13:26Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.5.3",
+     "refs": [
+      2319
+     ]
+    },
+    {
+     "tag_name": "4.5.2",
+     "name": "Release 4.5.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-11-05T18:04:44Z",
+     "created_at": "2024-11-05T17:46:43Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.5.2",
+     "refs": [
+      2312
+     ]
+    },
+    {
+     "tag_name": "4.5.1",
+     "name": "Release 4.5.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-10-22T15:44:53Z",
+     "created_at": "2024-10-22T15:32:44Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.5.1",
+     "refs": [
+      2300
+     ]
+    },
+    {
+     "tag_name": "4.5.0",
+     "name": "Release 4.5.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-10-14T20:21:15Z",
+     "created_at": "2024-10-14T20:09:32Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.5.0",
+     "refs": [
+      2290
+     ]
+    },
+    {
+     "tag_name": "4.4.9",
+     "name": "Release 4.4.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-09-04T19:26:15Z",
+     "created_at": "2024-09-04T19:14:16Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.9",
+     "refs": [
+      2278
+     ]
+    },
+    {
+     "tag_name": "4.4.8",
+     "name": "Release 4.4.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-30T20:16:49Z",
+     "created_at": "2024-08-30T20:01:52Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.8",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.7",
+     "name": "Release 4.4.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-20T18:18:36Z",
+     "created_at": "2024-08-20T17:59:48Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.7",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.6",
+     "name": "Release 4.4.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-16T16:57:59Z",
+     "created_at": "2024-08-16T16:43:36Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.6",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.4",
+     "name": "Release 4.4.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-08-07T19:24:22Z",
+     "created_at": "2024-08-07T19:08:45Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.4",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.3",
+     "name": "Release 4.4.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-07-11T17:29:43Z",
+     "created_at": "2024-07-11T17:15:19Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.3",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.2",
+     "name": "Release 4.4.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-07-09T18:00:30Z",
+     "created_at": "2024-07-08T22:39:54Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.1",
+     "name": "Release 4.4.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-06-06T21:09:47Z",
+     "created_at": "2024-06-06T20:53:54Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.1",
+     "refs": []
+    },
+    {
+     "tag_name": "4.4.0",
+     "name": "Release 4.4.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-05-18T04:24:56Z",
+     "created_at": "2024-05-18T04:09:14Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.4.0",
+     "refs": []
+    },
+    {
+     "tag_name": "4.3.2",
+     "name": "Release 4.3.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-04-29T23:29:05Z",
+     "created_at": "2024-04-29T23:12:04Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.3.2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.3.1",
+     "name": "Release 4.3.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-04-16T18:43:30Z",
+     "created_at": "2024-04-16T18:12:10Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.3.1",
+     "refs": []
+    },
+    {
+     "tag_name": "4.3.0",
+     "name": "Release 4.3.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-04-09T18:10:09Z",
+     "created_at": "2024-04-09T17:39:13Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.3.0",
+     "refs": []
+    },
+    {
+     "tag_name": "4.2.4",
+     "name": "Release 4.2.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-31T22:52:06Z",
+     "created_at": "2024-03-31T22:21:48Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.2.4",
+     "refs": []
+    },
+    {
+     "tag_name": "4.2.3",
+     "name": "Release 4.2.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-29T20:49:55Z",
+     "created_at": "2024-03-29T20:19:24Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.2.3",
+     "refs": []
+    },
+    {
+     "tag_name": "4.2.2",
+     "name": "Release 4.2.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-25T22:27:54Z",
+     "created_at": "2024-03-25T21:57:44Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.2.2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.2.1",
+     "name": "Release 4.2.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-25T20:39:51Z",
+     "created_at": "2024-03-25T20:09:50Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.2.1",
+     "refs": []
+    },
+    {
+     "tag_name": "4.2.0",
+     "name": "Release 4.2.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-11T21:34:16Z",
+     "created_at": "2024-03-11T21:03:48Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.2.0",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.8",
+     "name": "Release 4.1.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-03-07T20:23:11Z",
+     "created_at": "2024-03-07T19:52:01Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.8",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.7",
+     "name": "Release 4.1.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-29T21:20:04Z",
+     "created_at": "2024-02-29T20:50:09Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.7",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.6",
+     "name": "Release 4.1.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-26T23:25:38Z",
+     "created_at": "2024-02-26T22:55:07Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.6",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.5",
+     "name": "Release 4.1.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-23T22:10:12Z",
+     "created_at": "2024-02-23T21:40:49Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.5",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.4",
+     "name": "Release 4.1.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-16T22:21:14Z",
+     "created_at": "2024-02-16T21:52:06Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.4",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.3",
+     "name": "Release 4.1.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-02T19:29:46Z",
+     "created_at": "2024-02-02T19:12:27Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.3",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.2",
+     "name": "Release 4.1.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-02-02T01:44:00Z",
+     "created_at": "2024-02-02T01:26:34Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.1.0",
+     "name": "Release 4.1.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-01-26T21:47:59Z",
+     "created_at": "2024-01-26T21:35:16Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.1.0",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.10",
+     "name": "Release 4.0.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-01-17T21:07:12Z",
+     "created_at": "2024-01-17T20:50:30Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.10",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.9",
+     "name": "Release 4.0.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2024-01-11T21:26:06Z",
+     "created_at": "2024-01-11T21:10:07Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.9",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.8",
+     "name": "Release 4.0.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-12-23T01:23:24Z",
+     "created_at": "2023-12-23T01:08:10Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.8",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.7",
+     "name": "Release 4.0.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-12-19T21:30:54Z",
+     "created_at": "2023-12-19T21:16:58Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.7",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.6",
+     "name": "Release 4.0.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-12-19T03:07:09Z",
+     "created_at": "2023-12-19T01:51:44Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.6",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.5",
+     "name": "Release 4.0.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-11-23T01:24:40Z",
+     "created_at": "2023-11-23T00:55:48Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.5",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.4",
+     "name": "Release 4.0.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-11-11T00:33:50Z",
+     "created_at": "2023-11-11T00:19:01Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.4",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.3",
+     "name": "Release 4.0.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-11-07T22:07:53Z",
+     "created_at": "2023-11-07T21:49:13Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.3",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.2",
+     "name": "Release 4.0.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-10-31T04:46:19Z",
+     "created_at": "2023-10-31T04:28:49Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.1",
+     "name": "Release 4.0.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-10-25T03:04:11Z",
+     "created_at": "2023-10-25T02:42:37Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.1",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.0",
+     "name": "Release 4.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-10-13T02:20:57Z",
+     "created_at": "2023-10-13T01:53:01Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.0",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.0.rc2",
+     "name": "Release 4.0.0.rc2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-10-13T01:28:20Z",
+     "created_at": "2023-10-13T01:05:13Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.0.rc2",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.0.rc1",
+     "name": "Release 4.0.0.rc1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-10-01T00:33:36Z",
+     "created_at": "2023-10-01T00:11:03Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.0.rc1",
+     "refs": []
+    },
+    {
+     "tag_name": "4.0.0.rc0",
+     "name": "Release 4.0.0.rc0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2023-09-20T02:20:47Z",
+     "created_at": "2023-09-20T01:54:22Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/4.0.0.rc0",
+     "refs": [
+      2010
+     ]
+    },
+    {
+     "tag_name": "3.23.5",
+     "name": "Release 3.23.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-08-24T20:09:04Z",
+     "created_at": "2023-08-24T19:47:33Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.23.5",
+     "refs": []
+    },
+    {
+     "tag_name": "3.23.3",
+     "name": "Release 3.23.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-08-17T18:55:48Z",
+     "created_at": "2023-08-17T18:37:50Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.23.3",
+     "refs": []
+    },
+    {
+     "tag_name": "3.23.2",
+     "name": "Release 3.23.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-08-16T21:35:04Z",
+     "created_at": "2023-08-16T21:15:29Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.23.2",
+     "refs": []
+    },
+    {
+     "tag_name": "3.23.1",
+     "name": "Release 3.23.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-08-07T01:11:23Z",
+     "created_at": "2023-08-07T00:42:23Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.23.1",
+     "refs": []
+    },
+    {
+     "tag_name": "3.23.0",
+     "name": "Release 3.23.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-08-01T21:58:08Z",
+     "created_at": "2023-08-01T21:40:45Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.23.0",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.5",
+     "name": "Release 3.22.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-07-19T17:54:03Z",
+     "created_at": "2023-07-19T17:37:48Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.5",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.4",
+     "name": "Release 3.22.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-07-13T18:58:23Z",
+     "created_at": "2023-07-13T18:31:22Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.4",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.3",
+     "name": "Release 3.22.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-06-30T17:49:06Z",
+     "created_at": "2023-06-30T17:29:07Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.3",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.2",
+     "name": "Release 3.22.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-06-29T02:04:28Z",
+     "created_at": "2023-06-29T01:35:04Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.2",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.1",
+     "name": "Release 3.22.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-06-15T16:39:59Z",
+     "created_at": "2023-06-15T16:02:04Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.1",
+     "refs": []
+    },
+    {
+     "tag_name": "3.22.0",
+     "name": "Release 3.22.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-06-06T02:37:55Z",
+     "created_at": "2023-06-06T02:15:30Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.22.0",
+     "refs": []
+    },
+    {
+     "tag_name": "3.21.7",
+     "name": "Release 3.21.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-05-19T18:16:42Z",
+     "created_at": "2023-05-19T17:59:54Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.21.7",
+     "refs": []
+    },
+    {
+     "tag_name": "3.21.6",
+     "name": "Release 3.21.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-05-08T00:36:34Z",
+     "created_at": "2023-05-08T00:16:00Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.21.6",
+     "refs": []
+    },
+    {
+     "tag_name": "3.21.5",
+     "name": "Release 3.21.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-04-11T18:21:42Z",
+     "created_at": "2023-04-11T17:47:57Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.21.5",
+     "refs": []
+    },
+    {
+     "tag_name": "3.21.4",
+     "name": "Release 3.21.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2023-04-04T19:36:01Z",
+     "created_at": "2023-04-04T18:56:39Z",
+     "html_url": "https://github.com/mikedh/trimesh/releases/tag/3.21.4",
+     "refs": []
+    }
+   ]
+  },
+  "https://api.github.com/repos/mikedh/trimesh/compare/4.10.1...ef164d5f72ccdb4f558d5d5f606dbae376c9fa56": {
+   "status": 200,
+   "json": {
+    "status": "behind",
+    "ahead_by": 0,
+    "behind_by": 7
+   }
+  },
+  "https://registry.npmjs.org/trimesh/latest": {
+   "status": 200,
+   "json": {
+    "name": "trimesh",
+    "version": "0.0.8",
+    "deprecated": "use simplicial-complex"
+   }
+  },
+  "https://pypi.org/pypi/trimesh/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "trimesh",
+     "version": "5.2.2",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": null,
+     "project_url": "https://pypi.org/project/trimesh/",
+     "project_urls": {
+      "documentation": "https://trimesh.org",
+      "homepage": "https://github.com/mikedh/trimesh"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2026-11-22T02:23:09.474295Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-11-22T02:23:11.480023Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  },
+  "https://pypi.org/pypi/trimesh/4.10.1/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "trimesh",
+     "version": "4.10.1",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": null,
+     "project_url": "https://pypi.org/project/trimesh/",
+     "project_urls": {
+      "documentation": "https://trimesh.org",
+      "homepage": "https://github.com/mikedh/trimesh"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2025-12-07T00:39:04.086819Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2025-12-07T00:39:05.838608Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  }
+ }
+}

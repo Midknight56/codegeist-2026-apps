@@ -1,0 +1,33 @@
+{
+ "readAt": "2026-12-08T23:29Z",
+ "site": "development site of the app",
+ "key": "OFDS-4",
+ "created": "2026-12-08T18:27:17.744-0500",
+ "summary": "Export schema ignores field aliases",
+ "status": "Backlog",
+ "assignee": "(a person; name removed)",
+ "flaggedNow": null,
+ "upstreamFix": "On the registry",
+ "descriptionHtml": "<p>Our export breaks because the schema ignores our field aliases. Blocked by <a href=\"https://github.com/pydantic/pydantic/issues/13993\" class=\"external-link\">https://github.com/pydantic/pydantic/issues/13993</a>. Workaround in place until the fix ships.</p>",
+ "comment": {
+  "author": "out-for-delivery",
+  "created": "2026-12-08T18:27:23.784-0500",
+  "bodyHtml": "<p><a href=\"#\" class=\"user-hover\">@assignee (name removed)</a> The fix this work item waits for can be installed now.</p>\n\n<p>Reported 14 Oct 2026. Fixed 14 Oct 2026 (pull request 13997). Released v2.14.2 on 29 Oct 2026. On the registry as 2.14.2 since 29 Oct 2026, 4:37 PM UTC.</p>\n\n<p>Install: pip install pydantic==2.14.2</p>\n\n<p>From: <a href=\"https://github.com/pydantic/pydantic/issues/13993\" class=\"external-link\">https://github.com/pydantic/pydantic/issues/13993</a></p>\n\n<p>Out for Delivery read this on 8 Dec 2026.</p>"
+ },
+ "history": [
+  {
+   "at": "2026-12-08T18:27:22.951-0500",
+   "by": "out-for-delivery",
+   "field": "Upstream fix",
+   "from": "",
+   "to": "On the registry"
+  },
+  {
+   "at": "2026-12-08T18:27:24.368-0500",
+   "by": "out-for-delivery",
+   "field": "Flagged",
+   "from": "Impediment",
+   "to": ""
+  }
+ ]
+}

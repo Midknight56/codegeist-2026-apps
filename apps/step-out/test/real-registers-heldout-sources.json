@@ -1,0 +1,378 @@
+[
+ {
+  "register": "https://thechristieft.mydeclarations.co.uk/declarations",
+  "body": "The Christie NHS Foundation Trust",
+  "paymentsPage": "https://ckan.publishing.service.gov.uk/dataset/spend-over-25000-in-the-christie-nhs-foundation-trust",
+  "files": [
+   {
+    "url": "https://www.christie.nhs.uk/media/ahhpjlom/period-232412.csv",
+    "bytes": 27099,
+    "sha256": "59772628868a91261ef62a30972a775f1594334b582ff4469b808f52010b20ea",
+    "paymentRows": 187
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/y2nhbkqt/period-242501.csv",
+    "bytes": 22703,
+    "sha256": "2cf87949543f30462efdaf757707d4512d610a271249610dfc08652b7e910b5c",
+    "paymentRows": 153
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/rmziapwq/period-242502.csv",
+    "bytes": 17421,
+    "sha256": "1fff64cd384d926c7af22d2b437744cf810911bf8540d55f3ae5c35112d9fad9",
+    "paymentRows": 117
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/k1sp4kor/period-242503.csv",
+    "bytes": 11628,
+    "sha256": "2ce62bfd5f3c1c0d970752c2a9363bb1121aff5b3e6dbe9fdc2e4056d599a122",
+    "paymentRows": 81
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/y3mdhpfo/period-242504.csv",
+    "bytes": 14677,
+    "sha256": "efa243d674469a50b414149913d9ca1d710d290867b7c438da3b89f01c96ea66",
+    "paymentRows": 98
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/xvudo5vi/period-242505.csv",
+    "bytes": 21844,
+    "sha256": "298aece9cab815930e6c68b0b98b9b72af7b3c1012efe7f77072c76ca518ae77",
+    "paymentRows": 144
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/iy0bqrv2/period-242506.csv",
+    "bytes": 15262,
+    "sha256": "b816fc561de79816434cbbb5da8c1044298ff0872fe1bcd3c677ccb401d76b3a",
+    "paymentRows": 101
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/sunakwoj/period-242507.csv",
+    "bytes": 19010,
+    "sha256": "4beeb73a84efb49e2f6cc5af3d18cfd6f46a657ff6999858dbf4a8d6d0d81c0f",
+    "paymentRows": 127
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/rbgjrgjl/period-242508.csv",
+    "bytes": 16771,
+    "sha256": "080ad38858ca6924ba0ec857b49c14e51aea21f26cb52273d3a4b16f11534376",
+    "paymentRows": 112
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/53ohbs5l/period-242509.csv",
+    "bytes": 13013,
+    "sha256": "424beea8cc0b2631ccb2a4beec1799bec6abe6021c4e8b01ba044f7b2ffcd15a",
+    "paymentRows": 90
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/c4wpl0x0/period-242510.csv",
+    "bytes": 17032,
+    "sha256": "94bbfca18ac4b636679553951ba3289d1f60245807d88346e2e17031cd2f8e38",
+    "paymentRows": 112
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/i0rfef3g/period-242511.csv",
+    "bytes": 19652,
+    "sha256": "f63cf04131ac3f9ab2931c75950736a8bd7c60c7121e7493f71f4d644114f44d",
+    "paymentRows": 128
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/xv0nvbl0/period-242512.csv",
+    "bytes": 23015,
+    "sha256": "cfca58b7053dd928b71599e11b9f2eed44c188de425ab89087344296dfc0a02d",
+    "paymentRows": 148
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/5kihrgr4/period-252601.csv",
+    "bytes": 24741,
+    "sha256": "f55f565346fa374737fb860f69cd12371a47018599afe02c03a556c2692d6a9a",
+    "paymentRows": 162
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/x3hdvght/252602.csv",
+    "bytes": 20583,
+    "sha256": "28cd53f7119c0db717b1e9fdb2e7166ee61076509764300f39105eee9eb9dd5b",
+    "paymentRows": 136
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/qyrcjwp4/252603.csv",
+    "bytes": 18680,
+    "sha256": "d73f8b4bb5126bf1ff2ee1fdb472d9f2744502b204a73619c8ff20ff415a63df",
+    "paymentRows": 119
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/zllh20e1/252604.csv",
+    "bytes": 16369,
+    "sha256": "de0a70155b4267555ed04834d8bbf8f1d09358b30bbcf9aebc9d3f9528ce9572",
+    "paymentRows": 107
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/n2kcg5ge/252605.csv",
+    "bytes": 18340,
+    "sha256": "7a47db07bfecb79a2c1947a55abf202281b9b32cae4995d4f572f9271be6a4bf",
+    "paymentRows": 116
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/n3ugv4te/252606.csv",
+    "bytes": 19830,
+    "sha256": "c44b1fbfd4f8b2b8525077779be96e03601b9dfe9e01bd9c672171ea34435dd2",
+    "paymentRows": 125
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/r2pdfi5o/252607.csv",
+    "bytes": 19726,
+    "sha256": "6e17871f104559252dbe0ca1cce5e7ad44022ead663c733c683b9182b78b0ed9",
+    "paymentRows": 128
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/ep1etttp/252608.csv",
+    "bytes": 17337,
+    "sha256": "9d3a696a7220b5ce4f17afe7aa33f9b360c8b72fa5db4d4d56f26aee85999730",
+    "paymentRows": 106
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/2eqpkbqo/252609.csv",
+    "bytes": 21640,
+    "sha256": "e6491d70f521bc66b9a634e00751f3e23b75f612f8ea6c70d316c41b790992a4",
+    "paymentRows": 139
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/nu2ailgd/252610.csv",
+    "bytes": 16846,
+    "sha256": "21fcd691cfbfa81924eb93b75dcf0fb2f53fdbd6e5ab36f407733a1926747d73",
+    "paymentRows": 106
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/eadlrw4m/252611.csv",
+    "bytes": 21607,
+    "sha256": "c557b54b12d0e9a0aa3c8cd68cc6d90748957f4108ddd78f3b180fe3730bef51",
+    "paymentRows": 139
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/5zvkeejx/252612.csv",
+    "bytes": 25576,
+    "sha256": "648b92700cfd036b66db5b06dbe6018fe43dd782769c1e583740c9501f812821",
+    "paymentRows": 162
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/ohce0eib/262701.csv",
+    "bytes": 25059,
+    "sha256": "21dfce59a9cf6eb431705a9ad3eaa85446e89458e86665eab92580b128261061",
+    "paymentRows": 161
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/1pepyftt/262702.csv",
+    "bytes": 18921,
+    "sha256": "2df4ee68ec5ce9e3b3a4daef715d3d2d58d5839078fd85b12c3d870efd483871",
+    "paymentRows": 120
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/pxybiqzw/262703.csv",
+    "bytes": 15547,
+    "sha256": "3637a48e4d985f6efb181962b885d7e536d888946dfc195cd14a0f7838277943",
+    "paymentRows": 100
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/4n5be1hv/262704.csv",
+    "bytes": 22165,
+    "sha256": "c9ce22a27fc44726f96aa7139931cd9e5ca6e27ece9493681896d71c29bf218c",
+    "paymentRows": 145
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/blphkmwt/262706.csv",
+    "bytes": 21008,
+    "sha256": "3ed0a4983ec8e79ba9885b12680dc7acdc4fcfe713c80930138c56974e7a1b7f",
+    "paymentRows": 138
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/0rrfc1ft/262707.csv",
+    "bytes": 34502,
+    "sha256": "1bea508c8e53419e65af08a45f23875b056307ede5438aefbc3ef913ab9abc2d",
+    "paymentRows": 126
+   },
+   {
+    "url": "https://www.christie.nhs.uk/media/k24fgnok/262708.csv",
+    "bytes": 42166,
+    "sha256": "7f6077f8ee5bdc90b37f9149723713408ba64e56a0e4bc2672458bd592136e7c",
+    "paymentRows": 157
+   }
+  ],
+  "distinctSupplierNames": 280
+ },
+ {
+  "register": "https://chelwest.mydeclarations.co.uk/declarations",
+  "body": "Chelsea and Westminster Hospital",
+  "paymentsPage": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure",
+  "files": [
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jan-2021.csv",
+    "bytes": 15813,
+    "sha256": "616c315e94b3da268642048ea0f652de2a356bb1086099eeab01f4e6fd0181c9",
+    "paymentRows": 97
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Feb-2021.csv",
+    "bytes": 20701,
+    "sha256": "f756f293ee948f7a53e61fe19d5d3e2fe6104aba6c5d775416c50db3dbfe55f1",
+    "paymentRows": 127
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Mar-2021.csv",
+    "bytes": 29935,
+    "sha256": "7e0c620dee130f898b99cf3861f5b7c59075b4cccb3a8cade138718069adce3f",
+    "paymentRows": 0
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Apr-2021.csv",
+    "bytes": 14711,
+    "sha256": "3174a4a043c150c970da8ddbfdfa1dd161e1584f487b65f883ae2902178d53a0",
+    "paymentRows": 89
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-May-2021.csv",
+    "bytes": 13682,
+    "sha256": "da5f5434adbab1302d1cc39f706aa437cbac218b5bfe4679b06945c46a4bcbf5",
+    "paymentRows": 86
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jun-2021.csv",
+    "bytes": 18078,
+    "sha256": "3c6542747ba43cf38be86f54023f1d2fc74b4cb3a0c2fe21f34e21c73ff8a1bd",
+    "paymentRows": 113
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jul-2021.csv",
+    "bytes": 18694,
+    "sha256": "c58c2e83fcabaac6190318f22a6c34acf1c548e2a6251eea44dbc75305f4e47b",
+    "paymentRows": 113
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Aug-2021.csv",
+    "bytes": 20082,
+    "sha256": "d8af303d4127006d6176758100d70bf4e181ed44b4b9768483390fe42c69d5f3",
+    "paymentRows": 119
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Sep-2021.csv",
+    "bytes": 19060,
+    "sha256": "85b71be323775bdd0e66ad302d645277f1d31ed18bb74b82e80e41889fde68e1",
+    "paymentRows": 120
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Oct-2021.csv",
+    "bytes": 17340,
+    "sha256": "eeba76faa07143bda7d387ce546dcbca46e97122a3ebf271bd7823f0005ccbb7",
+    "paymentRows": 106
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Nov-2021.csv",
+    "bytes": 18435,
+    "sha256": "2274aa5d5ed35fcba8ef4a4327f286f225233eed0723de54dda46f2ce62136e8",
+    "paymentRows": 112
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Dec-2021.csv",
+    "bytes": 19470,
+    "sha256": "ea95b3ea26fcc06654fb83c05489d0f14184dff847897c75b25768e5e2b8c2ad",
+    "paymentRows": 122
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jan-2022.csv",
+    "bytes": 14856,
+    "sha256": "91a95b76a47bfde3a3aebf8b44f156fcb5ef794cf627defd325929e373e42523",
+    "paymentRows": 92
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Feb-2022.csv",
+    "bytes": 20377,
+    "sha256": "99936bd1879c706b53f1d27f6de07436ca7ec3636adc03d0ddcb6510be6ff130",
+    "paymentRows": 126
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Mar-2022.csv",
+    "bytes": 28244,
+    "sha256": "d97c121867487e0ad298e2a02daafa88885bce5f80834179192fc47ad9f78197",
+    "paymentRows": 172
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Apr-2022.csv",
+    "bytes": 18273,
+    "sha256": "d2a09894c1d628ead6d3f76bc30fa7464c544f6aa6ddef96336344da70bf7d01",
+    "paymentRows": 112
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-May-2022.csv",
+    "bytes": 20950,
+    "sha256": "db618d88e6e2fe2a810e4ccd35e96e5a81d741bfddd607588bb3571ec541624d",
+    "paymentRows": 127
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jun-2022.csv",
+    "bytes": 15241,
+    "sha256": "06cf5de8a37d59d10420ad4c04937cb70aeb08c982f40e5bbe2a5f26d516ed65",
+    "paymentRows": 93
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jul-2022.csv",
+    "bytes": 18710,
+    "sha256": "dec216b9c139b88fe0b870c934988b995af9cb76348cfbb62ab2209d2e383ace",
+    "paymentRows": 113
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Aug-2022.csv",
+    "bytes": 9863,
+    "sha256": "458aaaf208c70e26309fc49ab1737316a2c9ff4fe05edfc96d71b310bea51d53",
+    "paymentRows": 57
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Sep-2022.csv",
+    "bytes": 19442,
+    "sha256": "f7944618e9f874096ee3cad71a508658e911b78b78e69febc6c7ed9fe97d40ab",
+    "paymentRows": 124
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Oct-2022.csv",
+    "bytes": 26151,
+    "sha256": "9dfa5253886f5f5587cafcad5295d733e5bf21bb82a5bd779529f1dc1d233dad",
+    "paymentRows": 156
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Nov-2022.csv",
+    "bytes": 23584,
+    "sha256": "cc4a34b9332892644680b3c63031b2730ac8ba7e5148574afb9007cd8fb4e3c2",
+    "paymentRows": 145
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Dec-2022.csv",
+    "bytes": 32790,
+    "sha256": "86ae90932797d541b68140090bd62c0c5206e1c0ab6a51631fa5aed912231834",
+    "paymentRows": 198
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Jan-2023.csv",
+    "bytes": 31167,
+    "sha256": "2ef352fdd04baa986d0800a125d8490928031050d506d36aafc338f16c43af38",
+    "paymentRows": 174
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Feb-2023.csv",
+    "bytes": 27590,
+    "sha256": "0808d1e81b20dea80b0666eb52defffcc9292709394ab7a847c07b30f94d242b",
+    "paymentRows": 164
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Mar-2023.csv",
+    "bytes": 46002,
+    "sha256": "84722dc9d16f7ad751e94a55148a876393eaeef77eb61bec8f4b4a321b920310",
+    "paymentRows": 271
+   },
+   {
+    "url": "https://www.chelwest.nhs.uk/about-us/organisation/our-way-of-working/foi/expenditure/Expenditure-Apr-2023.csv",
+    "bytes": 27527,
+    "sha256": "948313f6f7f592114fedf75b350f164688f7d061c32f1dcf63b66eefd27f7d89",
+    "paymentRows": 166
+   }
+  ],
+  "distinctSupplierNames": 325
+ }
+]

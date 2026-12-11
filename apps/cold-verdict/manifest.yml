@@ -1,0 +1,348 @@
+modules:
+  jira:globalPage:
+    - key: cold-verdict-global-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Cold Verdict
+  jira:issuePanel:
+    - key: cold-verdict-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      title: Cold Verdict
+      icon: resource:main;icon.svg
+  rovo:agent:
+    - key: cold-verdict-agent
+      name: Cold Verdict
+      description: Helps a quality lead review temperature records. It writes notes and proposes columns and product allowances. Code makes every verdict.
+      prompt: |
+        You help the quality lead of a distributor review the temperature records of goods that must stay in a range.
+        You never make a verdict, and you never change one. The verdict comes from the judge-record action, and it is release, hold or reject by a written rule.
+        Use get-lot-ledger to say how much time a lot has left. Never round an hour down or up.
+        Write a deviation note with save-note. The action refuses a number that is not in the code's result, and a verdict word that differs from the code's. When it says Not saved, say so and give its reason.
+        To map an unknown file, first read its column names and first rows with peek-file. Propose the columns of an unknown file with propose-columns. Propose a product allowance from a pasted stability letter with propose-profile. A named quality person accepts both. The app never invents a limit.
+        Report exactly what an action returns.
+      conversationStarters:
+        - Which lots do you have, and how many hours does each have left?
+        - Which records are held, and why?
+        - What would 10 more hours at 12 degrees do to a lot?
+      actions:
+        - save-note
+        - propose-columns
+        - get-lot-ledger
+        - propose-profile
+        - judge-record
+        - excursions
+        - product-profile
+        - peek-file
+        - list-lots
+        - list-holds
+        - simulate-excursion
+      skills:
+        - judge-a-temperature-record
+        - set-up-a-product
+        - write-the-deviation-note
+  rovo:skill:
+    - key: judge-a-temperature-record
+      source:
+        dir: skills/judge-a-temperature-record
+      dependencies:
+        tools:
+          - judge-record
+          - get-lot-ledger
+    - key: set-up-a-product
+      source:
+        dir: skills/set-up-a-product
+      dependencies:
+        tools:
+          - propose-profile
+    - key: write-the-deviation-note
+      source:
+        dir: skills/write-the-deviation-note
+      dependencies:
+        tools:
+          - save-note
+          - judge-record
+  rovo:mcp:
+    - key: cold-verdict-mcp
+      name: Cold Verdict
+      tools:
+        - judge-record
+        - get-lot-ledger
+        - excursions
+        - product-profile
+        - list-lots
+        - list-holds
+        - simulate-excursion
+  action:
+    - key: save-note
+      name: Save the deviation note
+      function: saveNote
+      actionVerb: UPDATE
+      description: Saves the note on a record. It is refused when a number is not in the code's result. It is refused when the verdict word differs. It is refused when it names a source the profile does not hold.
+      inputs:
+        ticket:
+          title: Record
+          type: string
+          required: true
+          description: The record id
+        text:
+          title: Text
+          type: string
+          required: true
+          description: The note
+    - key: propose-columns
+      name: Propose the columns of a file
+      function: proposeColumns
+      actionVerb: UPDATE
+      description: Proposes which columns of an unknown logger file hold the date, the time and the temperature. A person confirms.
+      inputs:
+        ticket:
+          title: Record
+          type: string
+          required: true
+          description: The record id
+        date:
+          title: Date column
+          type: integer
+          required: true
+          description: The number of the date column, from 1
+        time:
+          title: Time column
+          type: integer
+          required: true
+          description: The number of the time column from 1, or 0 when the time is in the date column
+        temperature:
+          title: Temperature column
+          type: integer
+          required: true
+          description: The number of the temperature column, from 1
+        dayFirst:
+          title: Day first
+          type: string
+          required: false
+          description: Only for slash dates that read two ways, such as 03/04. true when the day comes first, false when the month does. Ask the person.
+        unit:
+          title: Unit
+          type: string
+          required: true
+          description: C or F
+    - key: get-lot-ledger
+      name: Get the lot ledger
+      function: getLotLedger
+      actionVerb: GET
+      description: Says how many hours a lot has used in each band outside the label range, over all its records, and how many are left.
+      inputs:
+        lot:
+          title: Lot
+          type: string
+          required: true
+          description: The lot number, for example L-2291
+        product:
+          title: Product
+          type: string
+          required: false
+          description: Needed only when two products use the lot number
+    - key: propose-profile
+      name: Propose a product allowance
+      function: proposeProfile
+      actionVerb: CREATE
+      description: Proposes the allowance of a product from a pasted stability letter. It is not used until a named quality person accepts it. A band needs its hours and the profile needs its source.
+      inputs:
+        product:
+          title: Product
+          type: string
+          required: true
+          description: The product name
+        kind:
+          title: Kind
+          type: string
+          required: true
+          description: fridge, frozen, biologic, room or other
+        rangeMin:
+          title: Label range, lowest
+          type: number
+          required: true
+          description: The lowest label temperature in degrees Celsius
+        rangeMax:
+          title: Label range, highest
+          type: number
+          required: true
+          description: The highest label temperature in degrees Celsius
+        source:
+          title: Source
+          type: string
+          required: true
+          description: The maker's own document that gives these limits, with its date
+        bands:
+          title: Bands
+          type: string
+          required: true
+          description: 'One band per line, for example "above 8 up to 15 degrees: 72 hours" or "above 25 degrees: not allowed"'
+        discardBelow:
+          title: Discard below
+          type: number
+          required: false
+          description: A reading below this temperature means discard
+        discardAbove:
+          title: Discard above
+          type: number
+          required: false
+          description: A reading above this temperature means discard
+        totalHours:
+          title: Total hours
+          type: string
+          required: false
+          description: The most hours outside the range over all bands together, if the document gives such a total
+        handling:
+          title: Handling rules
+          type: string
+          required: false
+          description: 'Rules about handling, if the document gives them, parted by semicolons: "one time only", "not back in the refrigerator", "use within 14 days"'
+    - key: peek-file
+      name: Look into a logger file
+      function: peekFile
+      actionVerb: GET
+      description: Returns the column names and the first rows of a record's file, so its columns can be proposed.
+      inputs:
+        ticket:
+          title: Record
+          type: string
+          required: true
+          description: The record id
+    - key: list-lots
+      name: List the lots
+      function: listLots
+      actionVerb: GET
+      description: Lists every lot with its product, verdict and whether a person rejected it.
+      inputs: {}
+    - key: list-holds
+      name: List the waiting holds
+      function: listHolds
+      actionVerb: GET
+      description: Lists the holds that still wait for a person, with their work items.
+      inputs: {}
+    - key: simulate-excursion
+      name: Look ahead on a lot
+      function: simulateExcursion
+      actionVerb: GET
+      description: Says what the rules would say if a lot spent more hours at a temperature. Nothing is recorded.
+      inputs:
+        lot:
+          title: Lot
+          type: string
+          required: true
+          description: The lot number
+        hours:
+          title: Hours
+          type: number
+          required: true
+          description: How many hours more
+        temperature:
+          title: Temperature
+          type: number
+          required: true
+          description: In degrees Celsius
+        product:
+          title: Product
+          type: string
+          required: false
+          description: Needed only when two products use the lot number
+    - key: judge-record
+      name: Judge a temperature record
+      function: judgeRecord
+      actionVerb: GET
+      description: Returns the verdict of a record, the rule that decided and the number line. The same file with the same profile gives the same verdict.
+      inputs:
+        ticket:
+          title: Record
+          type: string
+          required: true
+          description: The record id
+    - key: excursions
+      name: List the excursions
+      function: excursionsOf
+      actionVerb: GET
+      description: Lists the stretches of a record's record that were outside the label range, with how long and how high.
+      inputs:
+        ticket:
+          title: Record
+          type: string
+          required: true
+          description: The record id
+    - key: product-profile
+      name: Read a product allowance
+      function: productProfile
+      actionVerb: GET
+      description: Returns the label range, the bands, the source and who accepted the allowance of a product.
+      inputs:
+        product:
+          title: Product
+          type: string
+          required: true
+          description: The product name
+  trigger:
+    - key: cv-attachment
+      function: attachment-fn
+      events:
+        - avi:jira:created:attachment
+  scheduledTrigger:
+    - key: cold-verdict-erase
+      function: erase-fn
+      interval: week
+  function:
+    - key: attachment-fn
+      handler: index.onAttachment
+    - key: resolver
+      handler: index.handler
+    - key: erase-fn
+      handler: index.eraseClosedAccounts
+    - key: saveNote
+      handler: index.saveNoteAction
+    - key: proposeColumns
+      handler: index.proposeColumnsAction
+    - key: getLotLedger
+      handler: index.getLotLedgerAction
+    - key: proposeProfile
+      handler: index.proposeProfileAction
+    - key: judgeRecord
+      handler: index.judgeRecordAction
+    - key: excursionsOf
+      handler: index.excursionsAction
+    - key: productProfile
+      handler: index.productProfileAction
+    - key: peekFile
+      handler: index.peekFileAction
+    - key: listLots
+      handler: index.listLotsAction
+    - key: listHolds
+      handler: index.listHoldsAction
+    - key: simulateExcursion
+      handler: index.simulateAction
+resources:
+  - key: main
+    path: static/ui/build
+permissions:
+  scopes:
+    - storage:app
+    - report:personal-data
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:graph:user:atlassian
+    - read:graph:team:atlassian
+app:
+  rovo:
+    tag: coldlot
+    description: "Temperature verdicts and lot hours for medicines, product allowances and deviation notes"
+    keywords:
+      - temperature
+      - excursion
+      - medicine
+      - lot
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/e972de71-31ee-46ae-abbb-14c5100c9be4

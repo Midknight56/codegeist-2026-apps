@@ -1,0 +1,34 @@
+{
+ "commit": "af72251ec08c2a1b8a99b0048e34bef12d0b9bfd",
+ "authorsByEmail": 486,
+ "botsLeftOut": 1,
+ "creditsEntries": 497,
+ "atLeast1Day": {
+  "people": 485,
+  "credited": 246,
+  "missing": 239
+ },
+ "atLeast30Days": {
+  "people": 122,
+  "credited": 103,
+  "missing": 19
+ },
+ "atLeast100Days": {
+  "people": 71,
+  "credited": 63,
+  "missing": 8
+ },
+ "missingWithAKnownNameWord": 58,
+ "daysOfMissingTop10": [
+  438,
+  269,
+  245,
+  234,
+  200,
+  183,
+  167,
+  134,
+  99,
+  76
+ ]
+}

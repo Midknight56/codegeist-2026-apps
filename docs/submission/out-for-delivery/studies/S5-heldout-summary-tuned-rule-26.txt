@@ -1,0 +1,60 @@
+Copy of docs/reports/out-for-delivery/studies/S5-heldout-summary-tuned-rule-26.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T11:02:27.055Z",
+ "windowDays": 30,
+ "source": "S2-cases.json (merged 2026-05-01..2026-09-30)",
+ "fixes": 280,
+ "judged": 280,
+ "skipped": {},
+ "everyFix": {
+  "count": 280,
+  "outIn30": 173,
+  "share": "62%"
+ },
+ "wait": {
+  "count": 190,
+  "outIn30": 125,
+  "share": "66%",
+  "dueVsActualMedianDaysOff": 7.9
+ },
+ "notSure": {
+  "count": 90,
+  "outIn30": 48,
+  "share": "53%"
+ },
+ "notSureTooFewReleases": {
+  "count": 13,
+  "outIn30": 1,
+  "share": "8%"
+ },
+ "notSureLate": {
+  "count": 77,
+  "outIn30": 47,
+  "share": "61%"
+ },
+ "waitUnderOtherLimits": {
+  "2": {
+   "count": 190,
+   "outIn30": 125,
+   "share": "66%"
+  },
+  "3": {
+   "count": 218,
+   "outIn30": 146,
+   "share": "67%"
+  },
+  "4": {
+   "count": 230,
+   "outIn30": 154,
+   "share": "67%"
+  },
+  "1.5": {
+   "count": 177,
+   "outIn30": 117,
+   "share": "66%"
+  }
+ },
+ "reads": 15,
+ "fromCache": 76
+}

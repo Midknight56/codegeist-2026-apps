@@ -1,0 +1,19 @@
+The note the app writes when a logger file arrives, on a service project and on a software project. Run on the app's
+development site on 10 December 2026 (05:47 and 05:48 UTC), version 6.35.0. ITO is a service project there and MSD a
+software project. Read back through the Jira REST API. Words from the run, not a picture.
+
+Both projects were added under Settings, "Notice new logger files". One small temperature file was then attached to one
+work item in each, through the REST API.
+
+Service project (Jira answers projectTypeKey "service_desk"), work item ITO-9689, file arrival_service_check.csv:
+- one comment by the app "Cold Verdict"
+- jsdPublic false (an internal note: the customer does not see it)
+
+Control, software project (projectTypeKey "software"), work item MSD-75, file arrival_software_check.csv:
+- one comment by the app "Cold Verdict"
+- jsdPublic true (an ordinary comment, as before)
+
+Both read: "Cold Verdict: the logger file <name> arrived and is not judged yet. Open the Cold Verdict box on this work
+item, give the lot number and judge it."
+
+Both files were also listed on Records to a person who can see them. The app's log for those minutes held no error line.

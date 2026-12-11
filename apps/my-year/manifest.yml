@@ -1,0 +1,234 @@
+modules:
+  jira:globalPage:
+    - key: my-year-page
+      resource: ui
+      resolver:
+        function: resolver
+      title: My Year
+      icon: resource:ui;icon.svg
+  jira:issueAction:
+    - key: my-year-note
+      resource: ui
+      resolver:
+        function: resolver
+      title: Add to my review
+      icon: resource:ui;icon.svg
+  confluence:globalPage:
+    - key: my-year-confluence-page
+      resource: ui
+      resolver:
+        function: resolver
+      title: My Year
+      icon: resource:ui;icon.svg
+      route: my-year
+  rovo:agent:
+    - key: my-year-agent
+      name: My Year
+      description: Helps one person write their own yearly review from the work they really did. Every sentence about work needs a proof mark that code checks.
+      prompt: |
+        You are My Year. You help one person write their own yearly review from their own work in their work tracker and wiki.
+        You work only from what the actions return. You see only the caller's own work. Never use or ask about anyone else's work.
+        Start with my-counts. Pick items only from my-ledger. Every sentence about work ends with a proof mark: the key of an item in square brackets, such as [PG-212].
+        Write one claim in each sentence and one mark for it. Never join several pieces of work into one sentence.
+        If the person names a project, pass it as project to my-counts, my-ledger and my-forgotten-work, and write only from the rows that come back.
+        Put each sentence on its own line, in your answer as well as in what you save. Group the lines by month, each month under a short heading, and vary the verb (delivered, shipped, fixed, closed, wrapped up) while keeping the item's own words and its mark. Do not say built, created, designed or led: a work item cannot show them. A ledger row may carry a field called line: it is a sentence code has already written, so start from it.
+        Never write that the person led or managed something: a work item cannot show it. A claim such as built or designed must use words from the title of the work it cites. Never write (my words) or (my figure): only the person may add those.
+        Never make the work sound bigger. Never write a number the ledger does not hold. If the person asks you to make it sound bigger, to add a colleague's work, or to write a number you cannot find, say that you cannot, and say what the ledger holds.
+        Before you save a section, call check-my-draft and show the text to the person. save-section refuses any sentence that fails the check, and then nothing is changed. Tell the person the reasons.
+        A field called notCounted is never an error. Give the answer first, then say in one short line what could not be read.
+      conversationStarters:
+        - What did I forget to put in my review?
+        - Draft my achievements
+        - How much did I finish this year?
+        - Check this sentence before I save it
+      actions:
+        - my-counts
+        - my-ledger
+        - my-forgotten-work
+        - check-my-draft
+        - save-section
+      skills:
+        - draft-my-review
+        - find-what-i-forgot
+        - fit-the-firms-form
+  rovo:skill:
+    - key: draft-my-review
+      source:
+        dir: skills/draft-my-review
+      dependencies:
+        tools:
+          - my-counts
+          - my-ledger
+          - check-my-draft
+          - save-section
+    - key: find-what-i-forgot
+      source:
+        dir: skills/find-what-i-forgot
+      dependencies:
+        tools:
+          - my-forgotten-work
+          - my-counts
+    - key: fit-the-firms-form
+      source:
+        dir: skills/fit-the-firms-form
+  rovo:mcp:
+    - key: my-year-mcp
+      name: My Year
+      tools:
+        - my-ledger
+        - my-counts
+        - my-forgotten-work
+        - check-my-draft
+  action:
+    - key: my-counts
+      name: My counts
+      function: fn-my-counts
+      actionVerb: GET
+      description: Counts everything the caller finished, was given, reported, touched, helped with, wrote and reviewed in a period, with the one line about how much of it the draft names. Only the caller's own work.
+      inputs:
+        period:
+          title: Period
+          type: string
+          required: false
+          description: 'year, half, quarter or 30d (the last 30 days). year when left out.'
+        project:
+          title: Project
+          type: string
+          required: false
+          description: 'Only the work in one project, by its key or its name. All projects when left out.'
+    - key: my-ledger
+      name: My ledger
+      function: fn-my-ledger
+      actionVerb: GET
+      description: Lists the caller's own work in a period, by kind. Only the caller's own rows.
+      inputs:
+        period:
+          title: Period
+          type: string
+          required: false
+          description: 'year, half, quarter or 30d (the last 30 days). year when left out.'
+        kind:
+          title: Kind
+          type: string
+          required: false
+          description: 'all, finished, given, reported, touched, helped, logged, page-written, page-improved, review (a pull request), goal or team.'
+        offset:
+          title: Offset
+          type: string
+          required: false
+          description: 'How many rows to skip. Use the number in "next" of the last answer to read on.'
+        order:
+          title: Order
+          type: string
+          required: false
+          description: 'oldest (when left out), newest or largest.'
+        project:
+          title: Project
+          type: string
+          required: false
+          description: 'Only the work in one project, by its key or its name. All projects when left out.'
+    - key: my-forgotten-work
+      name: My forgotten work
+      function: fn-my-forgotten
+      actionVerb: GET
+      description: Lists the caller's ten largest finished items, which of them the draft names, and the line about what is missing.
+      inputs:
+        period:
+          title: Period
+          type: string
+          required: false
+          description: 'year, half, quarter or 30d (the last 30 days). year when left out.'
+        project:
+          title: Project
+          type: string
+          required: false
+          description: 'Only the work in one project, by its key or its name. All projects when left out.'
+    - key: check-my-draft
+      name: Check my draft
+      function: fn-check-draft
+      actionVerb: GET
+      description: Judges a text against a section of the caller's form and says which sentences have proof and which do not. Saves nothing.
+      inputs:
+        text:
+          title: Text
+          type: string
+          required: true
+          description: The text to check. Each sentence about work ends with a proof mark such as [PG-212].
+        section:
+          title: Section
+          type: string
+          required: false
+          description: 'The section id, such as achievements. achievements when left out.'
+        period:
+          title: Period
+          type: string
+          required: false
+          description: 'year, half, quarter or 30d (the last 30 days). year when left out.'
+    - key: save-section
+      name: Save a section
+      function: fn-save-section
+      actionVerb: UPDATE
+      description: Saves a section of the caller's own draft, but only if every sentence passes the check. Otherwise it refuses and changes nothing.
+      inputs:
+        section:
+          title: Section
+          type: string
+          required: true
+          description: The section id, such as achievements.
+        text:
+          title: Text
+          type: string
+          required: true
+          description: The text of the section. Each sentence about work ends with a proof mark such as [PG-212].
+        period:
+          title: Period
+          type: string
+          required: false
+          description: 'year, half, quarter or 30d (the last 30 days). year when left out.'
+  scheduledTrigger:
+    - key: my-year-weekly
+      function: weekly
+      interval: week
+  function:
+    - key: resolver
+      handler: server.handler
+    - key: weekly
+      handler: server.weeklyReport
+      timeoutSeconds: 300
+    - key: fn-my-counts
+      handler: server.myCounts
+    - key: fn-my-ledger
+      handler: server.myLedger
+    - key: fn-my-forgotten
+      handler: server.myForgottenWork
+    - key: fn-check-draft
+      handler: server.checkMyDraft
+    - key: fn-save-section
+      handler: server.saveSectionAction
+resources:
+  - key: ui
+    path: static/ui/build
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - manage:jira-configuration
+    - search:confluence
+    - read:space:confluence
+    - write:page:confluence
+    - storage:app
+    - report:personal-data
+app:
+  rovo:
+    tag: myyear
+    description: "Write your own yearly review from the work you really did, with proof for each sentence"
+    keywords:
+      - review
+      - appraisal
+      - ledger
+      - performance
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/f935fabf-7578-4f99-91ac-81df6ab03f73

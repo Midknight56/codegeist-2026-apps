@@ -1,0 +1,687 @@
+Copy of docs/reports/out-for-delivery/silent-replay-mp.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T18:39Z",
+ "note": "The 11 public work items that still had no comment after the fix they wait for shipped (silent-chart-rows.json, 9 Dec 2026). For each, one work item was made on the development site in the ordinary project MP, Blocked by the same public link, and the app ran as it does for any team. Each line says what the app did and how many seconds after the work item was made it commented.",
+ "items": [
+  {
+   "public": "MNG-8632",
+   "publicLink": "https://issues.apache.org/jira/browse/MNG-8632",
+   "fix": "https://github.com/eclipse-sisu/sisu-project/issues/174",
+   "fixShipped": "2026-02-07",
+   "publicSilentDays": 304.6,
+   "made": "MP-13",
+   "created": "2026-12-09T13:37:04.149-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:37:11.608-0500",
+   "secondsToComment": 7.5,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 21 Sep 2024Fixed 4 Apr 2025Released releases/1.0.0 on 7 Feb 2026\nRelease: https://github.com/ecli",
+   "record": {
+    "key": "MP-13",
+    "project": "MP",
+    "created": "2026-12-09T13:37:04.149-0500",
+    "summary": "Waiting for eclipse-sisu/sisu-project 174, as in MNG-8632",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item MNG-8632, which names this fix and had no comment 305 days after the fix shipped on 2026-02-07 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/eclipse-sisu/sisu-project/issues/174\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/eclipse-sisu/sisu-project/issues/174</a>. Blocked by <a href=\"https://github.com/eclipse-sisu/sisu-project/issues/174\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/eclipse-sisu/sisu-project/issues/174</a>.</p>",
+    "description": "Live test: a copy of public work item MNG-8632, which names this fix and had no comment 305 days after the fix shipped on 2026-02-07 (read 9 Dec 2026). Blocked by https://github.com/eclipse-sisu/sisu-project/issues/174. Blocked by https://github.com/eclipse-sisu/sisu-project/issues/174.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:37:11.608-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 21 Sep 2024Fixed 4 Apr 2025Released releases/1.0.0 on 7 Feb 2026\nRelease: https://github.com/eclipse-sisu/sisu-project/releases/tag/releases/1.0.0\nFrom: https://github.com/eclipse-sisu/sisu-project/issues/174\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 21 Sep 2024</li>\n\t<li>Fixed 4 Apr 2025</li>\n\t<li>Released releases/1.0.0 on 7 Feb 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/eclipse-sisu/sisu-project/releases/tag/releases/1.0.0\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/eclipse-sisu/sisu-project/releases/tag/releases/1.0.0</a></p>\n\n<p>From: <a href=\"https://github.com/eclipse-sisu/sisu-project/issues/174\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/eclipse-sisu/sisu-project/issues/174</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:37:12.265-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:37:10.855-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:37:05.637-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "OOM-3360",
+   "publicLink": "https://lf-onap.atlassian.net/browse/OOM-3360",
+   "fix": "https://github.com/chartmuseum/helm-push/issues/225",
+   "fixShipped": "2026-02-09",
+   "publicSilentDays": 303.4,
+   "made": "MP-14",
+   "created": "2026-12-09T13:37:14.091-0500",
+   "upstreamFix": "On the registry",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:37:21.385-0500",
+   "secondsToComment": 7.3,
+   "commentStart": "The fix this work item waits for can be installed now.\nReported 18 Nov 2025Fixed 9 Feb 2026 (pull request 233)Released v0.11.0 on 9 Feb 2026On the registry as v",
+   "record": {
+    "key": "MP-14",
+    "project": "MP",
+    "created": "2026-12-09T13:37:14.091-0500",
+    "summary": "Waiting for chartmuseum/helm-push 225, as in OOM-3360",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item OOM-3360, which names this fix and had no comment 303 days after the fix shipped on 2026-02-09 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/chartmuseum/helm-push/issues/225\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/chartmuseum/helm-push/issues/225</a>. Blocked by <a href=\"https://github.com/chartmuseum/helm-push/issues/225\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/chartmuseum/helm-push/issues/225</a>.</p>",
+    "description": "Live test: a copy of public work item OOM-3360, which names this fix and had no comment 303 days after the fix shipped on 2026-02-09 (read 9 Dec 2026). Blocked by https://github.com/chartmuseum/helm-push/issues/225. Blocked by https://github.com/chartmuseum/helm-push/issues/225.",
+    "flaggedNow": null,
+    "upstreamFix": "On the registry",
+    "comments": [
+     {
+      "at": "2026-12-09T13:37:21.385-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for can be installed now.\nReported 18 Nov 2025Fixed 9 Feb 2026 (pull request 233)Released v0.11.0 on 9 Feb 2026On the registry as v0.11.0 since 9 Feb 2026, 1:06 AM UTC\nInstall: go get github.com/chartmuseum/helm-push@v0.11.0\nFrom: https://github.com/chartmuseum/helm-push/issues/225\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 18 Nov 2025</li>\n\t<li>Fixed 9 Feb 2026 (pull request 233)</li>\n\t<li>Released v0.11.0 on 9 Feb 2026</li>\n\t<li>On the registry as v0.11.0 since 9 Feb 2026, 1:06 AM UTC</li>\n</ul>\n\n\n<p>Install: <tt>go get github.com/chartmuseum/helm-push@v0.11.0</tt></p>\n\n<p>From: <a href=\"https://github.com/chartmuseum/helm-push/issues/225\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/chartmuseum/helm-push/issues/225</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:37:22.066-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:37:20.706-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "On the registry"
+     },
+     {
+      "at": "2026-12-09T13:37:15.333-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "JAMES-3979",
+   "publicLink": "https://issues.apache.org/jira/browse/JAMES-3979",
+   "fix": "https://github.com/linagora/tmail-backend/pull/1438",
+   "fixShipped": "2026-02-25",
+   "publicSilentDays": 286.8,
+   "made": "MP-15",
+   "created": "2026-12-09T13:37:24.035-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:37:31.744-0500",
+   "secondsToComment": 7.7,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 3 Jan 2025Fixed 6 Jan 2025 (pull request 1438)Released 1.0.15.2 on 25 Feb 2026\nRelease: https://g",
+   "record": {
+    "key": "MP-15",
+    "project": "MP",
+    "created": "2026-12-09T13:37:24.035-0500",
+    "summary": "Waiting for linagora/tmail-backend 1438, as in JAMES-3979",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item JAMES-3979, which names this fix and had no comment 287 days after the fix shipped on 2026-02-25 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/linagora/tmail-backend/pull/1438\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/linagora/tmail-backend/pull/1438</a>. Blocked by <a href=\"https://github.com/linagora/tmail-backend/pull/1438\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/linagora/tmail-backend/pull/1438</a>.</p>",
+    "description": "Live test: a copy of public work item JAMES-3979, which names this fix and had no comment 287 days after the fix shipped on 2026-02-25 (read 9 Dec 2026). Blocked by https://github.com/linagora/tmail-backend/pull/1438. Blocked by https://github.com/linagora/tmail-backend/pull/1438.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:37:31.744-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 3 Jan 2025Fixed 6 Jan 2025 (pull request 1438)Released 1.0.15.2 on 25 Feb 2026\nRelease: https://github.com/linagora/tmail-backend/releases/tag/1.0.15.2\nFrom: https://github.com/linagora/tmail-backend/pull/1438\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 3 Jan 2025</li>\n\t<li>Fixed 6 Jan 2025 (pull request 1438)</li>\n\t<li>Released 1.0.15.2 on 25 Feb 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/linagora/tmail-backend/releases/tag/1.0.15.2\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/linagora/tmail-backend/releases/tag/1.0.15.2</a></p>\n\n<p>From: <a href=\"https://github.com/linagora/tmail-backend/pull/1438\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/linagora/tmail-backend/pull/1438</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:37:32.316-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:37:31.043-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:37:25.420-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "MDL-88018",
+   "publicLink": "https://moodle.atlassian.net/browse/MDL-88018",
+   "fix": "https://github.com/firebase/php-jwt/issues/561",
+   "fixShipped": "2026-06-11",
+   "publicSilentDays": 180.9,
+   "made": "MP-16",
+   "created": "2026-12-09T13:37:34.099-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:37:41.553-0500",
+   "secondsToComment": 7.5,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 21 Mar 2024Fixed 9 Jun 2026 (pull request 638)Released v7.1.0 on 11 Jun 2026\nRelease: https://git",
+   "record": {
+    "key": "MP-16",
+    "project": "MP",
+    "created": "2026-12-09T13:37:34.099-0500",
+    "summary": "Waiting for firebase/php-jwt 561, as in MDL-88018",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item MDL-88018, which names this fix and had no comment 181 days after the fix shipped on 2026-06-11 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/firebase/php-jwt/issues/561\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/firebase/php-jwt/issues/561</a>. Blocked by <a href=\"https://github.com/firebase/php-jwt/issues/561\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/firebase/php-jwt/issues/561</a>.</p>",
+    "description": "Live test: a copy of public work item MDL-88018, which names this fix and had no comment 181 days after the fix shipped on 2026-06-11 (read 9 Dec 2026). Blocked by https://github.com/firebase/php-jwt/issues/561. Blocked by https://github.com/firebase/php-jwt/issues/561.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:37:41.553-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 21 Mar 2024Fixed 9 Jun 2026 (pull request 638)Released v7.1.0 on 11 Jun 2026\nRelease: https://github.com/googleapis/php-jwt/releases/tag/v7.1.0\nFrom: https://github.com/googleapis/php-jwt/issues/561\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 21 Mar 2024</li>\n\t<li>Fixed 9 Jun 2026 (pull request 638)</li>\n\t<li>Released v7.1.0 on 11 Jun 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/googleapis/php-jwt/releases/tag/v7.1.0\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/googleapis/php-jwt/releases/tag/v7.1.0</a></p>\n\n<p>From: <a href=\"https://github.com/googleapis/php-jwt/issues/561\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/googleapis/php-jwt/issues/561</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:37:42.177-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:37:40.887-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:37:35.432-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "MDEV-41376",
+   "publicLink": "https://jira.mariadb.org/browse/MDEV-41376",
+   "fix": "https://github.com/mroonga/mroonga/pull/1262",
+   "fixShipped": "2026-10-23",
+   "publicSilentDays": 46.9,
+   "made": "MP-17",
+   "created": "2026-12-09T13:37:44.238-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:37:52.685-0500",
+   "secondsToComment": 8.4,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 4 Oct 2026Fixed 4 Oct 2026 (pull request 1262)Released v16.15 on 23 Oct 2026\nRelease: https://git",
+   "record": {
+    "key": "MP-17",
+    "project": "MP",
+    "created": "2026-12-09T13:37:44.238-0500",
+    "summary": "Waiting for mroonga/mroonga 1262, as in MDEV-41376",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item MDEV-41376, which names this fix and had no comment 47 days after the fix shipped on 2026-10-23 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/mroonga/mroonga/pull/1262\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/mroonga/mroonga/pull/1262</a>. Blocked by <a href=\"https://github.com/mroonga/mroonga/pull/1262\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/mroonga/mroonga/pull/1262</a>.</p>",
+    "description": "Live test: a copy of public work item MDEV-41376, which names this fix and had no comment 47 days after the fix shipped on 2026-10-23 (read 9 Dec 2026). Blocked by https://github.com/mroonga/mroonga/pull/1262. Blocked by https://github.com/mroonga/mroonga/pull/1262.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:37:52.685-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 4 Oct 2026Fixed 4 Oct 2026 (pull request 1262)Released v16.15 on 23 Oct 2026\nRelease: https://github.com/mroonga/mroonga/releases/tag/v16.15\nFrom: https://github.com/mroonga/mroonga/pull/1262\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 4 Oct 2026</li>\n\t<li>Fixed 4 Oct 2026 (pull request 1262)</li>\n\t<li>Released v16.15 on 23 Oct 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/mroonga/mroonga/releases/tag/v16.15\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/mroonga/mroonga/releases/tag/v16.15</a></p>\n\n<p>From: <a href=\"https://github.com/mroonga/mroonga/pull/1262\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/mroonga/mroonga/pull/1262</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:37:53.282-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:37:52.071-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:37:45.605-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "MON-4725",
+   "publicLink": "https://redhat.atlassian.net/browse/MON-4725",
+   "fix": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252",
+   "fixShipped": "2026-11-07",
+   "publicSilentDays": 32.4,
+   "made": "MP-18",
+   "created": "2026-12-09T13:37:54.995-0500",
+   "upstreamFix": "On the registry",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:38:02.537-0500",
+   "secondsToComment": 7.5,
+   "commentStart": "The fix this work item waits for can be installed now.\nReported 22 Oct 2026Fixed 28 Oct 2026 (pull request 52252)Released v0.165.0 on 7 Nov 2026On the registry ",
+   "record": {
+    "key": "MP-18",
+    "project": "MP",
+    "created": "2026-12-09T13:37:54.995-0500",
+    "summary": "Waiting for open-telemetry/opentelemetry-collector-contrib 52252, as in MON-4725",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item MON-4725, which names this fix and had no comment 32 days after the fix shipped on 2026-11-07 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252</a>. Blocked by <a href=\"https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252</a>.</p>",
+    "description": "Live test: a copy of public work item MON-4725, which names this fix and had no comment 32 days after the fix shipped on 2026-11-07 (read 9 Dec 2026). Blocked by https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252. Blocked by https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252.",
+    "flaggedNow": null,
+    "upstreamFix": "On the registry",
+    "comments": [
+     {
+      "at": "2026-12-09T13:38:02.537-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for can be installed now.\nReported 22 Oct 2026Fixed 28 Oct 2026 (pull request 52252)Released v0.165.0 on 7 Nov 2026On the registry as v0.165.0 since 7 Nov 2026, 1:23 AM UTC\nInstall: go get github.com/open-telemetry/opentelemetry-collector-contrib@v0.165.0\nFrom: https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 22 Oct 2026</li>\n\t<li>Fixed 28 Oct 2026 (pull request 52252)</li>\n\t<li>Released v0.165.0 on 7 Nov 2026</li>\n\t<li>On the registry as v0.165.0 since 7 Nov 2026, 1:23 AM UTC</li>\n</ul>\n\n\n<p>Install: <tt>go get github.com/open-telemetry/opentelemetry-collector-contrib@v0.165.0</tt></p>\n\n<p>From: <a href=\"https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:38:03.150-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:38:01.910-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "On the registry"
+     },
+     {
+      "at": "2026-12-09T13:37:56.194-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "ENTMQSTPR-196",
+   "publicLink": "https://redhat.atlassian.net/browse/ENTMQSTPR-196",
+   "fix": "https://github.com/kroxylicious/kroxylicious/pull/5289",
+   "fixShipped": "2026-11-19",
+   "publicSilentDays": 19.8,
+   "made": "MP-19",
+   "created": "2026-12-09T13:38:04.891-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": [
+    {
+     "value": "Impediment",
+     "id": "10019"
+    }
+   ],
+   "firstAppComment": null,
+   "secondsToComment": null,
+   "commentStart": null,
+   "record": {
+    "key": "MP-19",
+    "project": "MP",
+    "created": "2026-12-09T13:38:04.891-0500",
+    "summary": "Waiting for kroxylicious/kroxylicious 5289, as in ENTMQSTPR-196",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item ENTMQSTPR-196, which names this fix and had no comment 20 days after the fix shipped on 2026-11-19 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/kroxylicious/kroxylicious/pull/5289\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kroxylicious/kroxylicious/pull/5289</a>. Blocked by <a href=\"https://github.com/kroxylicious/kroxylicious/pull/5289\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kroxylicious/kroxylicious/pull/5289</a>.</p>",
+    "description": "Live test: a copy of public work item ENTMQSTPR-196, which names this fix and had no comment 20 days after the fix shipped on 2026-11-19 (read 9 Dec 2026). Blocked by https://github.com/kroxylicious/kroxylicious/pull/5289. Blocked by https://github.com/kroxylicious/kroxylicious/pull/5289.",
+    "flaggedNow": [
+     {
+      "value": "Impediment",
+      "id": "10019"
+     }
+    ],
+    "upstreamFix": "Released",
+    "comments": [],
+    "history": [
+     {
+      "at": "2026-12-09T13:38:11.321-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:38:06.276-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   },
+   "firstRun": "Released, no comment: the app read io.kroxylicious:kroxylicious, an artifact that stopped at 0.3.0 in 2023, so it said 0.26.0 was not on the registry yet. Found by this replay; fixed as rule 68 (the first of the project's own artifacts that has the release: kroxylicious-bom 0.26.0, on Maven Central since 20 Nov 2026).",
+   "afterFix": {
+    "checkedAt": "2026-12-09T18:53Z",
+    "upstreamFix": "On the registry",
+    "comment": {
+     "at": "2026-12-09T13:53:34.448-0500",
+     "by": "out-for-delivery",
+     "accountType": "app",
+     "text": "The fix this work item waits for can be installed now.\nReported 5 Nov 2026Fixed 12 Nov 2026 (pull request 5289)Released v0.26.0 on 19 Nov 2026On the registry as 0.26.0 since 20 Nov 2026, 2:01 AM UTC\nInstall: Maven: io.kroxylicious:kroxylicious-bom:0.26.0\nFrom: https://github.com/kroxylicious/kroxylicious/pull/5289\nOut for Delivery read this on 9 Dec 2026.",
+     "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 5 Nov 2026</li>\n\t<li>Fixed 12 Nov 2026 (pull request 5289)</li>\n\t<li>Released v0.26.0 on 19 Nov 2026</li>\n\t<li>On the registry as 0.26.0 since 20 Nov 2026, 2:01 AM UTC</li>\n</ul>\n\n\n<p>Install: <tt>Maven: io.kroxylicious:kroxylicious-bom:0.26.0</tt></p>\n\n<p>From: <a href=\"https://github.com/kroxylicious/kroxylicious/pull/5289\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kroxylicious/kroxylicious/pull/5289</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+    }
+   }
+  },
+  {
+   "public": "QTBUG-152258",
+   "publicLink": "https://qt-project.atlassian.net/browse/QTBUG-152258",
+   "fix": "https://github.com/spdx/ntia-conformance-checker/issues/481",
+   "fixShipped": "2026-11-27",
+   "publicSilentDays": 12.2,
+   "made": "MP-20",
+   "created": "2026-12-09T13:38:12.965-0500",
+   "upstreamFix": "On the registry",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:38:19.421-0500",
+   "secondsToComment": 6.5,
+   "commentStart": "The fix this work item waits for can be installed now.\nReported 12 Nov 2026Fixed 17 Nov 2026Released v6.1.0 on 27 Nov 2026On the registry as 6.1.0 since 27 Nov ",
+   "record": {
+    "key": "MP-20",
+    "project": "MP",
+    "created": "2026-12-09T13:38:12.965-0500",
+    "summary": "Waiting for spdx/ntia-conformance-checker 481, as in QTBUG-152258",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item QTBUG-152258, which names this fix and had no comment 12 days after the fix shipped on 2026-11-27 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/spdx/ntia-conformance-checker/issues/481\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/spdx/ntia-conformance-checker/issues/481</a>. Blocked by <a href=\"https://github.com/spdx/ntia-conformance-checker/issues/481\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/spdx/ntia-conformance-checker/issues/481</a>.</p>",
+    "description": "Live test: a copy of public work item QTBUG-152258, which names this fix and had no comment 12 days after the fix shipped on 2026-11-27 (read 9 Dec 2026). Blocked by https://github.com/spdx/ntia-conformance-checker/issues/481. Blocked by https://github.com/spdx/ntia-conformance-checker/issues/481.",
+    "flaggedNow": null,
+    "upstreamFix": "On the registry",
+    "comments": [
+     {
+      "at": "2026-12-09T13:38:19.421-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for can be installed now.\nReported 12 Nov 2026Fixed 17 Nov 2026Released v6.1.0 on 27 Nov 2026On the registry as 6.1.0 since 27 Nov 2026, 5:16 AM UTC\nInstall: pip install ntia-conformance-checker==6.1.0\nFrom: https://github.com/spdx/ntia-conformance-checker/issues/481\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 12 Nov 2026</li>\n\t<li>Fixed 17 Nov 2026</li>\n\t<li>Released v6.1.0 on 27 Nov 2026</li>\n\t<li>On the registry as 6.1.0 since 27 Nov 2026, 5:16 AM UTC</li>\n</ul>\n\n\n<p>Install: <tt>pip install ntia-conformance-checker==6.1.0</tt></p>\n\n<p>From: <a href=\"https://github.com/spdx/ntia-conformance-checker/issues/481\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/spdx/ntia-conformance-checker/issues/481</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:38:20.161-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:38:18.732-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "On the registry"
+     },
+     {
+      "at": "2026-12-09T13:38:14.166-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "OCPSTRAT-3982",
+   "publicLink": "https://redhat.atlassian.net/browse/OCPSTRAT-3982",
+   "fix": "https://github.com/kubernetes-sigs/kueue/pull/17500",
+   "fixShipped": "2026-11-30",
+   "publicSilentDays": 9.2,
+   "made": "MP-21",
+   "created": "2026-12-09T13:38:22.151-0500",
+   "upstreamFix": "On the registry",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:38:38.130-0500",
+   "secondsToComment": 16.0,
+   "commentStart": "The fix this work item waits for can be installed now.\nReported 20 Oct 2026Fixed 19 Nov 2026 (pull request 17500)Released v0.21.0 on 30 Nov 2026On the registry ",
+   "record": {
+    "key": "MP-21",
+    "project": "MP",
+    "created": "2026-12-09T13:38:22.151-0500",
+    "summary": "Waiting for kubernetes-sigs/kueue 17500, as in OCPSTRAT-3982",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item OCPSTRAT-3982, which names this fix and had no comment 9 days after the fix shipped on 2026-11-30 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/kubernetes-sigs/kueue/pull/17500\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kubernetes-sigs/kueue/pull/17500</a>. Blocked by <a href=\"https://github.com/kubernetes-sigs/kueue/pull/17500\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kubernetes-sigs/kueue/pull/17500</a>.</p>",
+    "description": "Live test: a copy of public work item OCPSTRAT-3982, which names this fix and had no comment 9 days after the fix shipped on 2026-11-30 (read 9 Dec 2026). Blocked by https://github.com/kubernetes-sigs/kueue/pull/17500. Blocked by https://github.com/kubernetes-sigs/kueue/pull/17500.",
+    "flaggedNow": null,
+    "upstreamFix": "On the registry",
+    "comments": [
+     {
+      "at": "2026-12-09T13:38:38.130-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for can be installed now.\nReported 20 Oct 2026Fixed 19 Nov 2026 (pull request 17500)Released v0.21.0 on 30 Nov 2026On the registry as v0.21.0 since 30 Nov 2026, 12:04 PM UTC\nInstall: go get sigs.k8s.io/kueue@v0.21.0\nFrom: https://github.com/kubernetes-sigs/kueue/pull/17500\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 20 Oct 2026</li>\n\t<li>Fixed 19 Nov 2026 (pull request 17500)</li>\n\t<li>Released v0.21.0 on 30 Nov 2026</li>\n\t<li>On the registry as v0.21.0 since 30 Nov 2026, 12:04 PM UTC</li>\n</ul>\n\n\n<p>Install: <tt>go get sigs.k8s.io/kueue@v0.21.0</tt></p>\n\n<p>From: <a href=\"https://github.com/kubernetes-sigs/kueue/pull/17500\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/kubernetes-sigs/kueue/pull/17500</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:38:38.743-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:38:37.404-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "On the registry"
+     },
+     {
+      "at": "2026-12-09T13:38:23.697-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "RHEL-316022",
+   "publicLink": "https://redhat.atlassian.net/browse/RHEL-316022",
+   "fix": "https://github.com/cockpit-project/cockpit-podman/pull/2685",
+   "fixShipped": "2026-12-04",
+   "publicSilentDays": 5.2,
+   "made": "MP-22",
+   "created": "2026-12-09T13:38:40.688-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:38:47.496-0500",
+   "secondsToComment": 6.8,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 21 Sep 2026Fixed 2 Dec 2026 (pull request 2685)Released 134 on 4 Dec 2026\nRelease: https://github",
+   "record": {
+    "key": "MP-22",
+    "project": "MP",
+    "created": "2026-12-09T13:38:40.688-0500",
+    "summary": "Waiting for cockpit-project/cockpit-podman 2685, as in RHEL-316022",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item RHEL-316022, which names this fix and had no comment 5 days after the fix shipped on 2026-12-04 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/cockpit-project/cockpit-podman/pull/2685\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/cockpit-project/cockpit-podman/pull/2685</a>. Blocked by <a href=\"https://github.com/cockpit-project/cockpit-podman/pull/2685\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/cockpit-project/cockpit-podman/pull/2685</a>.</p>",
+    "description": "Live test: a copy of public work item RHEL-316022, which names this fix and had no comment 5 days after the fix shipped on 2026-12-04 (read 9 Dec 2026). Blocked by https://github.com/cockpit-project/cockpit-podman/pull/2685. Blocked by https://github.com/cockpit-project/cockpit-podman/pull/2685.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:38:47.496-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 21 Sep 2026Fixed 2 Dec 2026 (pull request 2685)Released 134 on 4 Dec 2026\nRelease: https://github.com/cockpit-project/cockpit-podman/releases/tag/134\nFrom: https://github.com/cockpit-project/cockpit-podman/pull/2685\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 21 Sep 2026</li>\n\t<li>Fixed 2 Dec 2026 (pull request 2685)</li>\n\t<li>Released 134 on 4 Dec 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/cockpit-project/cockpit-podman/releases/tag/134\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/cockpit-project/cockpit-podman/releases/tag/134</a></p>\n\n<p>From: <a href=\"https://github.com/cockpit-project/cockpit-podman/pull/2685\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/cockpit-project/cockpit-podman/pull/2685</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:38:48.143-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:38:46.847-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:38:42.177-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "public": "RHCLOUD-53997",
+   "publicLink": "https://redhat.atlassian.net/browse/RHCLOUD-53997",
+   "fix": "https://github.com/RedHatInsights/insights-schemas-java/pull/249",
+   "fixShipped": "2026-12-04",
+   "publicSilentDays": 5.1,
+   "made": "MP-23",
+   "created": "2026-12-09T13:38:50.291-0500",
+   "upstreamFix": "Released",
+   "flaggedNow": null,
+   "firstAppComment": "2026-12-09T13:38:59.491-0500",
+   "secondsToComment": 9.2,
+   "commentStart": "The fix this work item waits for is in a release now.\nReported 3 Dec 2026Fixed 4 Dec 2026 (pull request 249)Released v1.3.0 on 4 Dec 2026\nRelease: https://githu",
+   "record": {
+    "key": "MP-23",
+    "project": "MP",
+    "created": "2026-12-09T13:38:50.291-0500",
+    "summary": "Waiting for RedHatInsights/insights-schemas-java 249, as in RHCLOUD-53997",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test: a copy of public work item RHCLOUD-53997, which names this fix and had no comment 5 days after the fix shipped on 2026-12-04 (read 9 Dec 2026). Blocked by <a href=\"https://github.com/RedHatInsights/insights-schemas-java/pull/249\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/RedHatInsights/insights-schemas-java/pull/249</a>. Blocked by <a href=\"https://github.com/RedHatInsights/insights-schemas-java/pull/249\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/RedHatInsights/insights-schemas-java/pull/249</a>.</p>",
+    "description": "Live test: a copy of public work item RHCLOUD-53997, which names this fix and had no comment 5 days after the fix shipped on 2026-12-04 (read 9 Dec 2026). Blocked by https://github.com/RedHatInsights/insights-schemas-java/pull/249. Blocked by https://github.com/RedHatInsights/insights-schemas-java/pull/249.",
+    "flaggedNow": null,
+    "upstreamFix": "Released",
+    "comments": [
+     {
+      "at": "2026-12-09T13:38:59.491-0500",
+      "by": "out-for-delivery",
+      "accountType": "app",
+      "text": "The fix this work item waits for is in a release now.\nReported 3 Dec 2026Fixed 4 Dec 2026 (pull request 249)Released v1.3.0 on 4 Dec 2026\nRelease: https://github.com/RedHatInsights/insights-schemas-java/releases/tag/v1.3.0\nFrom: https://github.com/RedHatInsights/insights-schemas-java/pull/249\nOut for Delivery read this on 9 Dec 2026.",
+      "bodyHtml": "<p>The fix this work item waits for is in a release now.</p>\n\n<ul>\n\t<li>Reported 3 Dec 2026</li>\n\t<li>Fixed 4 Dec 2026 (pull request 249)</li>\n\t<li>Released v1.3.0 on 4 Dec 2026</li>\n</ul>\n\n\n<p>Release: <a href=\"https://github.com/RedHatInsights/insights-schemas-java/releases/tag/v1.3.0\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/RedHatInsights/insights-schemas-java/releases/tag/v1.3.0</a></p>\n\n<p>From: <a href=\"https://github.com/RedHatInsights/insights-schemas-java/pull/249\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/RedHatInsights/insights-schemas-java/pull/249</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+     }
+    ],
+    "history": [
+     {
+      "at": "2026-12-09T13:39:00.080-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": "Impediment",
+      "to": ""
+     },
+     {
+      "at": "2026-12-09T13:38:58.768-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Released"
+     },
+     {
+      "at": "2026-12-09T13:38:51.647-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  }
+ ],
+ "summary": "11 work items made; 10 woken within 6.5 to 16.0 seconds of being made; MP-19 woke on the first check after the rule 68 fix. The 11 public work items had been silent a median 32 days (5 to 305) after their fix shipped."
+}

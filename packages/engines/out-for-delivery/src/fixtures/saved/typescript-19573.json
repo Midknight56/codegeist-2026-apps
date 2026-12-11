@@ -1,0 +1,22 @@
+{
+ "asked": "https://github.com/microsoft/TypeScript/issues/19573",
+ "readAt": "2026-12-08T18:30:36.996Z",
+ "answers": {
+  "https://api.github.com/repos/microsoft/TypeScript/issues/19573": {
+   "status": 200,
+   "json": {
+    "number": 19573,
+    "state": "open",
+    "state_reason": null,
+    "html_url": "https://github.com/microsoft/TypeScript/issues/19573",
+    "title": "@ts-ignore for the block scope and imports",
+    "created_at": "2017-10-30T14:37:04Z",
+    "closed_at": null,
+    "comments": 214,
+    "reactions": {
+     "total_count": 2274
+    }
+   }
+  }
+ }
+}

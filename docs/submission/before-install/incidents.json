@@ -1,0 +1,45 @@
+{
+ "readOn": "2026-12-08",
+ "rows": [
+  {
+   "release": "event-stream@3.3.6",
+   "answer": "Blocked: listed as malicious (GHSA-mh6f-8j2x-4483)",
+   "listed": "GHSA-mh6f-8j2x-4483: Critical severity vulnerability that affects event-stream and flatmap-stream"
+  },
+  {
+   "release": "eslint-scope@3.7.2",
+   "answer": "Blocked: listed as malicious (GHSA-hxxf-q3w9-4xgw)",
+   "listed": "GHSA-hxxf-q3w9-4xgw: Malicious Package in eslint-scope"
+  },
+  {
+   "release": "ua-parser-js@0.7.29",
+   "answer": "Blocked: listed as malicious (GHSA-pjwm-rvh2-c87w)",
+   "listed": "GHSA-pjwm-rvh2-c87w: Embedded malware in ua-parser-js"
+  },
+  {
+   "release": "coa@2.0.3",
+   "answer": "Blocked: listed as malicious (GHSA-73qr-pfmq-6rp8)",
+   "listed": "GHSA-73qr-pfmq-6rp8: Embedded malware in coa"
+  },
+  {
+   "release": "rc@1.2.9",
+   "answer": "Blocked: listed as malicious (GHSA-g2q5-5433-rhrf)",
+   "listed": "GHSA-g2q5-5433-rhrf: Embedded malware in rc"
+  },
+  {
+   "release": "node-ipc@10.1.1",
+   "answer": "Blocked: listed as malicious (GHSA-97m3-w2cp-4xx6)",
+   "listed": "GHSA-97m3-w2cp-4xx6: Embedded Malicious Code in node-ipc"
+  },
+  {
+   "release": "chalk@5.6.1",
+   "answer": "Blocked: listed as malicious (MAL-2025-46969)",
+   "listed": "MAL-2025-46969: Malicious code in chalk (npm)"
+  },
+  {
+   "release": "debug@4.4.2",
+   "answer": "Blocked: listed as malicious (GHSA-4x49-vf9v-38px, MAL-2025-46974)",
+   "listed": "GHSA-4x49-vf9v-38px: debug@4.4.2 contains malware after npm account takeover; MAL-2025-46974: Malicious code in debug (npm)"
+  }
+ ]
+}

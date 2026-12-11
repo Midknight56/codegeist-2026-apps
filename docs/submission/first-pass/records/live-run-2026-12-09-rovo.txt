@@ -1,0 +1,6 @@
+First Pass, the agent in the Rovo chat on a real Jira Cloud site (production install), 9 Dec 2026 about 21:33 to 21:37 UTC, asked by hand once from the First Pass page of project FPDEMO.
+Question: "What does FPDEMO-24 change for the store answers?"
+Action called: store-impact-for-change with {"issueKey": "FPDEMO-24"}. Its answer begins: "FPDEMO-24 "Backup to the cloud" may touch 9 store answers (sign-in). Tagged on the work item: sign-in."
+Reply: "FPDEMO-24 "Backup to the cloud" is tagged with sign-in and may touch 9 store answers. A person should check each of the following:" followed by 6 questions of one store (a login, a demo login for the reviewer, a third party login, the store's own login, creating an account, deleting it) and 3 of the other (creating an account, starting its deletion, the web link to ask for deletion).
+The work item already carried the tag, so the agent did not offer to write one.
+Also on that site, the same day: Build check, "pocket-garden-2.4.0.apk" pressed once. It read "net.pocketgarden.app 2.4.0: target level 36, 1 permission, 1 kit." and "G3 The build holds an ads kit. The data form says no ad data. from pocket-garden-2.4.0.apk".

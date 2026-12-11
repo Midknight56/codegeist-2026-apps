@@ -1,0 +1,12 @@
+Copy of docs/reports/out-for-delivery/lock-run-14.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "tries": 20,
+ "winners": 1,
+ "kept": "w11",
+ "refusedSecondWrite": {
+  "code": "KEY_CONFLICT",
+  "message": "Provided key already exists and cannot be overwritten",
+  "status": 409
+ }
+}

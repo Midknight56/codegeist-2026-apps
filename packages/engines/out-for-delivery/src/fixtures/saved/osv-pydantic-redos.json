@@ -1,0 +1,93 @@
+{
+ "asked": "https://osv.dev/vulnerability/GHSA-mr82-8j83-vxmv",
+ "readAt": "2026-12-09T11:05:41.414Z",
+ "answers": {
+  "https://api.osv.dev/v1/vulns/GHSA-mr82-8j83-vxmv": {
+   "status": 200,
+   "json": {
+    "id": "GHSA-mr82-8j83-vxmv",
+    "summary": "Pydantic regular expression denial of service",
+    "published": "2024-04-15T03:31:00Z",
+    "modified": "2026-08-07T08:12:04.281121542Z",
+    "aliases": [
+     "CVE-2024-3772",
+     "PYSEC-2026-1812"
+    ],
+    "affected": [
+     {
+      "package": {
+       "name": "pydantic",
+       "ecosystem": "PyPI",
+       "purl": "pkg:pypi/pydantic"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "2.0.0"
+         },
+         {
+          "fixed": "2.4.0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "package": {
+       "name": "pydantic",
+       "ecosystem": "PyPI",
+       "purl": "pkg:pypi/pydantic"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "1.10.13"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "https://pypi.org/pypi/pydantic/2.4.0/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "pydantic",
+     "version": "2.4.0",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": "",
+     "project_url": "https://pypi.org/project/pydantic/",
+     "project_urls": {
+      "Changelog": "https://docs.pydantic.dev/latest/changelog/",
+      "Documentation": "https://docs.pydantic.dev",
+      "Funding": "https://github.com/sponsors/samuelcolvin",
+      "Homepage": "https://github.com/pydantic/pydantic",
+      "Source": "https://github.com/pydantic/pydantic"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2023-09-25T13:59:58.122512Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2023-09-25T14:00:00.067466Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  }
+ }
+}

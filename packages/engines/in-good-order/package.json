@@ -1,0 +1,16 @@
+{
+  "name": "@cg/engine-in-good-order",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0",
+    "@cg/kit": "*"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5"
+  }
+}

@@ -1,0 +1,42 @@
+Copy of docs/reports/out-for-delivery/studies/S2-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-08T21:25:11.132Z",
+ "projects": 62,
+ "projectsWithFixes": 59,
+ "cases": 280,
+ "released": 231,
+ "notReleased": 47,
+ "notReleasedByBranch": {
+  "other line": 7,
+  "default": 35,
+  "bot branch": 5
+ },
+ "stoppedAtLimit": 2,
+ "noReleasesPublished": 12,
+ "untraced": 0,
+ "notRead": 0,
+ "byNotes": 10,
+ "daysToRelease": {
+  "median": 11.3,
+  "q1": 3.4,
+  "q3": 30.6,
+  "p90": 61.7,
+  "max": 147.8,
+  "over7": 147,
+  "over30": 59
+ },
+ "onRegistry": 208,
+ "daysToRegistry": {
+  "median": 11.7,
+  "q1": 3.4,
+  "q3": 30,
+  "p90": 63.2
+ },
+ "releaseToRegistrySameDay": 204,
+ "share": {
+  "released": "83%"
+ },
+ "reads": 11,
+ "fromCache": 2107
+}

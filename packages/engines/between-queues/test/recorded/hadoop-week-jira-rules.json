@@ -1,0 +1,169 @@
+{
+ "read": "2026-12-09",
+ "site": "https://issues.apache.org/jira",
+ "why": "The rules on the first screen, run by Jira itself on the same 10 tickets, so the app's own reader can be checked against Jira.",
+ "fields": {
+  "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) ORDER BY key",
+  "status": 200,
+  "tickets": [
+   {
+    "key": "HADOOP-16295",
+    "type": "Sub-task",
+    "components": []
+   },
+   {
+    "key": "HADOOP-16296",
+    "type": "Sub-task",
+    "components": []
+   },
+   {
+    "key": "HADOOP-16297",
+    "type": "Sub-task",
+    "components": []
+   },
+   {
+    "key": "HADOOP-16298",
+    "type": "Improvement",
+    "components": [
+     "security"
+    ]
+   },
+   {
+    "key": "HADOOP-16300",
+    "type": "Bug",
+    "components": []
+   },
+   {
+    "key": "HADOOP-16303",
+    "type": "Bug",
+    "components": [
+     "common",
+     "test"
+    ]
+   },
+   {
+    "key": "HADOOP-16304",
+    "type": "Bug",
+    "components": [
+     "test",
+     "util"
+    ]
+   },
+   {
+    "key": "HADOOP-16305",
+    "type": "Bug",
+    "components": [
+     "common"
+    ]
+   },
+   {
+    "key": "HADOOP-16308",
+    "type": "Bug",
+    "components": [
+     "fs/s3",
+     "test"
+    ]
+   },
+   {
+    "key": "HADOOP-16309",
+    "type": "Bug",
+    "components": [
+     "build"
+    ]
+   }
+  ]
+ },
+ "rules": [
+  {
+   "rule": "component = common",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component = common) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16303",
+    "HADOOP-16305"
+   ]
+  },
+  {
+   "rule": "component != common",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component != common) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16298",
+    "HADOOP-16304",
+    "HADOOP-16308",
+    "HADOOP-16309"
+   ]
+  },
+  {
+   "rule": "component != common OR component is EMPTY",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component != common OR component is EMPTY) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16295",
+    "HADOOP-16296",
+    "HADOOP-16297",
+    "HADOOP-16298",
+    "HADOOP-16300",
+    "HADOOP-16304",
+    "HADOOP-16308",
+    "HADOOP-16309"
+   ]
+  },
+  {
+   "rule": "component = common OR issuetype = Bug",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component = common OR issuetype = Bug) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16300",
+    "HADOOP-16303",
+    "HADOOP-16304",
+    "HADOOP-16305",
+    "HADOOP-16308",
+    "HADOOP-16309"
+   ]
+  },
+  {
+   "rule": "component != common AND issuetype != Bug",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component != common AND issuetype != Bug) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16298"
+   ]
+  },
+  {
+   "rule": "component != common AND issuetype != Bug OR component is EMPTY OR issuetype is EMPTY",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component != common AND issuetype != Bug OR component is EMPTY OR issuetype is EMPTY) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16295",
+    "HADOOP-16296",
+    "HADOOP-16297",
+    "HADOOP-16298",
+    "HADOOP-16300"
+   ]
+  },
+  {
+   "rule": "(component != common OR component is EMPTY) AND issuetype != Bug",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND ((component != common OR component is EMPTY) AND issuetype != Bug) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16295",
+    "HADOOP-16296",
+    "HADOOP-16297",
+    "HADOOP-16298"
+   ]
+  },
+  {
+   "rule": "component in (build, \"fs/s3\", security, test, util)",
+   "jql": "key in (HADOOP-16295, HADOOP-16296, HADOOP-16297, HADOOP-16298, HADOOP-16300, HADOOP-16303, HADOOP-16304, HADOOP-16305, HADOOP-16308, HADOOP-16309) AND (component in (build, \"fs/s3\", security, test, util)) ORDER BY key",
+   "status": 200,
+   "keys": [
+    "HADOOP-16298",
+    "HADOOP-16303",
+    "HADOOP-16304",
+    "HADOOP-16308",
+    "HADOOP-16309"
+   ]
+  }
+ ]
+}

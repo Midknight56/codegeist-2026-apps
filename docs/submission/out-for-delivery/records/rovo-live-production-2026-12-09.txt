@@ -1,0 +1,58 @@
+Out for Delivery, Rovo chat on the production install (app version ca3c58ee, install list "Up-to-date").
+Agent picked: "Out for Delivery". Taken by the lead on 9 Dec 2026.
+
+1) Sent 2026-12-09T19:11:51Z (browser clock). Reply on screen at the next look, before 2026-12-09T19:12:55Z.
+Question: Where is the fix for https://github.com/pydantic/pydantic/issues/13993?
+Reply (word for word, the link shows as a GitHub card):
+The fix for [model_json_schema() does not honor by_alias=True for validation · Issue #13993 · pydantic/pydantic] has reached the registry.
+- Reported: 14 Oct 2026
+- Fixed: 14 Oct 2026 (pull request 13997)
+- Released: 29 Oct 2026 (v2.14.2)
+- On the registry: 29 Oct 2026 (pydantic 2.14.2 on PyPI)
+You can install it using:
+pip install pydantic==2.14.2
+Rovo did not ask to allow the action this time.
+
+2) Sent 2026-12-09T19:12:55Z. Still "Out for Delivery is thinking ... Invoking tool: Where is the fix" at 19:13:20Z. Reply on screen at 19:13:46Z.
+Question: Where is the fix for https://github.com/aio-libs/aiohttp/pull/13830?
+Reply (word for word):
+The fix for [Fix secure shared cookie by Dreamsorcerer · Pull Request #13830 · aio-libs/aiohttp] has reached the registry.
+- Reported: 27 Sep 2026
+- Fixed: 27 Sep 2026 (pull request 13830)
+- Released: 5 Oct 2026 (v3.14.4)
+- On the registry: 5 Oct 2026 (aiohttp 3.14.4 on PyPI)
+You can install it using:
+pip install aiohttp==3.14.4
+Note: the agent's words do not say that 3.14.4 holds a copy of the fix from the 4.0 line. The answer took between 25 and 51 seconds.
+
+3) After the "copied" field (production app version da0a717c, install list "Up-to-date", major version 4). Taken by the lead.
+Reply on screen at about 2026-12-09T21:23Z (date -u read 21:24 right after).
+Question: Where is the fix for https://github.com/pydantic/pydantic/issues/13993?
+Reply (word for word, the link shows as a GitHub card):
+The fix for [model_json_schema() does not honor by_alias=True for validation · Issue #13993 · pydantic/pydantic] is on the registry.
+The fix was merged on another branch and copied into v2.14.2.
+- Reported: 14 Oct 2026
+- Fixed: 14 Oct 2026 (pull request 13997)
+- Released: 29 Oct 2026 (v2.14.2)
+- On the registry: 29 Oct 2026 (pydantic 2.14.2 on PyPI)
+Notes: The notes of v2.14.2 name pull request 13997. The fix was copied to that release line.
+Install:
+pip install pydantic==2.14.2
+The copy note is true. GitHub, read 9 Dec 2026: pull request 13997 was merged into main on 14 Oct 2026 as commit 44d5e1e8; the compare of 44d5e1e8 with v2.14.2 says "diverged" (ahead 43, behind 20), so the tag v2.14.2 does not hold the merge commit itself.
+No name or avatar shows. Still 24 is this reply, cropped to the chat panel (543 x 876).
+
+4) After the "copied" field, the same production install (app version da0a717c). Taken by the lead in a new chat.
+Reply on screen at about 2026-12-09T21:25Z (date -u read 21:26 just after).
+Question: Where is the fix for https://github.com/aio-libs/aiohttp/pull/13830?
+Reply (word for word, the link shows as a GitHub card):
+The fix for Fix secure shared cookie ([Fix secure shared cookie by Dreamsorcerer · Pull Request #13830 · aio-libs/aiohttp]) is on the registry.
+The fix was merged on another branch and copied into v3.14.4.
+- Reported: 27 Sep 2026
+- Fixed: 27 Sep 2026 (pull request 13830)
+- Released: 5 Oct 2026 (v3.14.4)
+- On the registry: 5 Oct 2026 (aiohttp 3.14.4 on PyPI)
+Note: The notes of v3.14.4 name pull request 13830. The fix was copied to that release line.
+Install command:
+pip install aiohttp==3.14.4
+This closes the note under reply 2: the agent now says 3.14.4 holds a copy. The copy is true: the merge commit e11d2836 is on master, and GitHub's compare with v3.14.4 says "diverged" (ahead 91, behind 3947).
+Still 26 is this reply, cropped to the chat panel (543 x 844). "Dreamsorcerer" is the public GitHub name of the upstream author of the pull request.

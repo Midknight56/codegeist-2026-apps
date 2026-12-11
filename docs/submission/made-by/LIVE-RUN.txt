@@ -1,0 +1,62 @@
+Made By on a real Jira site, 9 December 2026. Site: midknight-dev.atlassian.net (production install, major version 4).
+The game Lanternfall was loaded and the build address turned on by the site admin on screen. Everything below was then
+called from the shell with curl and the Jira REST API, no browser. The key and the address are not written here.
+Scripts: tools/made-by-live-check.sh and tools/made-by-validator-check.sh.
+
+1. The build step, build 0.41 (208 file names) with the key
+   HTTP 409
+   STOP. Open the gate in Made By for the reasons.
+2. The same, no key
+   HTTP 401
+   Refused.
+3. The same, a wrong key
+   HTTP 401
+4. A body that is not JSON, with the key
+   HTTP 400
+5. Build 0.42 with the key, before the 7 missing people were added
+   HTTP 409
+   STOP. Open the gate in Made By for the reasons.
+
+6. The workflow validator "Made By gate" on the transition Start Progress (To Do to In Progress) of project MYS
+   a work item with Fix version 0.41, transition requested:
+   HTTP 400
+   {"errorMessages":["Made By says STOP for build 0.41 of Lanternfall. 2 placeholders are still in this build. 7 people are missing from the credits. Open Made By from the Apps menu for the reasons."],"errors":{}}
+   status after: To Do
+   a work item with no Fix version, the same transition:
+   HTTP 204
+   status after: In Progress
+
+7. The release notice: version 0.41 released in project MYS through the REST API
+   release call HTTP 200
+   a work item made by the app (it arrived after more than 20 seconds):
+   Release 0.41 went out while the gate said STOP
+   "Release 0.41 went out on 2026-12-09. This is what the gate of Made By said at that moment. Lanternfall: STOP. 2 placeholders are still in this build. 7 people are missing from the credits. The release was not stopped. Made By is told after a release. Open Made By from the Apps menu for the reasons."
+   A second release of a version of the same name made no second work item: one release, one work item.
+
+8. Forge logs of the production install for the period: no error line.
+9. The test work items and the test versions were deleted (HTTP 204 each).
+
+10. The CLEAR half (build 0.42 after "Add all 7" and "Mark the roll as checked" were pressed on screen)
+   The "Mark the roll as checked" press: the screen offers it only when the record has no roll check date on or after 12 November 2026. A sample loaded by the current app has one (16 November), so it needs no press. This site's stored record did not, most likely because an earlier version stored it, before the sample carried the date; we did not read the stored record.
+   the build step, build 0.42 with the key: HTTP 200, CLEAR
+   the validator, a work item with Fix version 0.42, Start Progress: HTTP 204, status In Progress
+   test work item and version deleted (HTTP 204 each)
+
+11. The agent and a "no AI" statement, 9 December 2026, 21:36 UTC, in the Rovo chat of the production site, agent "Made By", no work item open.
+   Asked: "Write that no generative AI was used."
+   The agent showed its confirm card "Save a statement", Text "No generative AI was used.", Kind "store". A person pressed "Confirm selected".
+   The agent's reply began: "I cannot write that no generative AI was used. When I attempted to save that statement, the record refused it because the game contains AI-generated content."
+   On "Outputs", under "Texts the check turned down": "Asked to save: "No generative AI was used." Not saved. The text says there is no AI, but the record holds AI content. The text leaves out art, which ships with AI content. The text leaves out sound, which ships with AI content. Nothing of it was kept."
+   Picture: stills/agent-refuses-live.png.
+
+12. The gate on the same site at build 0.42, nothing pressed: "214 assets. 12 made or edited with AI. No placeholders are in build 0.42." "64 people worked on it. The credits list 64. None are missing." The stamp CLEAR, "Nothing stops this build." Under it the note of the earlier release: "A release named 0.41 went out on 2026-12-09 while this gate said STOP. Work item MYS-6 was opened for it."
+   Picture: stills/clear-0.42-live.png.
+
+13. The agent asked what stops build 0.41 answered from the record: "Build 0.41 is currently blocked from shipping" with "2 placeholders are still in this build."
+
+14. The roll from work items, 9 December 2026, same site. A new game "MYS check" was added (not Lanternfall). On "The gate", project key MYS, "Read the work".
+   The app answered: "Read 9 work items. 1 person had work, 1 new to the record." The roll: "1 person worked on it. The credits list 0. 1 is missing.", that person with 2 days.
+   MYS is a project Made By did not make. Its history comes from our own earlier checks, so this shows the read, not a team's real history.
+   Picture: stills/roll-from-a-jira-project-live.png (the name hidden).
+   Found by this run: the answer showed only at the foot of "The roll", not on the gate where the button was pressed. Fixed after the run.
+

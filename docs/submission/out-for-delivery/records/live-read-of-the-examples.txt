@@ -1,0 +1,163 @@
+Copy of docs/reports/out-for-delivery/phase-a/live-page-from-forge.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "ok": true,
+ "presentation": false,
+ "examples": [
+  {
+   "link": "https://github.com/pydantic/pydantic/issues/13993",
+   "why": "An issue fixed by a pull request that was copied into a patch release.",
+   "saved": false,
+   "view": {
+    "title": "model_json_schema() does not honor by_alias=True for validation",
+    "source": "pydantic/pydantic, issue 13993",
+    "href": "https://github.com/pydantic/pydantic/issues/13993",
+    "lozenge": "On the registry",
+    "group": "arrived",
+    "stops": [
+     {
+      "key": "reported",
+      "label": "Reported",
+      "reached": true,
+      "date": "14 Oct 2026",
+      "detail": ""
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed",
+      "reached": true,
+      "date": "14 Oct 2026",
+      "detail": "pull request 13997"
+     },
+     {
+      "key": "released",
+      "label": "Released",
+      "reached": true,
+      "date": "29 Oct 2026",
+      "detail": "v2.14.2"
+     },
+     {
+      "key": "registry",
+      "label": "On the registry",
+      "reached": true,
+      "date": "29 Oct 2026",
+      "detail": "pydantic 2.14.2 on PyPI"
+     }
+    ],
+    "lines": [
+     "The notes of v2.14.2 name pull request 13997. The fix was copied to that release line."
+    ],
+    "readLine": "Read from GitHub on 8 Dec 2026, 7:03 PM UTC.",
+    "couldNotRead": null
+   }
+  },
+  {
+   "link": "https://github.com/rails/rails/pull/58875",
+   "why": "A merged fix that the newest release does not hold.",
+   "saved": false,
+   "view": {
+    "title": "Schema-qualify the regclass cast in check_all_foreign_keys_valid!",
+    "source": "rails/rails, pull request 58875",
+    "href": "https://github.com/rails/rails/pull/58875",
+    "lozenge": "Fixed",
+    "group": "onTheWay",
+    "stops": [
+     {
+      "key": "reported",
+      "label": "Reported",
+      "reached": true,
+      "date": "25 Sep 2026",
+      "detail": ""
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed",
+      "reached": true,
+      "date": "25 Sep 2026",
+      "detail": "pull request 58875"
+     },
+     {
+      "key": "released",
+      "label": "Released",
+      "reached": false,
+      "date": "",
+      "detail": ""
+     },
+     {
+      "key": "registry",
+      "label": "On the registry",
+      "reached": false,
+      "date": "",
+      "detail": ""
+     }
+    ],
+    "lines": [
+     "Fixed on 25 Sep 2026. Not in a release yet.",
+     "This project releases about every 33 days (middle half: 12 to 67). The last release was 34 days ago."
+    ],
+    "readLine": "Read from GitHub on 8 Dec 2026, 7:03 PM UTC.",
+    "couldNotRead": null
+   }
+  },
+  {
+   "link": "https://github.com/microsoft/TypeScript/issues/63769",
+   "why": "A much wanted issue: 151 people asked for it.",
+   "saved": false,
+   "view": {
+    "title": "Yarn PnP",
+    "source": "microsoft/TypeScript, issue 63769",
+    "href": "https://github.com/microsoft/TypeScript/issues/63769",
+    "lozenge": "Reported",
+    "group": "notFixed",
+    "stops": [
+     {
+      "key": "reported",
+      "label": "Reported",
+      "reached": true,
+      "date": "11 Mar 2025",
+      "detail": ""
+     },
+     {
+      "key": "fixed",
+      "label": "Fixed",
+      "reached": false,
+      "date": "",
+      "detail": ""
+     },
+     {
+      "key": "released",
+      "label": "Released",
+      "reached": false,
+      "date": "",
+      "detail": ""
+     },
+     {
+      "key": "registry",
+      "label": "On the registry",
+      "reached": false,
+      "date": "",
+      "detail": ""
+     }
+    ],
+    "lines": [
+     "Open for 637 days. In this project 2 in 100 issues this old were closed as fixed within 30 days. Consider a workaround."
+    ],
+    "readLine": "Read from GitHub on 8 Dec 2026, 7:03 PM UTC.",
+    "couldNotRead": null
+   }
+  }
+ ],
+ "exampleSummary": "1 fix arrived. 1 is waiting for a release. 1 is not fixed yet.",
+ "tracked": [],
+ "summary": "Nothing on your site is tracked yet. Paste a link, or open a work item that names one.",
+ "reads": {
+  "thisHour": 0,
+  "cap": 40,
+  "keys": false
+ },
+ "fairUse": {
+  "ok": true,
+  "used": 5.2,
+  "cap": 500
+ }
+}

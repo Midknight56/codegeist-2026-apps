@@ -1,0 +1,228 @@
+{
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-15"
+  },
+  "eligiblePeople": 90,
+  "years": [
+    {
+      "pick": "quarter",
+      "finished": 28,
+      "byMonth": [
+        2,
+        7,
+        10,
+        3,
+        0,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "closedInLastSixWeeks": 0,
+      "ofTenLargestInLastSixWeeks": 0,
+      "ofTenLargestBeforeJuly": 8,
+      "tenLargest": [
+        {
+          "month": "2025-08",
+          "days": 138,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-03",
+          "days": 18,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-03",
+          "days": 10,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-03",
+          "days": 8,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-03",
+          "days": 5,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-01",
+          "days": 4,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-02",
+          "days": 3,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-02",
+          "days": 3,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-10",
+          "days": 2,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-04",
+          "days": 2,
+          "lastSixWeeks": false
+        }
+      ]
+    },
+    {
+      "pick": "middle",
+      "finished": 38,
+      "byMonth": [
+        3,
+        5,
+        3,
+        1,
+        1,
+        6,
+        3,
+        2,
+        3,
+        7,
+        2,
+        2
+      ],
+      "closedInLastSixWeeks": 4,
+      "ofTenLargestInLastSixWeeks": 1,
+      "ofTenLargestBeforeJuly": 8,
+      "tenLargest": [
+        {
+          "month": "2025-06",
+          "days": 121,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-11",
+          "days": 58,
+          "lastSixWeeks": true
+        },
+        {
+          "month": "2025-01",
+          "days": 31,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-08",
+          "days": 22,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-02",
+          "days": 10,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-02",
+          "days": 6,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-06",
+          "days": 6,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-02",
+          "days": 6,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-01",
+          "days": 4,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-01",
+          "days": 4,
+          "lastSixWeeks": false
+        }
+      ]
+    },
+    {
+      "pick": "three quarters",
+      "finished": 66,
+      "byMonth": [
+        6,
+        8,
+        9,
+        11,
+        6,
+        5,
+        8,
+        2,
+        2,
+        4,
+        2,
+        3
+      ],
+      "closedInLastSixWeeks": 5,
+      "ofTenLargestInLastSixWeeks": 2,
+      "ofTenLargestBeforeJuly": 4,
+      "tenLargest": [
+        {
+          "month": "2025-10",
+          "days": 47,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-12",
+          "days": 30,
+          "lastSixWeeks": true
+        },
+        {
+          "month": "2025-08",
+          "days": 26,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-04",
+          "days": 26,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-09",
+          "days": 16,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-11",
+          "days": 14,
+          "lastSixWeeks": true
+        },
+        {
+          "month": "2025-01",
+          "days": 14,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-05",
+          "days": 13,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-10",
+          "days": 13,
+          "lastSixWeeks": false
+        },
+        {
+          "month": "2025-03",
+          "days": 12,
+          "lastSixWeeks": false
+        }
+      ]
+    }
+  ]
+}

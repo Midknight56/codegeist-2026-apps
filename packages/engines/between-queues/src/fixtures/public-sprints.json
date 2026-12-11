@@ -1,0 +1,342 @@
+[
+ {
+  "sprintId": 4,
+  "start": "2012-02-28",
+  "end": "2012-03-10",
+  "tickets": [
+   {
+    "key": "JSWSERVER-3947",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4478",
+    "assigned": false,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4491",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4503",
+    "assigned": true,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4547",
+    "assigned": true,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4559",
+    "assigned": true,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4641",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4655",
+    "assigned": false,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4659",
+    "assigned": false,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4660",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4662",
+    "assigned": true,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4663",
+    "assigned": true,
+    "points": null
+   }
+  ]
+ },
+ {
+  "sprintId": 5,
+  "start": "2012-03-12",
+  "end": "2012-03-26",
+  "tickets": [
+   {
+    "key": "JSWSERVER-4505",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4733",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4734",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4739",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4752",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4763",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4766",
+    "assigned": false,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4773",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4775",
+    "assigned": false,
+    "points": 20.0
+   },
+   {
+    "key": "JSWSERVER-4780",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4784",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4792",
+    "assigned": false,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4793",
+    "assigned": true,
+    "points": null
+   }
+  ]
+ },
+ {
+  "sprintId": 6,
+  "start": "2012-03-12",
+  "end": "2012-03-26",
+  "tickets": [
+   {
+    "key": "JSWSERVER-4505",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4733",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4734",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4739",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4752",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4763",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4766",
+    "assigned": false,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4773",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4775",
+    "assigned": false,
+    "points": 20.0
+   },
+   {
+    "key": "JSWSERVER-4780",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4784",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4792",
+    "assigned": false,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4793",
+    "assigned": true,
+    "points": null
+   }
+  ]
+ },
+ {
+  "sprintId": 8,
+  "start": "2012-03-26",
+  "end": "2012-04-09",
+  "tickets": [
+   {
+    "key": "JSWSERVER-3914",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4765",
+    "assigned": false,
+    "points": 13.0
+   },
+   {
+    "key": "JSWSERVER-4776",
+    "assigned": false,
+    "points": 13.0
+   },
+   {
+    "key": "JSWSERVER-4812",
+    "assigned": false,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4847",
+    "assigned": true,
+    "points": 0.0
+   },
+   {
+    "key": "JSWSERVER-4848",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4862",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4863",
+    "assigned": false,
+    "points": 20.0
+   },
+   {
+    "key": "JSWSERVER-4867",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4868",
+    "assigned": false,
+    "points": null
+   }
+  ]
+ },
+ {
+  "sprintId": 12,
+  "start": "2012-04-10",
+  "end": "2012-04-24",
+  "tickets": [
+   {
+    "key": "JSWSERVER-4776",
+    "assigned": false,
+    "points": 13.0
+   },
+   {
+    "key": "JSWSERVER-4803",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4812",
+    "assigned": true,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4862",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4863",
+    "assigned": false,
+    "points": 20.0
+   },
+   {
+    "key": "JSWSERVER-4885",
+    "assigned": true,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4897",
+    "assigned": false,
+    "points": null
+   },
+   {
+    "key": "JSWSERVER-4906",
+    "assigned": false,
+    "points": 2.0
+   },
+   {
+    "key": "JSWSERVER-4914",
+    "assigned": false,
+    "points": 8.0
+   },
+   {
+    "key": "JSWSERVER-4915",
+    "assigned": false,
+    "points": 13.0
+   },
+   {
+    "key": "JSWSERVER-4919",
+    "assigned": false,
+    "points": 13.0
+   },
+   {
+    "key": "JSWSERVER-4920",
+    "assigned": false,
+    "points": 5.0
+   },
+   {
+    "key": "JSWSERVER-4923",
+    "assigned": false,
+    "points": null
+   }
+  ]
+ }
+]

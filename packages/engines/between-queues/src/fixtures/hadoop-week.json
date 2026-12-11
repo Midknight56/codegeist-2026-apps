@@ -1,0 +1,84 @@
+{
+ "id": "hadoop",
+ "project": "HADOOP",
+ "from": "2019-05-06",
+ "to": "2019-05-12",
+ "snapshot": "2022-01",
+ "tickets": [
+  {
+   "key": "HADOOP-16295",
+   "created": "2019-05-06",
+   "type": "Sub-task",
+   "components": []
+  },
+  {
+   "key": "HADOOP-16296",
+   "created": "2019-05-06",
+   "type": "Sub-task",
+   "components": []
+  },
+  {
+   "key": "HADOOP-16297",
+   "created": "2019-05-06",
+   "type": "Sub-task",
+   "components": []
+  },
+  {
+   "key": "HADOOP-16298",
+   "created": "2019-05-06",
+   "type": "Improvement",
+   "components": [
+    "security"
+   ]
+  },
+  {
+   "key": "HADOOP-16300",
+   "created": "2019-05-07",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "HADOOP-16303",
+   "created": "2019-05-09",
+   "type": "Bug",
+   "components": [
+    "common",
+    "test"
+   ]
+  },
+  {
+   "key": "HADOOP-16304",
+   "created": "2019-05-09",
+   "type": "Bug",
+   "components": [
+    "test",
+    "util"
+   ]
+  },
+  {
+   "key": "HADOOP-16305",
+   "created": "2019-05-09",
+   "type": "Bug",
+   "components": [
+    "common"
+   ]
+  },
+  {
+   "key": "HADOOP-16308",
+   "created": "2019-05-10",
+   "type": "Sub-task",
+   "components": [
+    "fs/s3",
+    "test"
+   ]
+  },
+  {
+   "key": "HADOOP-16309",
+   "created": "2019-05-12",
+   "type": "Bug",
+   "components": [
+    "build"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "page": "https://marketplace.atlassian.com/apps/337462882/queue-coverage-for-jsm",
+ "how": "One GET of the public listing page with a browser user agent, no sign in, no /rest/ address. Only the facts below are kept, not the page.",
+ "read": "2026-12-10T05:57:57Z",
+ "status": 200,
+ "bytes": 256032,
+ "sha256": "458f4fdfb98d5aa0c624007ba9bb7653e13162f387c93cf488f646e3f2e5f2b3",
+ "facts": {
+  "name": "Queue Coverage for JSM",
+  "vendor": "ProfitSignal Labs",
+  "installs": "INSTALLS 1",
+  "version": "Version 3.1.0",
+  "releaseDate": "2026-10-27 (the page data: \"releaseDate\":\"2026-10-27T19:21:47Z\", \"version\":\"3.1.0\")",
+  "what it does, from its key highlights": "Choose 1 to 10 queues and active status categories. Compare up to 200 visible requests using your current Jira permissions. Project administrators record exclusion reasons. Fresh CSV exports."
+ }
+}

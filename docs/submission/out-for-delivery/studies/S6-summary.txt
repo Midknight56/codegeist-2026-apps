@@ -1,0 +1,163 @@
+Copy of docs/reports/out-for-delivery/studies/S6-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T14:41:24.098Z",
+ "questions": {
+  "linkToGitHub": "text ~ \"github.com\"",
+  "linkToGitHubOpen": "text ~ \"github.com\" AND statusCategory != Done",
+  "linkToGitHubLastYear": "text ~ \"github.com\" AND created >= \"2025-12-09\""
+ },
+ "sites": 17,
+ "totals": {
+  "linkToGitHub": {
+   "workItems": 1086592,
+   "sitesAnswered": 17
+  },
+  "linkToGitHubOpen": {
+   "workItems": 89424,
+   "sitesAnswered": 17
+  },
+  "linkToGitHubLastYear": {
+   "workItems": 124405,
+   "sitesAnswered": 17
+  }
+ },
+ "bySite": [
+  {
+   "site": "apache",
+   "url": "https://issues.apache.org/jira",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 387942,
+   "linkToGitHubOpen": 46180,
+   "linkToGitHubLastYear": 27082
+  },
+  {
+   "site": "redhat",
+   "url": "https://redhat.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 282781,
+   "linkToGitHubOpen": 21104,
+   "linkToGitHubLastYear": 46949
+  },
+  {
+   "site": "mongodb",
+   "url": "https://jira.mongodb.org",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 138465,
+   "linkToGitHubOpen": 7772,
+   "linkToGitHubLastYear": 16032
+  },
+  {
+   "site": "mariadb",
+   "url": "https://jira.mariadb.org",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 10671,
+   "linkToGitHubOpen": 1618,
+   "linkToGitHubLastYear": 1463
+  },
+  {
+   "site": "atlassian",
+   "url": "https://jira.atlassian.com",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 2268,
+   "linkToGitHubOpen": 587,
+   "linkToGitHubLastYear": 49
+  },
+  {
+   "site": "xwiki",
+   "url": "https://jira.xwiki.org",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 7887,
+   "linkToGitHubOpen": 1155,
+   "linkToGitHubLastYear": 1519
+  },
+  {
+   "site": "whamcloud",
+   "url": "https://jira.whamcloud.com",
+   "kind": "Data Center (exact total)",
+   "linkToGitHub": 528,
+   "linkToGitHubOpen": 84,
+   "linkToGitHubLastYear": 41
+  },
+  {
+   "site": "qt",
+   "url": "https://qt-project.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 8010,
+   "linkToGitHubOpen": 1618,
+   "linkToGitHubLastYear": 592
+  },
+  {
+   "site": "moodle",
+   "url": "https://moodle.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 38477,
+   "linkToGitHubOpen": 2583,
+   "linkToGitHubLastYear": 1976
+  },
+  {
+   "site": "liferay",
+   "url": "https://liferay.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 146645,
+   "linkToGitHubOpen": 2150,
+   "linkToGitHubLastYear": 18074
+  },
+  {
+   "site": "sonarsource",
+   "url": "https://sonarsource.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 9145,
+   "linkToGitHubOpen": 428,
+   "linkToGitHubLastYear": 4946
+  },
+  {
+   "site": "openmrs",
+   "url": "https://openmrs.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 15340,
+   "linkToGitHubOpen": 1047,
+   "linkToGitHubLastYear": 1418
+  },
+  {
+   "site": "percona",
+   "url": "https://perconadev.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 10645,
+   "linkToGitHubOpen": 1528,
+   "linkToGitHubLastYear": 1687
+  },
+  {
+   "site": "rubin",
+   "url": "https://rubinobs.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 14820,
+   "linkToGitHubOpen": 800,
+   "linkToGitHubLastYear": 1466
+  },
+  {
+   "site": "hibernate",
+   "url": "https://hibernate.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 6084,
+   "linkToGitHubOpen": 366,
+   "linkToGitHubLastYear": 363
+  },
+  {
+   "site": "onap",
+   "url": "https://lf-onap.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 735,
+   "linkToGitHubOpen": 73,
+   "linkToGitHubLastYear": 28
+  },
+  {
+   "site": "sakai",
+   "url": "https://sakaiproject.atlassian.net",
+   "kind": "Cloud (approximate count)",
+   "linkToGitHub": 6149,
+   "linkToGitHubOpen": 331,
+   "linkToGitHubLastYear": 720
+  }
+ ]
+}

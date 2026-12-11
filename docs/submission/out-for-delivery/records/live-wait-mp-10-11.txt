@@ -1,0 +1,90 @@
+Copy of docs/reports/out-for-delivery/live-wait-mp-10-11.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T17:17Z",
+ "note": "Two waiting work items made on the development site, in the ordinary project MP, with links to real public issues whose fix was merged on main but not released when read. The app set \"Upstream fix\" to Fixed at once. The scheduled check (every five minutes on the day this was read; every hour since 10 Dec 2026, with the 5 minute reads after a release queued between sweeps) wakes each one when its release reaches the registry. The wake, when it comes, is the app's comment on the work item and a \"woke 1\" check line in the Forge logs.",
+ "items": [
+  {
+   "made": "MP-10",
+   "linksFound": 1,
+   "ms": 14471,
+   "record": {
+    "key": "MP-10",
+    "project": "MP",
+    "created": "2026-12-09T12:16:30.400-0500",
+    "summary": "Waiting for uv: a failed resumed wheel download hides the server error",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test of a waiting work item: the fix is merged and not released yet (read 9 Dec 2026). Blocked by <a href=\"https://github.com/astral-sh/uv/issues/23576\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/astral-sh/uv/issues/23576</a>.</p>",
+    "description": "Live test of a waiting work item: the fix is merged and not released yet (read 9 Dec 2026). Blocked by https://github.com/astral-sh/uv/issues/23576.",
+    "flaggedNow": [
+     {
+      "value": "Impediment"
+     }
+    ],
+    "upstreamFix": "Fixed",
+    "comments": [],
+    "history": [
+     {
+      "at": "2026-12-09T12:16:43.430-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Fixed"
+     },
+     {
+      "at": "2026-12-09T12:16:31.884-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  },
+  {
+   "made": "MP-11",
+   "linksFound": 1,
+   "ms": 9034,
+   "record": {
+    "key": "MP-11",
+    "project": "MP",
+    "created": "2026-12-09T12:16:45.375-0500",
+    "summary": "Waiting for pnpm: minimumReleaseAgeExcludePrune ignored from environment variables",
+    "status": "Backlog",
+    "labels": [
+     "od-livewake"
+    ],
+    "assignee": null,
+    "descriptionHtml": "<p>Live test of a waiting work item: the fix is merged and not released yet (read 9 Dec 2026). Blocked by <a href=\"https://github.com/pnpm/pnpm/issues/18816\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/pnpm/pnpm/issues/18816</a>.</p>",
+    "description": "Live test of a waiting work item: the fix is merged and not released yet (read 9 Dec 2026). Blocked by https://github.com/pnpm/pnpm/issues/18816.",
+    "flaggedNow": [
+     {
+      "value": "Impediment"
+     }
+    ],
+    "upstreamFix": "Fixed",
+    "comments": [],
+    "history": [
+     {
+      "at": "2026-12-09T12:16:53.694-0500",
+      "by": "out-for-delivery",
+      "field": "Upstream fix",
+      "from": "",
+      "to": "Fixed"
+     },
+     {
+      "at": "2026-12-09T12:16:46.621-0500",
+      "by": "out-for-delivery",
+      "field": "Flagged",
+      "from": null,
+      "to": "Impediment"
+     }
+    ]
+   }
+  }
+ ]
+}

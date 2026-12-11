@@ -1,0 +1,847 @@
+{
+ "readOn": "2026-12-09",
+ "note": "Held out set. The first 120 permission texts of public Info.plist files found by GitHub code search (four usage keys, one file per project, in the order the search gave them), not from any project of the 98 text set. These are source files, not built archives. Labelled by hand by the author on the same line as the first set (weak: the text only restates the permission and gives no purpose a user could judge, or is empty), and committed before the rule was run on them. The rule was not changed after.",
+ "labelledBy": "the author",
+ "items": [
+  {
+   "id": 0,
+   "app": "monero-project/monero-gui",
+   "key": "NSCameraUsageDescription",
+   "text": "The camera is used to scan Monero QR codes.",
+   "label": "ok"
+  },
+  {
+   "id": 1,
+   "app": "dopebase/messenger-iOS-chat-swift-firestore",
+   "key": "NSCameraUsageDescription",
+   "text": "${PRODUCT_NAME} needs access to the camera to let you upload photos.",
+   "label": "ok"
+  },
+  {
+   "id": 2,
+   "app": "mssun/passforios",
+   "key": "NSCameraUsageDescription",
+   "text": "We need to access your camera for scanning QR codes.",
+   "label": "ok"
+  },
+  {
+   "id": 3,
+   "app": "mssun/passforios",
+   "key": "NSFaceIDUsageDescription",
+   "text": "Enable access to Face ID to unlock Pass.",
+   "label": "ok"
+  },
+  {
+   "id": 4,
+   "app": "amitv87/PiP",
+   "key": "NSCameraUsageDescription",
+   "text": "This app needs access to your camera to capture video",
+   "label": "ok"
+  },
+  {
+   "id": 5,
+   "app": "xodiosx/XoDos",
+   "key": "NSAppleEventsUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants to use AppleScript.",
+   "label": "weak"
+  },
+  {
+   "id": 6,
+   "app": "xodiosx/XoDos",
+   "key": "NSCalendarsUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your calendar data.",
+   "label": "weak"
+  },
+  {
+   "id": 7,
+   "app": "xodiosx/XoDos",
+   "key": "NSCameraUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your camera.",
+   "label": "weak"
+  },
+  {
+   "id": 8,
+   "app": "xodiosx/XoDos",
+   "key": "NSContactsUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your contacts.",
+   "label": "weak"
+  },
+  {
+   "id": 9,
+   "app": "xodiosx/XoDos",
+   "key": "NSLocationAlwaysUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your location information, even when not in use.",
+   "label": "weak"
+  },
+  {
+   "id": 10,
+   "app": "xodiosx/XoDos",
+   "key": "NSLocationUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your location information.",
+   "label": "weak"
+  },
+  {
+   "id": 11,
+   "app": "xodiosx/XoDos",
+   "key": "NSLocationWhenInUseUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your location information when in use.",
+   "label": "weak"
+  },
+  {
+   "id": 12,
+   "app": "xodiosx/XoDos",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your microphone.",
+   "label": "weak"
+  },
+  {
+   "id": 13,
+   "app": "xodiosx/XoDos",
+   "key": "NSRemindersUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants access to your reminders.",
+   "label": "weak"
+  },
+  {
+   "id": 14,
+   "app": "xodiosx/XoDos",
+   "key": "NSSystemAdministrationUsageDescription",
+   "text": "A process launched by APPLE_APPLICATION_NAME wants admin privileges.",
+   "label": "weak"
+  },
+  {
+   "id": 15,
+   "app": "nook-browser/Nook",
+   "key": "NSCameraUsageDescription",
+   "text": "Websites you allow can use your camera, for example for video calls.",
+   "label": "ok"
+  },
+  {
+   "id": 16,
+   "app": "nook-browser/Nook",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Websites you allow can use your microphone, for example for calls.",
+   "label": "ok"
+  },
+  {
+   "id": 17,
+   "app": "rharder/imagesnap",
+   "key": "NSCameraUsageDescription",
+   "text": "imagesnap needs camera access to capture photos from your webcam.",
+   "label": "ok"
+  },
+  {
+   "id": 18,
+   "app": "popshootjapan/WeiWallet-iOS",
+   "key": "NSCameraUsageDescription",
+   "text": "The camera is used by this app to process QR codes",
+   "label": "ok"
+  },
+  {
+   "id": 19,
+   "app": "finn-no/Finjinon",
+   "key": "NSCameraUsageDescription",
+   "text": "Taking photos for testing purposes",
+   "label": "ok"
+  },
+  {
+   "id": 20,
+   "app": "finn-no/Finjinon",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Taking photos for testing purposes",
+   "label": "ok"
+  },
+  {
+   "id": 21,
+   "app": "alienator88/Viz",
+   "key": "NSCameraUsageDescription",
+   "text": "Viz needs camera access to capture images for OCR text extraction and barcode scanning.",
+   "label": "ok"
+  },
+  {
+   "id": 22,
+   "app": "nuance-dev/Web",
+   "key": "NSCameraUsageDescription",
+   "text": "Web sites may request camera access for video calls and content creation.",
+   "label": "ok"
+  },
+  {
+   "id": 23,
+   "app": "nuance-dev/Web",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Web sites may request microphone access for voice calls and audio recording.",
+   "label": "ok"
+  },
+  {
+   "id": 24,
+   "app": "nuance-dev/Web",
+   "key": "NSLocationUsageDescription",
+   "text": "Web sites may request location access for maps and location-based services.",
+   "label": "ok"
+  },
+  {
+   "id": 25,
+   "app": "nuance-dev/Web",
+   "key": "NSDocumentsFolderUsageDescription",
+   "text": "Web sites may request access to save files to your Documents folder.",
+   "label": "ok"
+  },
+  {
+   "id": 26,
+   "app": "nuance-dev/Web",
+   "key": "NSDownloadsFolderUsageDescription",
+   "text": "Downloaded files are saved to your Downloads folder.",
+   "label": "ok"
+  },
+  {
+   "id": 27,
+   "app": "bipark/my_ollama_app",
+   "key": "NSCameraUsageDescription",
+   "text": "Use my camera for crack pictures",
+   "label": "ok"
+  },
+  {
+   "id": 28,
+   "app": "bipark/my_ollama_app",
+   "key": "NSLocationWhenInUseUsageDescription",
+   "text": "Use location information to store measurement locations",
+   "label": "ok"
+  },
+  {
+   "id": 29,
+   "app": "bipark/my_ollama_app",
+   "key": "NSLocationAlwaysAndWhenInUseUsageDescription",
+   "text": "Use location information to store measurement locations",
+   "label": "ok"
+  },
+  {
+   "id": 30,
+   "app": "bipark/my_ollama_app",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Use photo albums to save crack pictures",
+   "label": "ok"
+  },
+  {
+   "id": 31,
+   "app": "Nyanyan/Egaroucid",
+   "key": "NSCameraUsageDescription",
+   "text": "This app requires camera access to function properly.",
+   "label": "weak"
+  },
+  {
+   "id": 32,
+   "app": "Nyanyan/Egaroucid",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "This app requires microphone access to record sounds.",
+   "label": "ok"
+  },
+  {
+   "id": 33,
+   "app": "zfogg/ascii-chat",
+   "key": "NSCameraUsageDescription",
+   "text": "This app needs access to the camera to capture video frames.",
+   "label": "ok"
+  },
+  {
+   "id": 34,
+   "app": "zfogg/ascii-chat",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "ascii-chat uses your microphone for voice chat.",
+   "label": "ok"
+  },
+  {
+   "id": 35,
+   "app": "zfogg/ascii-chat",
+   "key": "NSLocalNetworkUsageDescription",
+   "text": "ascii-chat connects to video and voice chat peers on your local network.",
+   "label": "ok"
+  },
+  {
+   "id": 36,
+   "app": "guardianproject/orbot-apple",
+   "key": "NSCameraUsageDescription",
+   "text": "Needed to read bridge addresses from displayed QR codes.",
+   "label": "ok"
+  },
+  {
+   "id": 37,
+   "app": "chadaustin/is-it-snappy",
+   "key": "NSCameraUsageDescription",
+   "text": "To capture high frame rate videos.",
+   "label": "ok"
+  },
+  {
+   "id": 38,
+   "app": "chadaustin/is-it-snappy",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Captured videos are stored in the photo library.",
+   "label": "ok"
+  },
+  {
+   "id": 39,
+   "app": "ekke/ekkesSHAREexample",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "This App uses Photos",
+   "label": "weak"
+  },
+  {
+   "id": 40,
+   "app": "ekke/ekkesSHAREexample",
+   "key": "NSCameraUsageDescription",
+   "text": "This App needs access to your Camera.",
+   "label": "weak"
+  },
+  {
+   "id": 41,
+   "app": "nunchuk-io/nunchuk-desktop",
+   "key": "NSCameraUsageDescription",
+   "text": "Required for scanning QR codes",
+   "label": "ok"
+  },
+  {
+   "id": 42,
+   "app": "nunchuk-io/nunchuk-desktop",
+   "key": "NSBluetoothAlwaysUsageDescription",
+   "text": "App may access Bluetooth for device connectivity",
+   "label": "weak"
+  },
+  {
+   "id": 43,
+   "app": "twerdster/iPTAM",
+   "key": "NSCameraUsageDescription",
+   "text": "iPTAM uses camera images for visual tracking and mapping on this device.",
+   "label": "ok"
+  },
+  {
+   "id": 44,
+   "app": "yjmade/ios_camera_object_detection",
+   "key": "NSCameraUsageDescription",
+   "text": "",
+   "label": "weak"
+  },
+  {
+   "id": 45,
+   "app": "martynpekala/OpenLens",
+   "key": "NSCameraUsageDescription",
+   "text": "OpenLens uses the camera to scan QR codes for quick server connection setup.",
+   "label": "ok"
+  },
+  {
+   "id": 46,
+   "app": "martynpekala/OpenLens",
+   "key": "NSLocalNetworkUsageDescription",
+   "text": "OpenLens uses the local network to discover OpenCode servers via Bonjour.",
+   "label": "ok"
+  },
+  {
+   "id": 47,
+   "app": "frankschlegel/core-image-by-example",
+   "key": "NSCameraUsageDescription",
+   "text": "Please allow access to the camera.",
+   "label": "weak"
+  },
+  {
+   "id": 48,
+   "app": "ouxianghui/mediasoup-client",
+   "key": "NSCameraUsageDescription",
+   "text": "Needs camera for display of mirror option",
+   "label": "ok"
+  },
+  {
+   "id": 49,
+   "app": "ouxianghui/mediasoup-client",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Needs microphone for display of mirror option",
+   "label": "ok"
+  },
+  {
+   "id": 50,
+   "app": "adafruit/Adafruit-AR",
+   "key": "NSCameraUsageDescription",
+   "text": "This application will use the camera for Augmented Reality.",
+   "label": "ok"
+  },
+  {
+   "id": 51,
+   "app": "Akuma1tko/ChatGPT-WebView",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "This app uses your mic to support speech-to-text input.",
+   "label": "ok"
+  },
+  {
+   "id": 52,
+   "app": "Akuma1tko/ChatGPT-WebView",
+   "key": "NSCameraUsageDescription",
+   "text": "Camera access may be requested for image upload features.",
+   "label": "ok"
+  },
+  {
+   "id": 53,
+   "app": "Akuma1tko/ChatGPT-WebView",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Photo access may be used to upload media to ChatGPT.",
+   "label": "ok"
+  },
+  {
+   "id": 54,
+   "app": "latestchatty/latest-chatty-ios",
+   "key": "NSCameraUsageDescription",
+   "text": "Access is necessary to upload photos taken within the app to ChattyPics.",
+   "label": "ok"
+  },
+  {
+   "id": 55,
+   "app": "latestchatty/latest-chatty-ios",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Access is necessary to upload photos to ChattyPics.",
+   "label": "ok"
+  },
+  {
+   "id": 56,
+   "app": "meow-rs/meow-ios",
+   "key": "NSCameraUsageDescription",
+   "text": "meow uses the camera to scan Shadowsocks server QR codes.",
+   "label": "ok"
+  },
+  {
+   "id": 57,
+   "app": "rohithzmoi/Droidstar-DMR",
+   "key": "NSBluetoothAlwaysUsageDescription",
+   "text": "DroidStar uses Bluetooth to route audio to your wireless headset and to connect Bluetooth push-to-talk buttons.",
+   "label": "ok"
+  },
+  {
+   "id": 58,
+   "app": "rohithzmoi/Droidstar-DMR",
+   "key": "NSBluetoothPeripheralUsageDescription",
+   "text": "DroidStar uses Bluetooth for wireless headsets and push-to-talk buttons.",
+   "label": "ok"
+  },
+  {
+   "id": 59,
+   "app": "rohithzmoi/Droidstar-DMR",
+   "key": "NSCameraUsageDescription",
+   "text": "This app uses the microphone to transmit audio",
+   "label": "ok"
+  },
+  {
+   "id": 60,
+   "app": "rohithzmoi/Droidstar-DMR",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "DroidStar uses your microphone for Push-to-Talk voice transmission.",
+   "label": "ok"
+  },
+  {
+   "id": 61,
+   "app": "rohithzmoi/Droidstar-DMR",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "DroidStar uses on-device speech recognition for live transcription of incoming radio audio.",
+   "label": "ok"
+  },
+  {
+   "id": 62,
+   "app": "christophebedard/ipad-lidar2ros",
+   "key": "NSCameraUsageDescription",
+   "text": "The camera is used for augmenting reality.",
+   "label": "ok"
+  },
+  {
+   "id": 63,
+   "app": "Esri/arcgis-maps-sdk-swift-samples",
+   "key": "NSCameraUsageDescription",
+   "text": "This app uses augmented reality to overlay imagery over your real-world environment. Camera access is required for this functionality.",
+   "label": "ok"
+  },
+  {
+   "id": 64,
+   "app": "Esri/arcgis-maps-sdk-swift-samples",
+   "key": "NSLocationUsageDescription",
+   "text": "Your location is used to show your position on the map on Mac Catalyst.",
+   "label": "ok"
+  },
+  {
+   "id": 65,
+   "app": "Esri/arcgis-maps-sdk-swift-samples",
+   "key": "NSLocationWhenInUseUsageDescription",
+   "text": "Your location is used to show your position on the map.",
+   "label": "ok"
+  },
+  {
+   "id": 66,
+   "app": "Esri/arcgis-maps-sdk-swift-samples",
+   "key": "NSPhotoLibraryAddUsageDescription",
+   "text": "This app exports map screenshots to the photo library.",
+   "label": "ok"
+  },
+  {
+   "id": 67,
+   "app": "10xChengTu/Mux0",
+   "key": "NSAppleEventsUsageDescription",
+   "text": "Mux0 lets terminal sessions and the apps they launch send automation events to other apps.",
+   "label": "ok"
+  },
+  {
+   "id": 68,
+   "app": "10xChengTu/Mux0",
+   "key": "NSAudioCaptureUsageDescription",
+   "text": "Mux0 lets terminal sessions and the apps they launch capture system audio.",
+   "label": "ok"
+  },
+  {
+   "id": 69,
+   "app": "10xChengTu/Mux0",
+   "key": "NSCameraUsageDescription",
+   "text": "Mux0 lets terminal sessions and the apps they launch use the camera.",
+   "label": "ok"
+  },
+  {
+   "id": 70,
+   "app": "10xChengTu/Mux0",
+   "key": "NSDesktopFolderUsageDescription",
+   "text": "Mux0 needs access so terminal sessions can read and write files on your Desktop.",
+   "label": "ok"
+  },
+  {
+   "id": 71,
+   "app": "10xChengTu/Mux0",
+   "key": "NSDocumentsFolderUsageDescription",
+   "text": "Mux0 needs access so terminal sessions can read and write files in your Documents folder.",
+   "label": "ok"
+  },
+  {
+   "id": 72,
+   "app": "10xChengTu/Mux0",
+   "key": "NSDownloadsFolderUsageDescription",
+   "text": "Mux0 needs access so terminal sessions can read and write files in your Downloads folder.",
+   "label": "ok"
+  },
+  {
+   "id": 73,
+   "app": "10xChengTu/Mux0",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Mux0 lets terminal sessions and the apps they launch use the microphone.",
+   "label": "ok"
+  },
+  {
+   "id": 74,
+   "app": "10xChengTu/Mux0",
+   "key": "NSNetworkVolumesUsageDescription",
+   "text": "Mux0 needs access so terminal sessions can read and write files on mounted network volumes.",
+   "label": "ok"
+  },
+  {
+   "id": 75,
+   "app": "10xChengTu/Mux0",
+   "key": "NSRemovableVolumesUsageDescription",
+   "text": "Mux0 needs access so terminal sessions can read and write files on removable volumes.",
+   "label": "ok"
+  },
+  {
+   "id": 76,
+   "app": "psmokotnin/osm",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Audio measurement",
+   "label": "ok"
+  },
+  {
+   "id": 77,
+   "app": "jpush/jchat-swift",
+   "key": "NSPhotoLibraryAddUsageDescription",
+   "text": "",
+   "label": "weak"
+  },
+  {
+   "id": 78,
+   "app": "jpush/jchat-swift",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "",
+   "label": "weak"
+  },
+  {
+   "id": 79,
+   "app": "superpoweredSDK/SuperpoweredLatency",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "To measure the round-trip audio latency.",
+   "label": "ok"
+  },
+  {
+   "id": 80,
+   "app": "kofigumbs/typebeat",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Record audio for playback",
+   "label": "ok"
+  },
+  {
+   "id": 81,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSAppleMusicUsageDescription",
+   "text": "Scripts can play music.",
+   "label": "ok"
+  },
+  {
+   "id": 82,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSCalendarsUsageDescription",
+   "text": "Allow scripts to access your calendar.",
+   "label": "weak"
+  },
+  {
+   "id": 83,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSCameraUsageDescription",
+   "text": "Allow camera usage if you want to allow scripts accessing to it. The app itself doesn't require photo library access.",
+   "label": "weak"
+  },
+  {
+   "id": 84,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSContactsUsageDescription",
+   "text": "Allow contacts usage if you want to allow scripts to use them.",
+   "label": "weak"
+  },
+  {
+   "id": 85,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSLocalNetworkUsageDescription",
+   "text": "Connect with other devices with the multipeer module.",
+   "label": "ok"
+  },
+  {
+   "id": 86,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSLocationWhenInUseUsageDescription",
+   "text": "Scripts can access location.",
+   "label": "weak"
+  },
+  {
+   "id": 87,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Allow microphone usage if you want to allow scripts accessing to it. The app itself doesn't require access to the microphone.",
+   "label": "weak"
+  },
+  {
+   "id": 88,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSPhotoLibraryAddUsageDescription",
+   "text": "Allow photo library usage if you want to allow scripts accessing to it or if you want to save Matplotlib figures. The app itself doesn't require photo library access.",
+   "label": "ok"
+  },
+  {
+   "id": 89,
+   "app": "ColdGrub1384/Pyto",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Allow photo library usage if you want to allow scripts accessing to it. The app itself doesn't require photo library access.",
+   "label": "weak"
+  },
+  {
+   "id": 90,
+   "app": "CsoundQt/CsoundQt",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Used for audio input of Csound files",
+   "label": "ok"
+  },
+  {
+   "id": 91,
+   "app": "TarunTomar122/better-voice",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "BetterVoice records your voice while you describe screen changes.",
+   "label": "ok"
+  },
+  {
+   "id": 92,
+   "app": "TarunTomar122/better-voice",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "BetterVoice uses local transcription to turn your voice into text.",
+   "label": "ok"
+  },
+  {
+   "id": 93,
+   "app": "TarunTomar122/better-voice",
+   "key": "NSScreenCaptureUsageDescription",
+   "text": "BetterVoice captures the screen areas you circle while recording.",
+   "label": "ok"
+  },
+  {
+   "id": 94,
+   "app": "Arthur-Ficial/apfel-gui",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "apfel-gui needs microphone access for voice input (speech-to-text).",
+   "label": "ok"
+  },
+  {
+   "id": 95,
+   "app": "Arthur-Ficial/apfel-gui",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "apfel-gui needs speech recognition access for voice input.",
+   "label": "ok"
+  },
+  {
+   "id": 96,
+   "app": "ooper-shlab/aurioTouch2.0-Swift",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "aurioTouch uses the Microphone for audio input.",
+   "label": "ok"
+  },
+  {
+   "id": 97,
+   "app": "Aayush9029/petal",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Petal records audio while you hold your push-to-talk shortcut.",
+   "label": "ok"
+  },
+  {
+   "id": 98,
+   "app": "Aayush9029/petal",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "Petal uses Apple Speech to transcribe recordings on supported Macs.",
+   "label": "ok"
+  },
+  {
+   "id": 99,
+   "app": "google-gemini/jot-gemini-transcribe-macOS",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Jot records audio while you hold the dictation key, so it can transcribe what you say.",
+   "label": "ok"
+  },
+  {
+   "id": 100,
+   "app": "rselbach/jabber",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Jabber uses your microphone to capture audio for local speech-to-text transcription. Audio is processed entirely on your device and never leaves your Mac.",
+   "label": "ok"
+  },
+  {
+   "id": 101,
+   "app": "rselbach/jabber",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "Jabber uses Apple's built-in speech recognition to transcribe your audio on-device when the Apple Speech model is selected.",
+   "label": "ok"
+  },
+  {
+   "id": 102,
+   "app": "elslooo/guitar-tuner",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "We use the microphone to help you tune your guitar.",
+   "label": "ok"
+  },
+  {
+   "id": 103,
+   "app": "mazdak/AudioWhisper",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "AudioWhisper needs access to your microphone to record audio for transcription.",
+   "label": "ok"
+  },
+  {
+   "id": 104,
+   "app": "leonardob8777-bit/Eagle",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Eagle uses a four-second sound sample to generate visual artwork locally, then deletes the recording.",
+   "label": "ok"
+  },
+  {
+   "id": 105,
+   "app": "corlinp/voibe",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Voibe needs access to your microphone to transcribe your speech.",
+   "label": "ok"
+  },
+  {
+   "id": 106,
+   "app": "yetone/voice-input-dist",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "VoiceInput needs microphone access to record your speech for transcription.",
+   "label": "ok"
+  },
+  {
+   "id": 107,
+   "app": "yetone/voice-input-dist",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "VoiceInput uses speech recognition to convert your voice to text.",
+   "label": "ok"
+  },
+  {
+   "id": 108,
+   "app": "writingmate/aidictation",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "WhisperMate needs access to your microphone to record audio for transcription.",
+   "label": "ok"
+  },
+  {
+   "id": 109,
+   "app": "planetary-social/nos",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "Nos uses the microphone when you are record a video from within the app.",
+   "label": "ok"
+  },
+  {
+   "id": 110,
+   "app": "dtinth/transcribe",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "The app converts YOUR speech to text.",
+   "label": "ok"
+  },
+  {
+   "id": 111,
+   "app": "dtinth/transcribe",
+   "key": "NSSpeechRecognitionUsageDescription",
+   "text": "The app converts speech to text.",
+   "label": "ok"
+  },
+  {
+   "id": 112,
+   "app": "gurushida/mnemophonix",
+   "key": "NSMicrophoneUsageDescription",
+   "text": "This application needs access to the microphone",
+   "label": "weak"
+  },
+  {
+   "id": 113,
+   "app": "IngmarStein/Monolingual",
+   "key": "NSCalendarsUsageDescription",
+   "text": "Allow this to clean up your unneeded files.",
+   "label": "ok"
+  },
+  {
+   "id": 114,
+   "app": "IngmarStein/Monolingual",
+   "key": "NSContactsUsageDescription",
+   "text": "Allow this to clean up your unneeded files.",
+   "label": "ok"
+  },
+  {
+   "id": 115,
+   "app": "IngmarStein/Monolingual",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Allow this to clean up your unneeded files.",
+   "label": "ok"
+  },
+  {
+   "id": 116,
+   "app": "IngmarStein/Monolingual",
+   "key": "NSRemindersUsageDescription",
+   "text": "Allow this to clean up your unneeded files.",
+   "label": "ok"
+  },
+  {
+   "id": 117,
+   "app": "youstanzr/YouTag",
+   "key": "NSDocumentsDirectoryUsageDescription",
+   "text": "This app needs access to your media files to add them to your library.",
+   "label": "ok"
+  },
+  {
+   "id": 118,
+   "app": "youstanzr/YouTag",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "This app needs access to your media files to add them to your library.",
+   "label": "ok"
+  },
+  {
+   "id": 119,
+   "app": "FuzzyIdeas/Clop",
+   "key": "NSPhotoLibraryUsageDescription",
+   "text": "Clop needs access to your Photos library to retrieve full-resolution images copied from Photos.app",
+   "label": "ok"
+  }
+ ]
+}

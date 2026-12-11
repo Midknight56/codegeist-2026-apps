@@ -1,0 +1,57 @@
+# forge logs -e development --since 8h -n 1000 --grouped, read 9 Dec 2026 at 9:45 PM UTC (tools/forge.sh, Forge CLI 16.1.0).
+# "guard site" is the run a saved filter edit starts; "watch site" is the hourly run. "at" is when the run started; the line is logged when it ends.
+# The first filter edit run, which PROOF.md labels "first run" and the frames in film/guard-live show (site time is UTC minus 5): the edit to a passing rule at 2026-12-09T15:26:50.795Z (warned 0, 10:26 AM site time) and the edit back at 2026-12-09T15:27:27.218Z (warned 1, 10:27 AM site time; the frames read "checked at once, Dec 9, 10:27 AM"). The other guard lines that afternoon are more edits of the same filter. The second filter edit run (still 30, naming BQ-12) is under its own header below.
+
+invocation: 0a86f98e-1e5f-4db2-88e0-ddefaa51095e
+INFO    20:56:20.069Z watch site: {"at":"2026-12-09T20:56:20.069Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":4589}
+
+invocation: ff60e7ee-6ca5-48eb-826a-2bc4f8206f0a
+INFO    19:56:21.862Z watch site: {"at":"2026-12-09T19:56:21.862Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":6170}
+
+invocation: 3afc559c-0e27-4f3f-b2ab-869c70f18a32
+INFO    18:56:18.548Z watch site: {"at":"2026-12-09T18:56:18.548Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":3488}
+
+invocation: 55667e48-b668-416f-8378-51fe3bdbedf3
+INFO    17:56:19.985Z watch site: {"at":"2026-12-09T17:56:19.984Z","owners":1,"checked":2,"passed":0,"failed":2,"unread":0,"stopped":false,"ms":4071}
+
+invocation: edb5ca5a-8532-4ba7-8e2b-0fb0174a6e7d
+INFO    16:56:18.406Z watch site: {"at":"2026-12-09T16:56:18.406Z","owners":1,"checked":1,"passed":0,"failed":1,"unread":0,"stopped":false,"ms":2582}
+
+invocation: a6c5465e-6a09-4ebd-bba6-0d8ca16e7c7f
+INFO    15:44:39.358Z watch site: {"at":"2026-12-09T15:44:39.357Z","owners":1,"checked":1,"passed":0,"failed":1,"unread":0,"stopped":false,"ms":2754}
+
+invocation: 8864259d-29ee-4a30-bcf3-40cea41a8196
+INFO    15:33:18.141Z guard site: {"filter":"10316","checked":1,"warned":1,"at":"2026-12-09T15:33:15.499Z"}
+
+invocation: c059dda5-74d8-40a6-a52f-51ac7b5b55a0
+INFO    15:32:23.092Z guard site: {"filter":"10316","checked":1,"warned":1,"at":"2026-12-09T15:32:20.102Z"}
+
+invocation: 7c907c16-4ec0-4c1f-be74-76f4ddc532ad
+INFO    15:27:29.939Z guard site: {"filter":"10316","checked":1,"warned":1,"at":"2026-12-09T15:27:27.218Z"}
+
+invocation: 4db4c472-5ecf-4b75-9613-672594a416ee
+INFO    15:26:52.897Z guard site: {"filter":"10316","checked":1,"warned":0,"at":"2026-12-09T15:26:50.795Z"}
+
+invocation: 9068b7f9-3c49-4347-821d-1a911df03b56
+INFO    15:24:42.097Z guard site: {"filter":"10316","checked":1,"warned":1,"at":"2026-12-09T15:24:39.756Z"}
+
+invocation: e401891d-0bee-49bd-99dd-ac739a8786d5
+INFO    15:21:55.503Z guard site: {"filter":"10316","checked":1,"warned":0,"at":"2026-12-09T15:21:53.242Z"}
+
+invocation: 5f83c583-b685-4bd9-beeb-d64c7bc3a21b
+INFO    15:17:07.150Z guard site: {"filter":"10316","checked":1,"warned":0,"at":"2026-12-09T15:17:06.081Z"}
+
+invocation: ed427548-22ad-4ba6-89fc-045ede30e85e
+INFO    15:16:26.486Z guard site: {"filter":"10316","checked":1,"warned":0,"at":"2026-12-09T15:16:24.380Z"}
+
+invocation: 31ff05b6-94dc-4cd3-a00e-abcced568f39
+INFO    15:05:58.519Z watch site: {"at":"2026-12-09T15:05:58.517Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":555}
+
+invocation: c3a38425-d49c-4c42-a252-47a079b96e82
+INFO    14:05:59.309Z watch site: {"at":"2026-12-09T14:05:59.308Z","owners":0,"checked":0,"passed":0,"failed":0,"unread":0,"stopped":false,"ms":576}
+
+
+# Second filter edit run (still 30), read with forge logs on 9 Dec 2026: filter 10323 is "BQ every other component", made again for this run
+INFO    2026-12-09T23:43:02.059Z 19f04f2d-c379-4e84-a517-a9e976eba372 guard site: {"filter":"10323","checked":1,"warned":1,"at":"2026-12-09T23:42:59.463Z"}
+INFO    2026-12-09T23:43:52.916Z d86a8d37-533e-4874-92b6-5b87d553c348 guard site: {"filter":"10323","checked":1,"warned":0,"at":"2026-12-09T23:43:50.724Z"}
+INFO    2026-12-09T23:44:29.896Z cd8b6931-88a5-4ace-9eb6-8dbfc9336081 guard site: {"filter":"10323","checked":1,"warned":1,"at":"2026-12-09T23:44:28.245Z"}

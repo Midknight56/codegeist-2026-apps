@@ -1,0 +1,73 @@
+{
+ "site": "issues.apache.org/jira",
+ "read": "2026-12-09T09:40:16.771183+00:00",
+ "counts": [
+  {
+   "jql": "project = HADOOP AND component = common AND component = fs",
+   "total": 22
+  },
+  {
+   "jql": "project = HADOOP AND component = fs AND component != common",
+   "total": 1237
+  },
+  {
+   "jql": "project = HADOOP AND component = fs",
+   "total": 1259
+  },
+  {
+   "jql": "project = HADOOP AND component = fs AND component not in (common)",
+   "total": 1237
+  },
+  {
+   "jql": "project = HADOOP AND component = fs AND NOT (component = common)",
+   "total": 1237
+  },
+  {
+   "jql": "project = HADOOP AND labels = pull-request-available AND labels = newbie",
+   "total": 16
+  },
+  {
+   "jql": "project = HADOOP AND labels = newbie AND labels != pull-request-available",
+   "total": 345
+  },
+  {
+   "jql": "project = HADOOP AND labels = newbie",
+   "total": 361
+  },
+  {
+   "jql": "project = HADOOP AND fixVersion = 3.3.6 AND fixVersion = 3.4.0",
+   "total": 52
+  },
+  {
+   "jql": "project = HADOOP AND fixVersion = 3.4.0 AND fixVersion != 3.3.6",
+   "total": 767
+  },
+  {
+   "jql": "project = HADOOP AND fixVersion = 3.4.0",
+   "total": 819
+  }
+ ],
+ "checks": [
+  {
+   "field": "component",
+   "both": 22,
+   "not_equal": 1237,
+   "whole": 1259,
+   "does_not_contain": true
+  },
+  {
+   "field": "labels",
+   "both": 16,
+   "not_equal": 345,
+   "whole": 361,
+   "does_not_contain": true
+  },
+  {
+   "field": "fixVersion",
+   "both": 52,
+   "not_equal": 767,
+   "whole": 819,
+   "does_not_contain": true
+  }
+ ]
+}

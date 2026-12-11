@@ -1,0 +1,43 @@
+{
+ "what": "Run times of Step Out's functions on our own site (production), from Forge's own metrics: Atlassian GraphQL API, ecosystem.forgeMetrics(appId).latencyBuckets grouped by function.",
+ "how": "Forge gives run times only in buckets, so the mean takes the middle of each bucket; low and high take its ends. One GB second is memory in GB times seconds; the app has 256 MB.",
+ "from": "2026-12-03T02:37:41Z",
+ "to": "2026-12-10T02:37:41Z",
+ "memoryMB": 256,
+ "oneAutomaticCheckOfANewWorkItem": {
+  "parts": [
+   "on-issue-changed",
+   "warn-approvers"
+  ],
+  "gbSecondsMid": 0.65,
+  "gbSecondsLow": 0.43,
+  "gbSecondsHigh": 0.88
+ },
+ "functions": {
+  "on-issue-changed": {
+   "runs": 220,
+   "buckets": {
+    "0.15": 71,
+    "0.5": 71,
+    "1": 21,
+    "2": 57
+   },
+   "secondsLow": 0.36,
+   "secondsMid": 0.59,
+   "secondsHigh": 0.82,
+   "gbSecondsPerRunMid": 0.15
+  },
+  "warn-approvers": {
+   "runs": 118,
+   "buckets": {
+    "1": 27,
+    "2": 37,
+    "4": 54
+   },
+   "secondsLow": 1.34,
+   "secondsMid": 2.01,
+   "secondsHigh": 2.69,
+   "gbSecondsPerRunMid": 0.5
+  }
+ }
+}

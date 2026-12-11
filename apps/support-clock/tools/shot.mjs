@@ -1,0 +1,78 @@
+// Takes pictures of the Custom UI built with `vite build --mode mock` (a fake backend), in a headless browser.
+// No window opens and nothing plays. Usage: node tools/shot.mjs <out folder>
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright-core';
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'static', 'desk', 'build-mock');
+const out = path.resolve(process.argv[2] ?? 'shots');
+fs.mkdirSync(out, { recursive: true });
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
+const server = http.createServer((req, res) => {
+  const f = path.join(root, req.url === '/' ? 'index.html' : req.url.split('?')[0]);
+  if (!fs.existsSync(f)) { res.writeHead(404); res.end(); return; }
+  res.writeHead(200, { 'content-type': types[path.extname(f)] ?? 'application/octet-stream' });
+  fs.createReadStream(f).pipe(res);
+});
+await new Promise((r) => server.listen(0, r));
+const url = `http://127.0.0.1:${server.address().port}/`;
+const base = path.join(process.env.LOCALAPPDATA, 'ms-playwright');
+const shell = fs.readdirSync(base).filter((d) => d.startsWith('chromium_headless_shell-')).sort().pop();
+const exe = path.join(base, shell, 'chrome-headless-shell-win64', 'chrome-headless-shell.exe');
+const browser = await chromium.launch({ executablePath: exe, args: ['--mute-audio'] });
+const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
+const errors = [];
+page.on('pageerror', (e) => errors.push(e.message));
+page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+const shot = (n) => page.screenshot({ path: path.join(out, n), fullPage: true });
+await page.goto(url);
+await page.getByText('Load the starter data').waitFor();
+await shot('01-first-run.png');
+await page.getByText('Load the starter data').click();
+await page.locator('.headline', { hasText: '61 components' }).waitFor();
+console.log('headline:', await page.locator('.headline').innerText());
+await shot('02-board.png');
+await page.locator('.card-mini', { hasText: 'Node.js 20 on the billing service' }).click();
+await page.locator('.bigdate', { hasText: 'Support ended on 30 Apr 2026' }).waitFor();
+console.log('card:', await page.locator('.bigdate').innerText());
+await shot('03-red-card.png');
+await page.getByRole('button', { name: 'Exception', exact: true }).click();
+await page.getByPlaceholder('Reason').fill('Vendor patch lands in Q1');
+await page.locator('.detail input[type=date]').fill('2027-03-01');
+await page.getByRole('button', { name: 'Save the exception' }).click();
+await page.locator('.bigdate', { hasText: 'approved by Dana Okafor' }).waitFor();
+console.log('after exception:', await page.locator('.bigdate').innerText());
+await shot('04-exception.png');
+await page.getByRole('button', { name: 'Close' }).first().click();
+await page.locator('input[type=date]').first().fill('2027-03-15');
+await page.locator('.headline', { hasText: 'components' }).waitFor();
+await page.locator('.card-mini', { hasText: 'Node.js 20 on the billing service' }).click();
+await page.locator('.bigdate', { hasText: 'The exception ended' }).waitFor();
+console.log('moved past the end date:', await page.locator('.bigdate').innerText());
+await shot('05-as-of-moved.png');
+await page.getByRole('button', { name: 'Close' }).first().click();
+await page.getByRole('button', { name: 'Add', exact: true }).click();
+await page.getByPlaceholder(/postgres 13/).fill('postgres 13');
+await page.getByRole('button', { name: 'Look it up' }).click();
+await page.getByText(/Support ended on 13 Nov 2025/).waitFor();
+await shot('06-add-typed.png');
+await page.getByPlaceholder('Drop a table here: Component, Product, Version, Owner').fill(['Component,Product,Version,Owner', 'Billing,node,20.11,Platform', 'Search,Nod,20,Data', 'Mail,pg,13,IT'].join(String.fromCharCode(10)));
+await page.getByRole('button', { name: 'Read the table' }).click();
+await page.getByText('Did you mean Node.js?').waitFor();
+await shot('07-add-table.png');
+await page.getByRole('button', { name: 'Exceptions', exact: true }).click();
+await shot('08-exceptions.png');
+await page.getByRole('button', { name: 'List', exact: true }).click();
+await shot('09-list.png');
+await page.getByRole('button', { name: 'Settings', exact: true }).click();
+await page.getByRole('button', { name: 'Remove the starter data' }).click();
+await page.getByRole('button', { name: 'Yes, remove it' }).click();
+await page.getByText(/^Removed /).waitFor();
+console.log('removal:', await page.locator('.banner.ok').innerText());
+await shot('10-removed.png');
+console.log('page errors:', errors.length ? errors : 'none');
+await browser.close();
+server.close();
+

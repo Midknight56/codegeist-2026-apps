@@ -1,0 +1,170 @@
+Copy of apps/out-for-delivery/server/examples-saved.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T16:11:45.286Z",
+ "routes": [
+  {
+   "asked": "https://github.com/pydantic/pydantic/issues/13993",
+   "url": "https://github.com/pydantic/pydantic/issues/13993",
+   "target": {
+    "host": "github",
+    "owner": "pydantic",
+    "repo": "pydantic",
+    "number": 13993
+   },
+   "kind": "issue",
+   "title": "model_json_schema() does not honor by_alias=True for validation",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-10-14T08:19:49Z",
+   "fixed": {
+    "at": "2026-10-14T14:18:48Z",
+    "commit": "44d5e1e8fc8198ecd0083a00a05e099aba0423ab",
+    "pull": 13997,
+    "how": "pull"
+   },
+   "released": {
+    "tag": "v2.14.2",
+    "at": "2026-10-29T16:40:12Z",
+    "url": "https://github.com/pydantic/pydantic/releases/tag/v2.14.2",
+    "prerelease": false,
+    "how": "notes",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "pydantic",
+    "version": "2.14.2",
+    "at": "2026-10-29T16:37:10.181777Z",
+    "url": "https://pypi.org/project/pydantic/2.14.2/"
+   },
+   "registryNote": null,
+   "notHeldBy": [
+    "v1.10.27"
+   ],
+   "notes": [
+    "The notes of v2.14.2 name pull request 13997. The fix was copied to that release line."
+   ],
+   "readAt": "2026-12-09T16:11:32.232Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+   "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+   "target": {
+    "host": "osv",
+    "id": "GHSA-fmp2-7mgr-gp5h"
+   },
+   "kind": "advisory",
+   "title": "filelock: Planted Windows path prevents private soft-lock recovery",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-12-04T22:51:31Z",
+   "fixed": {
+    "at": "2026-11-22T02:15:01.667618Z",
+    "commit": null,
+    "pull": null,
+    "how": "version"
+   },
+   "released": null,
+   "registry": {
+    "system": "pypi",
+    "name": "filelock",
+    "version": "4.3.0",
+    "at": "2026-11-22T02:15:01.667618Z",
+    "url": "https://pypi.org/project/filelock/4.3.0/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T16:09:23.375Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/vitejs/vite/issues/24322",
+   "url": "https://github.com/vitejs/vite/pull/24322",
+   "target": {
+    "host": "github",
+    "owner": "vitejs",
+    "repo": "vite",
+    "number": 24322
+   },
+   "kind": "pull",
+   "title": "fix(preview): close the preview server when it fails to start",
+   "stop": "fixed",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-12-05T13:45:40Z",
+   "fixed": {
+    "at": "2026-12-09T05:16:28Z",
+    "commit": "f6409546af8c321e4c70bd8dbe2fa5391a529981",
+    "pull": 24322,
+    "how": "merged"
+   },
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [
+    "Fixed on 9 Dec 2026. Not in a release yet."
+   ],
+   "readAt": "2026-12-09T16:11:45.286Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/microsoft/TypeScript/issues/63769",
+   "url": "https://github.com/microsoft/TypeScript/issues/63769",
+   "target": {
+    "host": "github",
+    "owner": "microsoft",
+    "repo": "TypeScript",
+    "number": 63769
+   },
+   "kind": "issue",
+   "title": "Yarn PnP",
+   "stop": "reported",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2025-03-11T15:06:49Z",
+   "fixed": null,
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T16:11:38.206Z",
+   "couldNotRead": null
+  }
+ ],
+ "history": [
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": {
+    "tooFew": false,
+    "count": 30,
+    "medianDays": 7,
+    "lowDays": 4,
+    "highDays": 9,
+    "lastDaysAgo": 1
+   },
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": {
+    "tooFew": false,
+    "cases": 84,
+    "inHundred": 2
+   }
+  }
+ ]
+}

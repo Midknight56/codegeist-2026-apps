@@ -1,0 +1,583 @@
+Copy of apps/out-for-delivery/server/busy-saved.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T17:30:00Z",
+ "cases": [
+  "aiohttp-13830",
+  "pydantic-13993",
+  "trimesh-2488",
+  "gitlab-ase-2056",
+  "filelock-ghsa",
+  "cobra-2228",
+  "clap-6454",
+  "mockito-3819",
+  "vite-24322",
+  "rails-58875",
+  "sdl-10202",
+  "typescript-19573",
+  "typescript-63769"
+ ],
+ "routes": [
+  {
+   "asked": "https://github.com/aio-libs/aiohttp/issues/13830",
+   "url": "https://github.com/aio-libs/aiohttp/pull/13830",
+   "target": {
+    "host": "github",
+    "owner": "aio-libs",
+    "repo": "aiohttp",
+    "number": 13830
+   },
+   "kind": "pull",
+   "title": "Fix secure shared cookie",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-09-27T18:15:03Z",
+   "fixed": {
+    "at": "2026-09-27T19:36:59Z",
+    "commit": "e11d2836203a21bec59095498e578d37801027e7",
+    "pull": 13830,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "v3.14.4",
+    "at": "2026-10-05T17:34:36Z",
+    "url": "https://github.com/aio-libs/aiohttp/releases/tag/v3.14.4",
+    "prerelease": false,
+    "how": "notes",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "aiohttp",
+    "version": "3.14.4",
+    "at": "2026-10-05T17:37:45.079081Z",
+    "url": "https://pypi.org/project/aiohttp/3.14.4/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [
+    "The notes of v3.14.4 name pull request 13830. The fix was copied to that release line."
+   ],
+   "readAt": "2026-12-09T17:18:51.836Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/pydantic/pydantic/issues/13993",
+   "url": "https://github.com/pydantic/pydantic/issues/13993",
+   "target": {
+    "host": "github",
+    "owner": "pydantic",
+    "repo": "pydantic",
+    "number": 13993
+   },
+   "kind": "issue",
+   "title": "model_json_schema() does not honor by_alias=True for validation",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-10-14T08:19:49Z",
+   "fixed": {
+    "at": "2026-10-14T14:18:48Z",
+    "commit": "44d5e1e8fc8198ecd0083a00a05e099aba0423ab",
+    "pull": 13997,
+    "how": "pull"
+   },
+   "released": {
+    "tag": "v2.14.2",
+    "at": "2026-10-29T16:40:12Z",
+    "url": "https://github.com/pydantic/pydantic/releases/tag/v2.14.2",
+    "prerelease": false,
+    "how": "notes",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "pydantic",
+    "version": "2.14.2",
+    "at": "2026-10-29T16:37:10.181777Z",
+    "url": "https://pypi.org/project/pydantic/2.14.2/"
+   },
+   "registryNote": null,
+   "notHeldBy": [
+    "v1.10.27"
+   ],
+   "notes": [
+    "The notes of v2.14.2 name pull request 13997. The fix was copied to that release line."
+   ],
+   "readAt": "2026-12-09T16:11:32.232Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/mikedh/trimesh/issues/2488",
+   "url": "https://github.com/mikedh/trimesh/issues/2488",
+   "target": {
+    "host": "github",
+    "owner": "mikedh",
+    "repo": "trimesh",
+    "number": 2488
+   },
+   "kind": "issue",
+   "title": "Error calling projected with very niche inputs",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2025-12-01T17:16:14Z",
+   "fixed": {
+    "at": "2025-12-07T00:05:10Z",
+    "commit": "ef164d5f72ccdb4f558d5d5f606dbae376c9fa56",
+    "pull": null,
+    "how": "commit"
+   },
+   "released": {
+    "tag": "4.10.1",
+    "at": "2025-12-07T00:39:15Z",
+    "url": "https://github.com/mikedh/trimesh/releases/tag/4.10.1",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "trimesh",
+    "version": "4.10.1",
+    "at": "2025-12-07T00:39:04.086819Z",
+    "url": "https://pypi.org/project/trimesh/4.10.1/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-08T18:30:02.879Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://gitlab.com/ase/ase/-/issues/2056",
+   "url": "https://gitlab.com/ase/ase/-/work_items/2056",
+   "target": {
+    "host": "gitlab",
+    "project": "ase/ase",
+    "number": 2056,
+    "mr": false
+   },
+   "kind": "issue",
+   "title": "Atoms.copy shallow-copies nested info metadata",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-10-29T17:29:54.080Z",
+   "fixed": {
+    "at": "2026-11-11T15:09:31.542Z",
+    "commit": "93ba056edd2f98aa09952601cd66f611183b7567",
+    "pull": 4325,
+    "how": "pull"
+   },
+   "released": {
+    "tag": "3.30.0",
+    "at": "2026-11-27T14:18:08.000Z",
+    "url": "https://gitlab.com/ase/ase/-/tags/3.30.0",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": {
+    "system": "pypi",
+    "name": "ase",
+    "version": "3.30.0",
+    "at": "2026-11-27T15:00:32.868314Z",
+    "url": "https://pypi.org/project/ase/3.30.0/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T15:23:43.825Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+   "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h",
+   "target": {
+    "host": "osv",
+    "id": "GHSA-fmp2-7mgr-gp5h"
+   },
+   "kind": "advisory",
+   "title": "filelock: Planted Windows path prevents private soft-lock recovery",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-12-04T22:51:31Z",
+   "fixed": {
+    "at": "2026-11-22T02:15:01.667618Z",
+    "commit": null,
+    "pull": null,
+    "how": "version"
+   },
+   "released": null,
+   "registry": {
+    "system": "pypi",
+    "name": "filelock",
+    "version": "4.3.0",
+    "at": "2026-11-22T02:15:01.667618Z",
+    "url": "https://pypi.org/project/filelock/4.3.0/"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T16:09:23.375Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/spf13/cobra/issues/2228",
+   "url": "https://github.com/spf13/cobra/pull/2228",
+   "target": {
+    "host": "github",
+    "owner": "spf13",
+    "repo": "cobra",
+    "number": 2228
+   },
+   "kind": "pull",
+   "title": "fix(bash): nounset unbound file filter variable on empty extension",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2025-02-01T21:37:19Z",
+   "fixed": {
+    "at": "2025-02-02T00:35:34Z",
+    "commit": "4ba5566f5704a9c0d205e1ef3efc4896156d33fa",
+    "pull": 2228,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "v1.9.0",
+    "at": "2025-02-15T18:28:50Z",
+    "url": "https://github.com/spf13/cobra/releases/tag/v1.9.0",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": {
+    "system": "go",
+    "name": "github.com/spf13/cobra",
+    "version": "v1.9.0",
+    "at": "2025-02-15T18:17:48Z",
+    "url": "https://pkg.go.dev/github.com/spf13/cobra@v1.9.0"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T03:14:36.893Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/clap-rs/clap/issues/6454",
+   "url": "https://github.com/clap-rs/clap/pull/6454",
+   "target": {
+    "host": "github",
+    "owner": "clap-rs",
+    "repo": "clap",
+    "number": 6454
+   },
+   "kind": "pull",
+   "title": "fix(help): Render partially-optional values with []",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-07-26T03:57:51Z",
+   "fixed": {
+    "at": "2026-07-31T17:28:29Z",
+    "commit": "d0a3980fa7d7235c1591f48acec47669426be0bf",
+    "pull": 6454,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "v4.6.5",
+    "at": "2026-07-31T17:30:34Z",
+    "url": "https://github.com/clap-rs/clap/releases/tag/v4.6.5",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": {
+    "system": "cargo",
+    "name": "clap",
+    "version": "4.6.5",
+    "at": "2026-07-31T17:30:06Z",
+    "url": "https://crates.io/crates/clap/4.6.5"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T03:14:42.884Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/mockito/mockito/issues/3819",
+   "url": "https://github.com/mockito/mockito/pull/3819",
+   "target": {
+    "host": "github",
+    "owner": "mockito",
+    "repo": "mockito",
+    "number": 3819
+   },
+   "kind": "pull",
+   "title": "Fixes #3818 : Fix data race in InvocationContainerImpl.invocationForStubbing",
+   "stop": "registry",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-05-07T15:59:58Z",
+   "fixed": {
+    "at": "2026-05-11T18:20:49Z",
+    "commit": "c9fe6a05550e04a86d069e42845a83766590140c",
+    "pull": 3819,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "v5.24.0",
+    "at": "2026-09-23T13:58:10Z",
+    "url": "https://github.com/mockito/mockito/releases/tag/v5.24.0",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": {
+    "system": "maven",
+    "name": "org.mockito:mockito-core",
+    "version": "5.24.0",
+    "at": "2026-09-23T14:06:33Z",
+    "url": "https://central.sonatype.com/artifact/org.mockito/mockito-core/5.24.0"
+   },
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T03:14:47.724Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/vitejs/vite/issues/24322",
+   "url": "https://github.com/vitejs/vite/pull/24322",
+   "target": {
+    "host": "github",
+    "owner": "vitejs",
+    "repo": "vite",
+    "number": 24322
+   },
+   "kind": "pull",
+   "title": "fix(preview): close the preview server when it fails to start",
+   "stop": "fixed",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-12-05T13:45:40Z",
+   "fixed": {
+    "at": "2026-12-09T05:16:28Z",
+    "commit": "f6409546af8c321e4c70bd8dbe2fa5391a529981",
+    "pull": 24322,
+    "how": "merged"
+   },
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [
+    "Fixed on 9 Dec 2026. Not in a release yet."
+   ],
+   "readAt": "2026-12-09T16:11:45.286Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/rails/rails/issues/58875",
+   "url": "https://github.com/rails/rails/pull/58875",
+   "target": {
+    "host": "github",
+    "owner": "rails",
+    "repo": "rails",
+    "number": 58875
+   },
+   "kind": "pull",
+   "title": "Schema-qualify the regclass cast in check_all_foreign_keys_valid!",
+   "stop": "fixed",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2026-09-25T07:54:10Z",
+   "fixed": {
+    "at": "2026-09-25T10:32:13Z",
+    "commit": "806c6a9ca90b4fb63ca9debeee2784d01ce35346",
+    "pull": 58875,
+    "how": "merged"
+   },
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [
+    "v8.0.5.2",
+    "v8.1.4.1"
+   ],
+   "notes": [
+    "Fixed on 25 Sep 2026. Not in a release yet."
+   ],
+   "readAt": "2026-12-08T18:30:22.724Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/libsdl-org/SDL/issues/10202",
+   "url": "https://github.com/libsdl-org/SDL/pull/10202",
+   "target": {
+    "host": "github",
+    "owner": "libsdl-org",
+    "repo": "SDL",
+    "number": 10202
+   },
+   "kind": "pull",
+   "title": "Show offscreen warning",
+   "stop": "released",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2024-07-09T00:06:13Z",
+   "fixed": {
+    "at": "2024-07-16T18:02:57Z",
+    "commit": "723c1cc5b36a445e5dd9fc2e58f551705be53089",
+    "pull": 10202,
+    "how": "merged"
+   },
+   "released": {
+    "tag": "release-3.2.0",
+    "at": "2025-01-21T19:19:03Z",
+    "url": "https://github.com/libsdl-org/SDL/releases/tag/release-3.2.0",
+    "prerelease": false,
+    "how": "ancestry",
+    "first": true
+   },
+   "registry": null,
+   "registryNote": "Registry not checked: no package on npm, PyPI, crates.io or Maven Central says it comes from this project, and it has no Go module.",
+   "notHeldBy": [
+    "release-2.30.6",
+    "release-2.30.7",
+    "release-2.30.8",
+    "release-2.30.9",
+    "release-2.30.10",
+    "release-2.30.11"
+   ],
+   "notes": [],
+   "readAt": "2026-12-08T18:30:14.609Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/microsoft/TypeScript/issues/19573",
+   "url": "https://github.com/microsoft/TypeScript/issues/19573",
+   "target": {
+    "host": "github",
+    "owner": "microsoft",
+    "repo": "TypeScript",
+    "number": 19573
+   },
+   "kind": "issue",
+   "title": "@ts-ignore for the block scope and imports",
+   "stop": "reported",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2017-10-30T14:37:04Z",
+   "fixed": null,
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-08T18:30:36.996Z",
+   "couldNotRead": null
+  },
+  {
+   "asked": "https://github.com/microsoft/TypeScript/issues/63769",
+   "url": "https://github.com/microsoft/TypeScript/issues/63769",
+   "target": {
+    "host": "github",
+    "owner": "microsoft",
+    "repo": "TypeScript",
+    "number": 63769
+   },
+   "kind": "issue",
+   "title": "Yarn PnP",
+   "stop": "reported",
+   "end": null,
+   "reopened": false,
+   "reportedAt": "2025-03-11T15:06:49Z",
+   "fixed": null,
+   "released": null,
+   "registry": null,
+   "registryNote": null,
+   "notHeldBy": [],
+   "notes": [],
+   "readAt": "2026-12-09T16:11:38.206Z",
+   "couldNotRead": null
+  }
+ ],
+ "history": [
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": {
+    "tooFew": false,
+    "count": 30,
+    "medianDays": 7,
+    "lowDays": 4,
+    "highDays": 9,
+    "lastDaysAgo": 1
+   },
+   "odds": null
+  },
+  {
+   "rhythm": {
+    "tooFew": false,
+    "count": 30,
+    "medianDays": 33,
+    "lowDays": 12,
+    "highDays": 67,
+    "lastDaysAgo": 34
+   },
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": null
+  },
+  {
+   "rhythm": null,
+   "odds": {
+    "tooFew": false,
+    "cases": 84,
+    "inHundred": 2
+   }
+  }
+ ]
+}

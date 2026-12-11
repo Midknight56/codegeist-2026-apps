@@ -1,0 +1,1529 @@
+{
+ "asked": "https://github.com/vitejs/vite/pull/24146",
+ "readAt": "2026-12-08T18:30:26.644Z",
+ "answers": {
+  "https://api.github.com/repos/vitejs/vite/issues/24146": {
+   "status": 200,
+   "json": {
+    "number": 24146,
+    "state": "closed",
+    "state_reason": null,
+    "html_url": "https://github.com/vitejs/vite/pull/24146",
+    "title": "fix: preserve drive letter case in `safeRealpathSync` on Windows",
+    "created_at": "2026-11-19T07:17:55Z",
+    "closed_at": "2026-11-20T11:05:07Z",
+    "comments": 0,
+    "pull_request": {
+     "merged_at": "2026-11-20T11:05:07Z"
+    },
+    "reactions": {
+     "total_count": 0
+    }
+   }
+  },
+  "https://api.github.com/repos/vitejs/vite/pulls/24146": {
+   "status": 200,
+   "json": {
+    "number": 24146,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-20T11:05:07Z",
+    "merge_commit_sha": "3567471998e3da315675086f44368e266c9c0e33",
+    "html_url": "https://github.com/vitejs/vite/pull/24146",
+    "title": "fix: preserve drive letter case in `safeRealpathSync` on Windows",
+    "created_at": "2026-11-19T07:17:55Z",
+    "closed_at": "2026-11-20T11:05:07Z",
+    "base": {
+     "ref": "main"
+    }
+   }
+  },
+  "https://api.github.com/repos/vitejs/vite/releases?per_page=100&page=1": {
+   "status": 200,
+   "json": [
+    {
+     "tag_name": "v8.4.2",
+     "name": "v8.4.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-08T07:59:37Z",
+     "created_at": "2026-12-08T07:57:37Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+     "refs": [
+      24289,
+      24309,
+      24335,
+      24341,
+      24287,
+      24337,
+      24292,
+      24323,
+      24304,
+      24342,
+      24344
+     ]
+    },
+    {
+     "tag_name": "v8.4.1",
+     "name": "v8.4.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-02T03:21:59Z",
+     "created_at": "2026-12-02T03:19:41Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+     "refs": [
+      24230,
+      24285,
+      24267,
+      24252,
+      24191,
+      24246,
+      24234,
+      24229,
+      24228,
+      24239,
+      24271,
+      24253,
+      24257,
+      24220,
+      24260,
+      24249
+     ]
+    },
+    {
+     "tag_name": "v8.4.0",
+     "name": "v8.4.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-26T10:57:29Z",
+     "created_at": "2026-11-26T10:54:44Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
+     "refs": [
+      24107,
+      24151,
+      23974,
+      23972,
+      23699,
+      23710,
+      23490,
+      24059,
+      23869,
+      23292,
+      23765,
+      23690,
+      24051,
+      23168,
+      23169,
+      23973,
+      23624,
+      23714,
+      21626,
+      22675,
+      23965,
+      24020,
+      24168,
+      24190,
+      24206,
+      24135,
+      24148,
+      24126,
+      24119,
+      24146,
+      24184,
+      23861,
+      24067,
+      23798,
+      21483,
+      24105,
+      24075,
+      24103,
+      24028,
+      24104,
+      24074,
+      24080,
+      24049,
+      24150,
+      24149,
+      24087,
+      24196,
+      24195,
+      24090,
+      23603,
+      24134,
+      24125,
+      23587,
+      24097,
+      23760,
+      24068
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.4.0",
+     "name": "create-vite@9.4.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-26T10:59:41Z",
+     "created_at": "2026-11-26T10:57:14Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+     "refs": [
+      23833,
+      22788,
+      24130,
+      24027,
+      24103,
+      24190,
+      24028,
+      24201,
+      24029,
+      24035,
+      24053,
+      24079
+     ]
+    },
+    {
+     "tag_name": "v8.4.0-beta.2",
+     "name": "v8.4.0-beta.2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-11-25T05:13:48Z",
+     "created_at": "2026-11-25T05:09:55Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
+     "refs": [
+      24107,
+      24151,
+      23965,
+      24020,
+      24168,
+      24190,
+      24206,
+      24135,
+      24148,
+      24126,
+      24119,
+      24146,
+      24184,
+      23861,
+      24049,
+      24150,
+      24149,
+      24196,
+      24195,
+      24134,
+      24125
+     ]
+    },
+    {
+     "tag_name": "v8.4.0-beta.1",
+     "name": "v8.4.0-beta.1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-11-16T07:18:47Z",
+     "created_at": "2026-11-16T07:14:46Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
+     "refs": [
+      23974,
+      23972,
+      23699,
+      23710,
+      23490,
+      24059,
+      23869,
+      23292,
+      23765,
+      23690,
+      24051,
+      23168,
+      23169,
+      23973,
+      23624,
+      23714,
+      21626,
+      22675,
+      24067,
+      23798,
+      21483,
+      24105,
+      24075,
+      24103,
+      24028,
+      24104,
+      24074,
+      24080,
+      24087,
+      24090,
+      23603,
+      23587,
+      24097,
+      23760,
+      24068
+     ]
+    },
+    {
+     "tag_name": "v8.3.8",
+     "name": "v8.3.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-11T02:46:37Z",
+     "created_at": "2026-11-11T02:43:39Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.8",
+     "refs": [
+      24012,
+      23103,
+      24021,
+      23112,
+      24027,
+      24013,
+      24041,
+      24014,
+      24029,
+      24052,
+      24053,
+      24065,
+      24048,
+      24057
+     ]
+    },
+    {
+     "tag_name": "v8.3.7",
+     "name": "v8.3.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T10:23:22Z",
+     "created_at": "2026-11-09T10:20:57Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.7",
+     "refs": [
+      24038,
+      24035,
+      24003,
+      24023
+     ]
+    },
+    {
+     "tag_name": "v8.2.6",
+     "name": "v8.2.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T10:57:55Z",
+     "created_at": "2026-11-09T10:57:09Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.2.5",
+     "name": "v8.2.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T10:57:45Z",
+     "created_at": "2026-11-09T10:55:37Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.5",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.7",
+     "name": "v8.1.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T10:58:49Z",
+     "created_at": "2026-11-09T10:58:19Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.7",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.8",
+     "name": "v7.3.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T11:00:57Z",
+     "created_at": "2026-11-09T10:59:28Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.8",
+     "refs": []
+    },
+    {
+     "tag_name": "v6.4.6",
+     "name": "v6.4.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-09T11:03:41Z",
+     "created_at": "2026-11-09T11:03:30Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v6.4.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.3.6",
+     "name": "v8.3.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-05T05:39:36Z",
+     "created_at": "2026-11-05T05:37:00Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.6",
+     "refs": [
+      23935,
+      23909,
+      23975,
+      23976,
+      23858,
+      23849,
+      23862,
+      23896,
+      23966,
+      23868,
+      23967,
+      23933,
+      23823,
+      23634,
+      23912,
+      23959,
+      23879,
+      23995,
+      23703,
+      23759,
+      23898,
+      23914,
+      23780,
+      23956,
+      23920,
+      23922,
+      23889,
+      23863,
+      23904
+     ]
+    },
+    {
+     "tag_name": "plugin-legacy@8.2.4",
+     "name": "plugin-legacy@8.2.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-05T05:42:26Z",
+     "created_at": "2026-11-05T05:39:20Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.4",
+     "refs": [
+      23217,
+      23337,
+      23404,
+      23445,
+      23482,
+      23601,
+      23648,
+      23896,
+      23966,
+      23483,
+      23733,
+      23967,
+      23879,
+      23895,
+      23778,
+      23466,
+      23319,
+      23771
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.3.4",
+     "name": "create-vite@9.3.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-11-05T06:02:20Z",
+     "created_at": "2026-11-05T05:56:43Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.4",
+     "refs": [
+      23931,
+      23966,
+      23967
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.3.3",
+     "name": "create-vite@9.3.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-27T09:27:16Z",
+     "created_at": "2026-10-27T09:23:36Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.3",
+     "refs": [
+      23915
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.3.2",
+     "name": "create-vite@9.3.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-27T06:55:31Z",
+     "created_at": "2026-10-27T06:50:40Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.2",
+     "refs": [
+      23910,
+      23896,
+      23867,
+      23895
+     ]
+    },
+    {
+     "tag_name": "v8.3.5",
+     "name": "v8.3.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-21T06:35:46Z",
+     "created_at": "2026-10-21T06:32:26Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.5",
+     "refs": [
+      23777,
+      23793,
+      23683,
+      23846,
+      23685,
+      23713,
+      23741,
+      23684,
+      23839,
+      23676,
+      23731,
+      23826,
+      23733,
+      23827,
+      23667,
+      23758,
+      23725,
+      23761,
+      23631,
+      23739,
+      23728,
+      23641,
+      23775,
+      23746,
+      23744,
+      23828,
+      23791,
+      23790,
+      23815
+     ]
+    },
+    {
+     "tag_name": "v6.4.5",
+     "name": "v6.4.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-21T05:31:06Z",
+     "created_at": "2026-10-21T05:30:56Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v6.4.5",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.3.1",
+     "name": "create-vite@9.3.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-20T03:01:54Z",
+     "created_at": "2026-10-20T02:59:28Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.1",
+     "refs": [
+      23841,
+      23838
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.3.0",
+     "name": "create-vite@9.3.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-19T08:05:45Z",
+     "created_at": "2026-10-19T08:04:31Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.0",
+     "refs": [
+      23806,
+      23794,
+      23543,
+      23482,
+      23537,
+      23601,
+      23648,
+      23731,
+      23826,
+      23483,
+      23733,
+      23541,
+      23744
+     ]
+    },
+    {
+     "tag_name": "v8.3.4",
+     "name": "v8.3.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-08T12:03:54Z",
+     "created_at": "2026-10-08T11:57:09Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
+     "refs": [
+      23463,
+      23575,
+      23576,
+      23698,
+      23652,
+      23662,
+      23664,
+      23697,
+      23688,
+      23648,
+      23649,
+      23392,
+      23484,
+      23687,
+      23689,
+      23628,
+      23636,
+      23678,
+      23694,
+      23643,
+      23673,
+      23646,
+      23674
+     ]
+    },
+    {
+     "tag_name": "v8.3.3",
+     "name": "v8.3.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-06T04:07:42Z",
+     "created_at": "2026-10-06T03:48:21Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.3",
+     "refs": [
+      23654,
+      23653,
+      23655,
+      23656
+     ]
+    },
+    {
+     "tag_name": "v8.2.4",
+     "name": "v8.2.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-06T04:42:58Z",
+     "created_at": "2026-10-06T04:42:46Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.4",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.6",
+     "name": "v8.1.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-06T04:48:45Z",
+     "created_at": "2026-10-06T04:48:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.7",
+     "name": "v7.3.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-06T05:07:26Z",
+     "created_at": "2026-10-06T05:07:14Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.7",
+     "refs": []
+    },
+    {
+     "tag_name": "v6.4.4",
+     "name": "v6.4.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-06T05:45:15Z",
+     "created_at": "2026-10-06T05:45:04Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v6.4.4",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.3.2",
+     "name": "v8.3.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-10-01T10:14:36Z",
+     "created_at": "2026-10-01T10:11:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.2",
+     "refs": [
+      23611,
+      23026,
+      23568,
+      23601,
+      23602,
+      23609,
+      23565,
+      23536,
+      23590,
+      23600,
+      23586,
+      23503,
+      23499,
+      23513,
+      23614,
+      23461,
+      23510,
+      23621,
+      23594,
+      23604,
+      23583,
+      23606
+     ]
+    },
+    {
+     "tag_name": "v8.3.1",
+     "name": "v8.3.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-09-24T12:23:55Z",
+     "created_at": "2026-09-24T12:21:04Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.1",
+     "refs": [
+      23482,
+      23537,
+      23483,
+      23511,
+      23514,
+      23540,
+      23567,
+      23572,
+      23519,
+      23466,
+      23566,
+      23489,
+      23491,
+      23532,
+      23554
+     ]
+    },
+    {
+     "tag_name": "v8.3.0",
+     "name": "v8.3.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-09-10T11:25:16Z",
+     "created_at": "2026-09-10T11:20:41Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.0",
+     "refs": [
+      23446,
+      23219,
+      17467,
+      23437,
+      23263
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.2.1",
+     "name": "create-vite@9.2.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-09-10T11:41:17Z",
+     "created_at": "2026-09-10T11:37:00Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.1",
+     "refs": [
+      23404,
+      23445
+     ]
+    },
+    {
+     "tag_name": "v8.3.0-beta.1",
+     "name": "v8.3.0-beta.1",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-09-07T11:38:41Z",
+     "created_at": "2026-09-07T11:27:08Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.1",
+     "refs": [
+      23333,
+      23422,
+      23373,
+      23445,
+      13355,
+      23387,
+      23356,
+      23447,
+      23357,
+      23448
+     ]
+    },
+    {
+     "tag_name": "v8.3.0-beta.0",
+     "name": "v8.3.0-beta.0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-09-02T08:42:32Z",
+     "created_at": "2026-09-02T08:38:39Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.0",
+     "refs": [
+      23133,
+      23110,
+      23310,
+      23191,
+      23042,
+      23378,
+      23183,
+      22280,
+      23185,
+      22888,
+      22894,
+      22473,
+      23256,
+      23265,
+      23337,
+      23404,
+      23338,
+      23405,
+      23165,
+      23171,
+      23346,
+      23364,
+      23382,
+      23319,
+      23381,
+      22886,
+      23172,
+      22962,
+      23118
+     ]
+    },
+    {
+     "tag_name": "create-vite@9.2.0",
+     "name": "create-vite@9.2.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-24T04:58:55Z",
+     "created_at": "2026-08-24T04:37:03Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0",
+     "refs": [
+      23019,
+      23284,
+      23136,
+      23217,
+      23337,
+      23070,
+      23306,
+      23318,
+      23319
+     ]
+    },
+    {
+     "tag_name": "v8.2.2",
+     "name": "v8.2.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-20T04:08:13Z",
+     "created_at": "2026-08-20T04:07:58Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.2.1",
+     "name": "v8.2.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-06T13:44:35Z",
+     "created_at": "2026-08-06T13:44:22Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.1",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.2.3",
+     "name": "plugin-legacy@8.2.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-08-06T13:44:50Z",
+     "created_at": "2026-08-06T13:44:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.2.0",
+     "name": "v8.2.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-30T12:00:47Z",
+     "created_at": "2026-07-30T12:00:17Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.0",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.1.2",
+     "name": "create-vite@9.1.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-30T12:03:27Z",
+     "created_at": "2026-07-30T12:02:45Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.1.2",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.2.2",
+     "name": "plugin-legacy@8.2.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-23T04:45:07Z",
+     "created_at": "2026-07-23T04:44:56Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.2.0-beta.0",
+     "name": "v8.2.0-beta.0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-07-22T06:41:43Z",
+     "created_at": "2026-07-22T06:41:21Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.2.0-beta.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.5",
+     "name": "v8.1.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-16T06:50:05Z",
+     "created_at": "2026-07-16T06:49:51Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.5",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.2.1",
+     "name": "plugin-legacy@8.2.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-16T06:49:00Z",
+     "created_at": "2026-07-16T06:48:47Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.1",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.4",
+     "name": "v8.1.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-09T04:40:56Z",
+     "created_at": "2026-07-09T04:40:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.4",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.2.0",
+     "name": "plugin-legacy@8.2.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-09T04:45:33Z",
+     "created_at": "2026-07-09T04:45:20Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.3",
+     "name": "v8.1.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-07-02T04:44:20Z",
+     "created_at": "2026-07-02T04:44:03Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.3",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.2",
+     "name": "v8.1.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-30T16:46:03Z",
+     "created_at": "2026-06-30T16:45:30Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.1",
+     "name": "v8.1.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-30T10:31:05Z",
+     "created_at": "2026-06-30T10:30:36Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.1",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.1.1",
+     "name": "create-vite@9.1.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-30T10:32:54Z",
+     "created_at": "2026-06-30T10:32:32Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.1.1",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.6",
+     "name": "v7.3.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-25T01:50:44Z",
+     "created_at": "2026-06-25T01:50:33Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.0",
+     "name": "v8.1.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-23T11:32:13Z",
+     "created_at": "2026-06-23T11:31:48Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.0",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.1.0",
+     "name": "plugin-legacy@8.1.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-23T11:40:54Z",
+     "created_at": "2026-06-23T11:40:29Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.1.0",
+     "name": "create-vite@9.1.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-23T11:43:13Z",
+     "created_at": "2026-06-23T11:41:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.1.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.1.0-beta.0",
+     "name": "v8.1.0-beta.0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-06-15T03:06:07Z",
+     "created_at": "2026-06-15T03:05:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.1.0-beta.0",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.1.0-beta.0",
+     "name": "plugin-legacy@8.1.0-beta.0",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-06-15T03:07:19Z",
+     "created_at": "2026-06-15T03:06:56Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0-beta.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.16",
+     "name": "v8.0.16",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-01T09:50:08Z",
+     "created_at": "2026-06-01T09:49:07Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.16",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.15",
+     "name": "v8.0.15",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-01T04:14:37Z",
+     "created_at": "2026-06-01T04:11:44Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.15",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.5",
+     "name": "v7.3.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-01T10:16:24Z",
+     "created_at": "2026-06-01T10:16:12Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.5",
+     "refs": []
+    },
+    {
+     "tag_name": "v6.4.3",
+     "name": "",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-06-01T10:39:31Z",
+     "created_at": "2026-06-01T10:35:16Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v6.4.3",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.14",
+     "name": "v8.0.14",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-21T07:15:28Z",
+     "created_at": "2026-05-21T07:15:12Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.14",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.13",
+     "name": "v8.0.13",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-14T11:09:38Z",
+     "created_at": "2026-05-14T11:09:26Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.13",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.0.2",
+     "name": "plugin-legacy@8.0.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-14T11:15:33Z",
+     "created_at": "2026-05-14T11:15:18Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.0.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.12",
+     "name": "v8.0.12",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-11T07:09:32Z",
+     "created_at": "2026-05-11T07:09:17Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.12",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.7",
+     "name": "create-vite@9.0.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-11T07:11:48Z",
+     "created_at": "2026-05-11T07:11:33Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.7",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.11",
+     "name": "v8.0.11",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-07T06:04:36Z",
+     "created_at": "2026-05-07T06:04:20Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.11",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.3",
+     "name": "v7.3.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-05-07T05:06:02Z",
+     "created_at": "2026-05-07T05:05:52Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.3",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.10",
+     "name": "v8.0.10",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-23T05:18:26Z",
+     "created_at": "2026-04-23T05:18:12Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.10",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.6",
+     "name": "create-vite@9.0.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-23T05:19:11Z",
+     "created_at": "2026-04-23T05:18:58Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.9",
+     "name": "v8.0.9",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-20T04:24:48Z",
+     "created_at": "2026-04-20T04:24:35Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.9",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.5",
+     "name": "create-vite@9.0.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-20T04:25:53Z",
+     "created_at": "2026-04-20T04:25:41Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.5",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.8",
+     "name": "v8.0.8",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-09T04:28:11Z",
+     "created_at": "2026-04-09T04:27:46Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.8",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.7",
+     "name": "v8.0.7",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-07T15:49:10Z",
+     "created_at": "2026-04-07T15:48:47Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.7",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.6",
+     "name": "v8.0.6",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-07T11:25:14Z",
+     "created_at": "2026-04-07T11:24:53Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.6",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.5",
+     "name": "v8.0.5",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-06T12:02:21Z",
+     "created_at": "2026-04-06T12:02:02Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.5",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.4",
+     "name": "v8.0.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-06T06:29:34Z",
+     "created_at": "2026-04-06T06:29:16Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.4",
+     "refs": []
+    },
+    {
+     "tag_name": "v7.3.2",
+     "name": "v7.3.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-06T12:03:55Z",
+     "created_at": "2026-04-06T12:03:29Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v7.3.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v6.4.2",
+     "name": "v6.4.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-06T12:05:42Z",
+     "created_at": "2026-04-06T12:05:30Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v6.4.2",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.4",
+     "name": "create-vite@9.0.4",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-04-06T06:30:57Z",
+     "created_at": "2026-04-06T06:30:32Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.4",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.3",
+     "name": "v8.0.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-26T06:13:13Z",
+     "created_at": "2026-03-26T06:13:00Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.3",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.0.1",
+     "name": "plugin-legacy@8.0.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-26T06:13:23Z",
+     "created_at": "2026-03-26T06:13:11Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.0.1",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.2",
+     "name": "v8.0.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-23T12:44:40Z",
+     "created_at": "2026-03-23T12:44:26Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.1",
+     "name": "v8.0.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-19T04:47:44Z",
+     "created_at": "2026-03-19T04:47:33Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.1",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.3",
+     "name": "create-vite@9.0.3",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-19T04:48:40Z",
+     "created_at": "2026-03-19T04:48:28Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.3",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.2",
+     "name": "create-vite@9.0.2",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-13T07:07:54Z",
+     "created_at": "2026-03-13T07:07:42Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0",
+     "name": "v8.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-12T13:57:45Z",
+     "created_at": "2026-03-12T13:57:31Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.0.0",
+     "name": "plugin-legacy@8.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-12T14:02:37Z",
+     "created_at": "2026-03-12T14:02:26Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.0.0",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.1",
+     "name": "create-vite@9.0.1",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-12T15:33:15Z",
+     "created_at": "2026-03-12T15:32:59Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.1",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@9.0.0",
+     "name": "create-vite@9.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-03-12T15:01:36Z",
+     "created_at": "2026-03-12T15:01:23Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.0.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.18",
+     "name": "v8.0.0-beta.18",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-03-09T07:01:44Z",
+     "created_at": "2026-03-09T07:01:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.18",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.17",
+     "name": "v8.0.0-beta.17",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-03-09T06:22:43Z",
+     "created_at": "2026-03-09T06:22:34Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.17",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.16",
+     "name": "v8.0.0-beta.16",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-27T04:09:40Z",
+     "created_at": "2026-02-27T04:09:31Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.16",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.15",
+     "name": "v8.0.0-beta.15",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-19T03:10:50Z",
+     "created_at": "2026-02-19T03:10:41Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.15",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.14",
+     "name": "v8.0.0-beta.14",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-12T05:44:23Z",
+     "created_at": "2026-02-12T05:44:13Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.14",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.0.0-beta.3",
+     "name": "plugin-legacy@8.0.0-beta.3",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-12T05:45:29Z",
+     "created_at": "2026-02-12T05:45:18Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.0.0-beta.3",
+     "refs": []
+    },
+    {
+     "tag_name": "create-vite@8.3.0",
+     "name": "create-vite@8.3.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-02-09T06:05:21Z",
+     "created_at": "2026-02-09T06:05:11Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/create-vite%408.3.0",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.13",
+     "name": "v8.0.0-beta.13",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-05T03:14:08Z",
+     "created_at": "2026-02-05T03:13:55Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.13",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.12",
+     "name": "v8.0.0-beta.12",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-03T05:58:06Z",
+     "created_at": "2026-02-03T05:57:55Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.12",
+     "refs": []
+    },
+    {
+     "tag_name": "plugin-legacy@8.0.0-beta.2",
+     "name": "plugin-legacy@8.0.0-beta.2",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-02-03T05:58:14Z",
+     "created_at": "2026-02-03T05:58:04Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.0.0-beta.2",
+     "refs": []
+    },
+    {
+     "tag_name": "v8.0.0-beta.11",
+     "name": "v8.0.0-beta.11",
+     "draft": false,
+     "prerelease": true,
+     "published_at": "2026-01-29T03:22:19Z",
+     "created_at": "2026-01-29T03:22:10Z",
+     "html_url": "https://github.com/vitejs/vite/releases/tag/v8.0.0-beta.11",
+     "refs": []
+    }
+   ]
+  },
+  "https://api.github.com/repos/vitejs/vite/compare/v8.4.0...3567471998e3da315675086f44368e266c9c0e33": {
+   "status": 200,
+   "json": {
+    "status": "behind",
+    "ahead_by": 0,
+    "behind_by": 17
+   }
+  },
+  "https://registry.npmjs.org/vite/latest": {
+   "status": 200,
+   "json": {
+    "name": "vite",
+    "version": "8.4.2",
+    "repository": {
+     "url": "git+https://github.com/vitejs/vite.git"
+    }
+   }
+  },
+  "https://registry.npmjs.org/vite/8.4.0": {
+   "status": 200,
+   "json": {
+    "name": "vite",
+    "version": "8.4.0",
+    "repository": {
+     "url": "git+https://github.com/vitejs/vite.git"
+    }
+   }
+  },
+  "https://api.deps.dev/v3/systems/npm/packages/vite/versions/8.4.0": {
+   "status": 200,
+   "json": {
+    "versionKey": {
+     "system": "NPM",
+     "name": "vite",
+     "version": "8.4.0"
+    },
+    "publishedAt": "2026-11-26T10:59:36Z",
+    "isDeprecated": false
+   }
+  },
+  "https://api.github.com/repos/vitejs/vite/compare/v8.4.0-beta.2...3567471998e3da315675086f44368e266c9c0e33": {
+   "status": 200,
+   "json": {
+    "status": "behind",
+    "ahead_by": 0,
+    "behind_by": 15
+   }
+  },
+  "https://registry.npmjs.org/vite/8.4.0-beta.2": {
+   "status": 200,
+   "json": {
+    "name": "vite",
+    "version": "8.4.0-beta.2",
+    "repository": {
+     "url": "git+https://github.com/vitejs/vite.git"
+    }
+   }
+  },
+  "https://api.deps.dev/v3/systems/npm/packages/vite/versions/8.4.0-beta.2": {
+   "status": 200,
+   "json": {
+    "versionKey": {
+     "system": "NPM",
+     "name": "vite",
+     "version": "8.4.0-beta.2"
+    },
+    "publishedAt": "2026-11-25T05:16:25Z",
+    "isDeprecated": false
+   }
+  }
+ }
+}

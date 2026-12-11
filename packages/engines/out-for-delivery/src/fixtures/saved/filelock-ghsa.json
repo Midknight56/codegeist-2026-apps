@@ -1,0 +1,72 @@
+{
+ "asked": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+ "readAt": "2026-12-09T16:09:23.375Z",
+ "answers": {
+  "https://api.osv.dev/v1/vulns/GHSA-fmp2-7mgr-gp5h": {
+   "status": 200,
+   "json": {
+    "id": "GHSA-fmp2-7mgr-gp5h",
+    "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+    "published": "2026-12-04T22:51:31Z",
+    "modified": "2026-12-05T18:48:25.186677468Z",
+    "aliases": [
+     "CVE-2026-144334"
+    ],
+    "affected": [
+     {
+      "package": {
+       "name": "filelock",
+       "ecosystem": "PyPI",
+       "purl": "pkg:pypi/filelock"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "4.3.0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "https://pypi.org/pypi/filelock/4.3.0/json": {
+   "status": 200,
+   "json": {
+    "info": {
+     "name": "filelock",
+     "version": "4.3.0",
+     "yanked": false,
+     "yanked_reason": null,
+     "home_page": null,
+     "project_url": "https://pypi.org/project/filelock/",
+     "project_urls": {
+      "Changelog": "https://py-filelock.readthedocs.io/en/latest/changelog.html",
+      "Documentation": "https://py-filelock.readthedocs.io",
+      "Homepage": "https://github.com/tox-dev/filelock",
+      "Source": "https://github.com/tox-dev/filelock",
+      "Tracker": "https://github.com/tox-dev/filelock/issues"
+     }
+    },
+    "urls": [
+     {
+      "upload_time_iso_8601": "2026-11-22T02:15:01.667618Z",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "upload_time_iso_8601": "2026-11-22T02:15:03.187174Z",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  }
+ }
+}

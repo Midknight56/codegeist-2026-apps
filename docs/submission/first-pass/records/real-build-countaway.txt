@@ -1,0 +1,7 @@
+The real public app that is bundled in the Build check tab, 9 Dec 2026.
+App: CountAway 1.2.7 (version code 16), by Santiago Rodriguez. Not made by us.
+Source code: https://github.com/santirodriguez/CountAway
+Licence: Apache-2.0. Read on the F-Droid page https://f-droid.org/en/packages/com.santiagorodriguez.countaway/ ("License: Apache License 2.0") and in the F-Droid index (license Apache-2.0). The project's LICENSE file (Apache License, Version 2.0, 9,664 bytes) is shipped beside the file.
+File: https://f-droid.org/repo/com.santiagorodriguez.countaway_16.apk, 615,472 bytes.
+SHA-256: 5278c63067f7052e276b1253b472f64def6cb2161972173d226a303851b0ff85. It is the hash in the F-Droid index, and the downloaded file hashes to the same value.
+Target level 36, minimum 26, no native libraries, one code file (classes.dex), permissions RECEIVE_BOOT_COMPLETED and POST_NOTIFICATIONS.

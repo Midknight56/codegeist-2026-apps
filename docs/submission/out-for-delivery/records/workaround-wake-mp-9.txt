@@ -1,0 +1,56 @@
+Copy of docs/reports/out-for-delivery/workaround-wake-mp-9.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09",
+ "note": "Rule 43 live on the development site: MP-9 was made in an ordinary project with a workaround line in its description and \"Blocked by\" pydantic issue 13993. The app found the link, woke it, and its comment lists the workaround line under \"Now you can undo\". ms is from the request to the read back.",
+ "made": "MP-9",
+ "linksFound": 1,
+ "ms": 8064,
+ "record": {
+  "key": "MP-9",
+  "project": "MP",
+  "created": "2026-12-09T11:17:54.103-0500",
+  "summary": "Export: by_alias ignored in model_json_schema",
+  "status": "Backlog",
+  "labels": [
+   "od-livewake"
+  ],
+  "assignee": null,
+  "descriptionHtml": "<p>Workaround: we pass mode=\"serialization\" in export/schema.py until the fix ships (our pull request 41).</p>\n\n<p>The export screen needs it. Blocked by <a href=\"https://github.com/pydantic/pydantic/issues/13993\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/pydantic/pydantic/issues/13993</a>.</p>",
+  "description": "Workaround: we pass mode=\"serialization\" in export/schema.py until the fix ships (our pull request 41).\nThe export screen needs it. Blocked by https://github.com/pydantic/pydantic/issues/13993.",
+  "flaggedNow": null,
+  "upstreamFix": "On the registry",
+  "comments": [
+   {
+    "at": "2026-12-09T11:17:58.360-0500",
+    "by": "out-for-delivery",
+    "accountType": "app",
+    "text": "The fix this work item waits for can be installed now.\nReported 14 Oct 2026Fixed 14 Oct 2026 (pull request 13997)Released v2.14.2 on 29 Oct 2026On the registry as 2.14.2 since 29 Oct 2026, 4:37 PM UTC\nInstall: pip install pydantic==2.14.2\nFrom: https://github.com/pydantic/pydantic/issues/13993\nNow you can undo the workaround noted on this work item:\nWorkaround: we pass mode=\"serialization\" in export/schema.py until the fix ships (our pull request 41).\nOut for Delivery read this on 9 Dec 2026.",
+    "bodyHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 14 Oct 2026</li>\n\t<li>Fixed 14 Oct 2026 (pull request 13997)</li>\n\t<li>Released v2.14.2 on 29 Oct 2026</li>\n\t<li>On the registry as 2.14.2 since 29 Oct 2026, 4:37 PM UTC</li>\n</ul>\n\n\n<p>Install: <tt>pip install pydantic==2.14.2</tt></p>\n\n<p>From: <a href=\"https://github.com/pydantic/pydantic/issues/13993\" class=\"external-link\" rel=\"nofollow noreferrer\">https://github.com/pydantic/pydantic/issues/13993</a></p>\n\n<p>Now you can undo the workaround noted on this work item:</p>\n\n<ul>\n\t<li>Workaround: we pass mode=\"serialization\" in export/schema.py until the fix ships (our pull request 41).</li>\n</ul>\n\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+   }
+  ],
+  "history": [
+   {
+    "at": "2026-12-09T11:18:00.467-0500",
+    "by": "out-for-delivery",
+    "field": "Flagged",
+    "from": "Impediment",
+    "to": ""
+   },
+   {
+    "at": "2026-12-09T11:17:57.541-0500",
+    "by": "out-for-delivery",
+    "field": "Upstream fix",
+    "from": "",
+    "to": "On the registry"
+   },
+   {
+    "at": "2026-12-09T11:17:55.592-0500",
+    "by": "out-for-delivery",
+    "field": "Flagged",
+    "from": null,
+    "to": "Impediment"
+   }
+  ]
+ }
+}

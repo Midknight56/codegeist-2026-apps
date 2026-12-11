@@ -1,0 +1,76 @@
+{
+ "expression": "issue.properties['bi.approval'] != null && issue.properties['bi.approval'].state == 'approved' && issue.properties['bi.approval'].fingerprint != null && issue.summary == 'Approve ' + issue.properties['bi.approval'].name + ' ' + issue.properties['bi.approval'].version",
+ "cases": [
+  {
+   "case": "approved for this version",
+   "summary": "Approve yargs 18.0.0",
+   "record": {
+    "name": "yargs",
+    "version": "18.0.0",
+    "state": "approved",
+    "fingerprint": "sha512-x",
+    "approver": "A"
+   },
+   "status": 200,
+   "value": true
+  },
+  {
+   "case": "no record",
+   "summary": "Approve yargs 18.0.0",
+   "record": null,
+   "status": 200,
+   "value": false
+  },
+  {
+   "case": "record is for another version",
+   "summary": "Approve yargs 18.0.1",
+   "record": {
+    "name": "yargs",
+    "version": "18.0.0",
+    "state": "approved",
+    "fingerprint": "sha512-x",
+    "approver": "A"
+   },
+   "status": 200,
+   "value": false
+  },
+  {
+   "case": "record is for a shorter number that starts the same",
+   "summary": "Approve yargs 18.0.10",
+   "record": {
+    "name": "yargs",
+    "version": "18.0.1",
+    "state": "approved",
+    "fingerprint": "sha512-x",
+    "approver": "A"
+   },
+   "status": 200,
+   "value": false
+  },
+  {
+   "case": "record says refused",
+   "summary": "Approve yargs 18.0.0",
+   "record": {
+    "name": "yargs",
+    "version": "18.0.0",
+    "state": "refused",
+    "fingerprint": "sha512-x",
+    "approver": "A"
+   },
+   "status": 200,
+   "value": false
+  },
+  {
+   "case": "record has no fingerprint",
+   "summary": "Approve yargs 18.0.0",
+   "record": {
+    "name": "yargs",
+    "version": "18.0.0",
+    "state": "approved",
+    "approver": "A"
+   },
+   "status": 200,
+   "value": false
+  }
+ ]
+}

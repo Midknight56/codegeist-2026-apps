@@ -1,0 +1,60 @@
+Copy of docs/reports/out-for-delivery/studies/S5-heldout-summary-before-rule-30.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T11:03:58.419Z",
+ "windowDays": 30,
+ "source": "S2-cases.json (merged 2026-05-01..2026-09-30)",
+ "fixes": 280,
+ "judged": 280,
+ "skipped": {},
+ "everyFix": {
+  "count": 280,
+  "outIn30": 173,
+  "share": "62%"
+ },
+ "wait": {
+  "count": 267,
+  "outIn30": 172,
+  "share": "64%",
+  "dueVsActualMedianDaysOff": 9
+ },
+ "notSure": {
+  "count": 13,
+  "outIn30": 1,
+  "share": "8%"
+ },
+ "notSureTooFewReleases": {
+  "count": 13,
+  "outIn30": 1,
+  "share": "8%"
+ },
+ "notSureLate": {
+  "count": 0,
+  "outIn30": 0,
+  "share": "n/a"
+ },
+ "waitUnderOtherLimits": {
+  "2": {
+   "count": 190,
+   "outIn30": 125,
+   "share": "66%"
+  },
+  "3": {
+   "count": 218,
+   "outIn30": 146,
+   "share": "67%"
+  },
+  "4": {
+   "count": 230,
+   "outIn30": 154,
+   "share": "67%"
+  },
+  "1.5": {
+   "count": 177,
+   "outIn30": 117,
+   "share": "66%"
+  }
+ },
+ "reads": 0,
+ "fromCache": 91
+}

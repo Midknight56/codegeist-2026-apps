@@ -1,0 +1,367 @@
+{
+ "asked": "https://gitlab.com/ase/ase/-/merge_requests/4378",
+ "readAt": "2026-12-09T15:23:45.386Z",
+ "filledAt": "2026-12-09T17:48:14.097Z",
+ "filled": [
+  "https://gitlab.com/api/v4/projects/ase%2Fase/repository/tags?per_page=100"
+ ],
+ "answers": {
+  "https://gitlab.com/api/v4/projects/ase%2Fase/merge_requests/4378": {
+   "status": 200,
+   "json": {
+    "iid": 4378,
+    "state": "merged",
+    "title": "Fix bug in FixSubsetCom affecting unconstrained atoms",
+    "web_url": "https://gitlab.com/ase/ase/-/merge_requests/4378",
+    "created_at": "2026-12-08T14:10:58.801Z",
+    "closed_at": null,
+    "merged_at": "2026-12-08T16:27:45.521Z",
+    "merge_commit_sha": "dd1f05a36d73442c6b60c0e7c0e42ba95693fc9b",
+    "squash_commit_sha": null,
+    "sha": "179434ed3247b80fc4bb165e8a1d6872a2718925"
+   }
+  },
+  "https://gitlab.com/api/v4/projects/ase%2Fase/repository/commits/dd1f05a36d73442c6b60c0e7c0e42ba95693fc9b/refs?type=tag&per_page=100&page=1": {
+   "status": 200,
+   "json": []
+  },
+  "https://gitlab.com/api/v4/projects/ase%2Fase/releases?per_page=100": {
+   "status": 200,
+   "json": []
+  },
+  "https://gitlab.com/api/v4/projects/ase%2Fase/repository/tags?per_page=100": {
+   "status": 200,
+   "json": [
+    {
+     "name": "3.30.0",
+     "created_at": "2026-11-27T14:18:08.000Z",
+     "commit": {
+      "created_at": "2026-11-27T15:14:06.000+01:00"
+     }
+    },
+    {
+     "name": "3.29.0",
+     "created_at": "2026-06-21T15:47:35.000Z",
+     "commit": {
+      "created_at": "2026-06-21T17:32:41.000+02:00"
+     }
+    },
+    {
+     "name": "3.28.0",
+     "created_at": "2026-03-17T20:46:32.000Z",
+     "commit": {
+      "created_at": "2026-03-17T20:57:06.000+01:00"
+     }
+    },
+    {
+     "name": "3.27.0",
+     "created_at": "2025-12-28T15:38:39.000Z",
+     "commit": {
+      "created_at": "2025-12-28T15:06:43.000+01:00"
+     }
+    },
+    {
+     "name": "3.26.0",
+     "created_at": "2025-08-12T13:10:56.000Z",
+     "commit": {
+      "created_at": "2025-08-12T13:26:23.000+02:00"
+     }
+    },
+    {
+     "name": "3.25.0",
+     "created_at": "2025-04-11T13:10:33.000Z",
+     "commit": {
+      "created_at": "2025-04-11T15:04:24.000+02:00"
+     }
+    },
+    {
+     "name": "3.24.0",
+     "created_at": "2024-12-28T21:38:19.000Z",
+     "commit": {
+      "created_at": "2024-12-28T22:22:10.000+01:00"
+     }
+    },
+    {
+     "name": "3.23.0",
+     "created_at": "2024-05-31T20:18:46.000Z",
+     "commit": {
+      "created_at": "2024-05-31T22:15:53.000+02:00"
+     }
+    },
+    {
+     "name": "3.22.1",
+     "created_at": "2021-12-01T12:06:54.000Z",
+     "commit": {
+      "created_at": "2021-12-01T13:06:54.000+01:00"
+     }
+    },
+    {
+     "name": "3.22.0",
+     "created_at": "2021-06-24T18:26:36.000Z",
+     "commit": {
+      "created_at": "2021-06-24T19:37:54.000+02:00"
+     }
+    },
+    {
+     "name": "3.21.1",
+     "created_at": "2021-01-24T21:05:31.000Z",
+     "commit": {
+      "created_at": "2021-01-24T22:05:31.000+01:00"
+     }
+    },
+    {
+     "name": "3.21.0",
+     "created_at": "2021-01-18T00:27:33.000Z",
+     "commit": {
+      "created_at": "2021-01-18T01:27:33.000+01:00"
+     }
+    },
+    {
+     "name": "3.20.1",
+     "created_at": "2020-08-11T14:32:01.000Z",
+     "commit": {
+      "created_at": "2020-08-11T16:32:01.000+02:00"
+     }
+    },
+    {
+     "name": "3.19.3",
+     "created_at": "2020-08-11T14:14:39.000Z",
+     "commit": {
+      "created_at": "2020-08-11T16:14:39.000+02:00"
+     }
+    },
+    {
+     "name": "3.20.0",
+     "created_at": "2020-08-08T19:26:23.000Z",
+     "commit": {
+      "created_at": "2020-08-08T21:26:23.000+02:00"
+     }
+    },
+    {
+     "name": "3.19.2",
+     "created_at": "2020-07-22T19:13:46.000Z",
+     "commit": {
+      "created_at": "2020-07-22T21:13:46.000+02:00"
+     }
+    },
+    {
+     "name": "3.19.1",
+     "created_at": "2020-04-03T23:41:21.000Z",
+     "commit": {
+      "created_at": "2020-04-04T01:41:21.000+02:00"
+     }
+    },
+    {
+     "name": "3.19.0",
+     "created_at": "2019-12-16T21:47:28.000Z",
+     "commit": {
+      "created_at": "2019-12-16T22:47:28.000+01:00"
+     }
+    },
+    {
+     "name": "3.18.2",
+     "created_at": "2019-12-14T21:10:06.000Z",
+     "commit": {
+      "created_at": "2019-12-14T22:10:06.000+01:00"
+     }
+    },
+    {
+     "name": "3.18.1",
+     "created_at": "2019-09-20T21:52:54.000Z",
+     "commit": {
+      "created_at": "2019-09-20T23:52:54.000+02:00"
+     }
+    },
+    {
+     "name": "3.18.0",
+     "created_at": "2019-07-19T01:54:12.000Z",
+     "commit": {
+      "created_at": "2019-07-19T03:54:12.000+02:00"
+     }
+    },
+    {
+     "name": "3.17.0",
+     "created_at": "2018-11-12T18:11:58.000Z",
+     "commit": {
+      "created_at": "2018-11-12T19:11:57.000+01:00"
+     }
+    },
+    {
+     "name": "3.16.2",
+     "created_at": "2018-06-05T00:27:24.000Z",
+     "commit": {
+      "created_at": "2018-06-05T02:27:24.000+02:00"
+     }
+    },
+    {
+     "name": "3.16.0",
+     "created_at": "2018-03-21T15:17:02.000Z",
+     "commit": {
+      "created_at": "2018-03-21T16:17:02.000+01:00"
+     }
+    },
+    {
+     "name": "3.15.0",
+     "created_at": "2017-09-28T18:12:19.000Z",
+     "commit": {
+      "created_at": "2017-09-28T20:12:19.000+02:00"
+     }
+    },
+    {
+     "name": "3.14.1",
+     "created_at": "2017-06-28T15:24:56.000Z",
+     "commit": {
+      "created_at": "2017-06-28T17:22:13.000+02:00"
+     }
+    },
+    {
+     "name": "3.14.0",
+     "created_at": "2017-06-20T17:52:58.000Z",
+     "commit": {
+      "created_at": "2017-06-20T18:55:48.000+02:00"
+     }
+    },
+    {
+     "name": "3.13.0",
+     "created_at": "2017-02-07T10:39:30.000Z",
+     "commit": {
+      "created_at": "2017-02-07T10:40:05.000+01:00"
+     }
+    },
+    {
+     "name": "3.12.0",
+     "created_at": "2016-10-24T12:36:43.000Z",
+     "commit": {
+      "created_at": "2016-10-24T14:12:36.000+02:00"
+     }
+    },
+    {
+     "name": "3.11.0",
+     "created_at": "2016-05-10T12:20:25.000Z",
+     "commit": {
+      "created_at": "2016-05-10T13:54:58.000+02:00"
+     }
+    },
+    {
+     "name": "3.10.0",
+     "created_at": "2016-03-17T11:36:47.000Z",
+     "commit": {
+      "created_at": "2016-03-17T11:24:37.000+00:00"
+     }
+    },
+    {
+     "name": "3.9.1",
+     "created_at": "2015-07-21T11:30:55.000Z",
+     "commit": {
+      "created_at": "2015-07-21T11:30:55.000+00:00"
+     }
+    },
+    {
+     "name": "3.9.0",
+     "created_at": "2015-05-28T12:26:14.000Z",
+     "commit": {
+      "created_at": "2015-05-28T12:26:14.000+00:00"
+     }
+    },
+    {
+     "name": "3.8.1",
+     "created_at": "2013-11-22T15:53:45.000Z",
+     "commit": {
+      "created_at": "2013-11-22T15:53:45.000+00:00"
+     }
+    },
+    {
+     "name": "3.8.0",
+     "created_at": "2013-10-22T12:33:13.000Z",
+     "commit": {
+      "created_at": "2013-10-22T12:33:13.000+00:00"
+     }
+    },
+    {
+     "name": "3.7.1",
+     "created_at": "2013-05-16T08:01:20.000Z",
+     "commit": {
+      "created_at": "2013-05-16T08:01:20.000+00:00"
+     }
+    },
+    {
+     "name": "3.7.0",
+     "created_at": "2013-05-13T12:21:55.000Z",
+     "commit": {
+      "created_at": "2013-05-13T12:21:55.000+00:00"
+     }
+    },
+    {
+     "name": "3.1.0",
+     "created_at": "2013-05-13T10:38:00.000Z",
+     "commit": {
+      "created_at": "2013-05-13T10:38:00.000+00:00"
+     }
+    },
+    {
+     "name": "3.6.0",
+     "created_at": "2012-02-24T12:32:41.000Z",
+     "commit": {
+      "created_at": "2012-02-24T12:32:41.000+00:00"
+     }
+    },
+    {
+     "name": "3.5.1",
+     "created_at": "2011-05-24T12:18:36.000Z",
+     "commit": {
+      "created_at": "2011-05-24T12:18:36.000+00:00"
+     }
+    },
+    {
+     "name": "3.5.0",
+     "created_at": "2011-04-13T09:08:31.000Z",
+     "commit": {
+      "created_at": "2011-04-13T09:08:31.000+00:00"
+     }
+    },
+    {
+     "name": "3.4.1",
+     "created_at": "2010-08-11T10:46:31.000Z",
+     "commit": {
+      "created_at": "2010-08-11T10:46:31.000+00:00"
+     }
+    },
+    {
+     "name": "3.4.0",
+     "created_at": "2010-04-23T08:17:29.000Z",
+     "commit": {
+      "created_at": "2010-04-23T08:17:29.000+00:00"
+     }
+    },
+    {
+     "name": "3.3.1",
+     "created_at": "2010-01-20T08:26:32.000Z",
+     "commit": {
+      "created_at": "2010-01-20T08:26:32.000+00:00"
+     }
+    },
+    {
+     "name": "3.3.0",
+     "created_at": "2010-01-11T08:40:53.000Z",
+     "commit": {
+      "created_at": "2010-01-11T08:40:53.000+00:00"
+     }
+    },
+    {
+     "name": "3.2.0",
+     "created_at": "2009-09-04T10:36:57.000Z",
+     "commit": {
+      "created_at": "2009-09-04T10:36:57.000+00:00"
+     }
+    },
+    {
+     "name": "3.0.0",
+     "created_at": "2008-11-13T12:27:47.000Z",
+     "commit": {
+      "created_at": "2008-11-13T12:27:47.000+00:00"
+     }
+    }
+   ]
+  }
+ }
+}

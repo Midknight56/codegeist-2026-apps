@@ -1,0 +1,50 @@
+Copy of docs/reports/out-for-delivery/first-screen-live.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+  "readAt": "2026-12-09T16:01:33Z",
+  "note": "The development site after the round 22 deploy (self check what=page and what=gadget). The three live examples, read live, with their stop and verdict; the Vite example says Wait. The site tracks 4 work items, so the gadget shows them and no examples (examples appear only when nothing is tracked).",
+  "examples": [
+    {
+      "source": "pydantic/pydantic, issue 13993",
+      "stop": "On the registry",
+      "verdict": "No need to wait",
+      "why": [
+        "It is out: pydantic 2.14.2.",
+        "pip install pydantic==2.14.2"
+      ],
+      "read": "Read from GitHub on 9 Dec 2026, 4:01 PM UTC."
+    },
+    {
+      "source": "vitejs/vite, pull request 24322",
+      "stop": "Fixed",
+      "verdict": "Wait",
+      "why": [
+        "The fix is made and waits for a release.",
+        "By its usual gap, the next release is due in about 6 days.",
+        "From its last 30 releases: one about every 7 days, the last 1 day ago.",
+        "Not a promise: in past cases like this, about 8 in 10 fixes shipped within 30 days."
+      ],
+      "read": "Read from GitHub on 9 Dec 2026, 4:01 PM UTC."
+    },
+    {
+      "source": "microsoft/TypeScript, issue 63769",
+      "stop": "Reported",
+      "verdict": "Work around",
+      "why": [
+        "Open for 638 days.",
+        "2 in 100 of 84 issues this old in this project were fixed within 30 days.",
+        "Issues open this long are seldom fixed soon in any project: about 3 in 100 within 30 days.",
+        "Not a promise: in past cases like this, over 9 in 10 were not fixed within 30 days."
+      ],
+      "read": "Read from GitHub on 9 Dec 2026, 4:01 PM UTC."
+    }
+  ],
+  "trackedOnSite": 4,
+  "gadget": {
+    "line": "1 fix arrived this week. 1 is waiting for a release. 2 arrived before.",
+    "week": 1,
+    "earlier": 2,
+    "waiting": 1,
+    "examples": 0
+  }
+}

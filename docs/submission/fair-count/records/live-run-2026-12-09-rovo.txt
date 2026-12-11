@@ -1,0 +1,3 @@
+Fair Count, the agent in the Rovo chat on a real Jira Cloud site (production install), 9 Dec 2026 about 21:33 to 21:37 UTC, asked by hand once after Fair Count was opened in project FCDEMO.
+Question: "Is release 5.2 really the worst for login loop problems?" (no project named)
+Reply: "No project was named. This is from FCDEMO, the project Fair Count last opened. 19 of 64 tickets in 5.2 are login loop. In the other releases, 26 of 360. Ratio 4.1 (range 2.4 to 7.0). It is 4.1 times its share. Above its fair share."

@@ -1,0 +1,19 @@
+An outside agent calls the tools of Cold Verdict, as a warehouse agent might before sending a truck.
+Lot L-2291 has three shipments and is held at 76 of 72 allowed hours. The calls reach the same functions the site's MCP server calls.
+This is not the OAuth connection of Atlassian's MCP server: that needs a signed in site admin.
+
+tools/list -> judge-record, get-lot-ledger, excursions, product-profile, list-lots, list-holds, simulate-excursion
+
+-> tools/call list-lots {}
+<- {"lots":[{"lot":"L-2291","product":"Cold chain vial 10 mL","records":3,"verdict":"hold","rejected":false}],"sources":[{"label":"Cold Verdict record"}]}
+
+-> tools/call judge-record {"ticket":"NWD-103"}
+<- {"ticket":"NWD-103","lot":"L-2291","verdict":"hold","ruleLabel":"6a","words":"76 of 72 allowed hours used","rule":"The lot's total in the band above 8 and up to 15 degrees is over its allowance.","headline":"76 of 72 allowed hours used. Hold for quality.","numberLine":"3 excursions. 76 of 72 allowed hours used. Hold for quality.","excursions":3,"allowanceVersion":1,"decidedByAPerson":null,"lotRejected":null,"sources":[{"label":"Cold Verdict record"}]}
+
+-> tools/call simulate-excursion {"lot":"L-2291","hours":5,"temperature":10}
+<- {"lot":"L-2291","ifHours":5,"atDegrees":10,"verdict":"hold","rule":"The lot's total in the band above 8 and up to 15 degrees is over its allowance.","headline":"81 of 72 allowed hours used. Hold for quality.","left":[{"band":"above 8 and up to 15 degrees","hoursLeft":-9},{"band":"above 15 and up to 25 degrees","hoursLeft":12}],"lotRejected":null,"note":"A look ahead. Nothing was recorded.","sources":[{"label":"Cold Verdict record"}]}
+
+-> tools/call list-lots {}
+<- {"lots":[{"lot":"L-2291","product":"Cold chain vial 10 mL","records":3,"verdict":"hold","rejected":false}],"sources":[{"label":"Cold Verdict record"}]}
+
+The second list-lots answer is the same as the first: the look ahead changed nothing.

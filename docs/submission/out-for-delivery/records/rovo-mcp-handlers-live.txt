@@ -1,0 +1,26 @@
+Copy of docs/reports/out-for-delivery/rovo-mcp-handlers-live.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T18:52:48.109Z",
+ "note": "Live on the development site, 9 Dec 2026: the exported handlers that the Rovo actions and the MCP tools call (manifest: where-fn for where_is_the_fix, wait-fn for wait_or_work_around), run through the dev-only self check with the payload shape Rovo and MCP send ({ link }). This is the function behind the chat and the agent; it is not a capture of the Rovo chat window. The first where_is_the_fix calls that day answered \"Could not read the releases: it answered 504\": the read of 100 aiohttp releases a page timed out; rule 69 reads 30, then 10, a page, and this call came after that deploy.",
+ "calls": [
+  {
+   "name": "where_is_the_fix",
+   "input": {
+    "link": "https://github.com/aio-libs/aiohttp/pull/13830"
+   },
+   "answer": "{\"title\":\"Fix secure shared cookie\",\"stop\":\"On the registry\",\"stops\":[{\"stop\":\"Reported\",\"date\":\"27 Sep 2026\"},{\"stop\":\"Fixed\",\"date\":\"27 Sep 2026\",\"detail\":\"pull request 13830\"},{\"stop\":\"Released\",\"date\":\"5 Oct 2026\",\"detail\":\"v3.14.4\"},{\"stop\":\"On the registry\",\"date\":\"5 Oct 2026\",\"detail\":\"aiohttp 3.14.4 on PyPI\"}],\"notes\":[\"The notes of v3.14.4 name pull request 13830. The fix was copied to that release line.\"],\"install\":\"pip install aiohttp==3.14.4\",\"readAt\":\"2026-12-09T18:52:25.793Z\",\"sources\":[{\"label\":\"The upstream item\",\"url\":\"https://github.com/aio-libs/aiohttp/pull/13830\"},{\"label\":\"Release v3.14.4\",\"url\":\"https://github.com/aio-libs/aiohttp/releases/tag/v3.14.4\"},{\"label\":\"aiohttp 3.14.4 on the registry\",\"url\":\"https://pypi.org/project/aiohttp/3.14.4/\"}]}",
+   "ms": 22928,
+   "at": "2026-12-09T18:52:48.109Z"
+  },
+  {
+   "name": "wait_or_work_around",
+   "input": {
+    "link": "https://github.com/astral-sh/uv/issues/23576"
+   },
+   "answer": "{\"stop\":\"Fixed\",\"verdict\":\"Wait\",\"advice\":\"Wait. The fix is made and waits for a release. The next release is 2 days later than its usual gap. From its last 30 releases: one about every 3 days, the last 5 days ago. Not a promise: in past cases like this, about 8 in 10 fixes shipped within 30 days.\",\"when\":\"This project releases about every 3 days (middle half: 2 to 5). The last release was 5 days ago.\",\"odds\":null,\"readAt\":\"2026-12-09T18:47:01.812Z\",\"sources\":[{\"label\":\"The upstream item\",\"url\":\"https://github.com/astral-sh/uv/issues/23576\"}]}",
+   "ms": 9595,
+   "at": "2026-12-09T18:47:11.379Z"
+  }
+ ]
+}

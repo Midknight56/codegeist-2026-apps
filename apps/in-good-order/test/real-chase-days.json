@@ -1,0 +1,11 @@
+{
+ "source": "jira.mongodb.org public Jira",
+ "from": "2024-12-16",
+ "to": "2025-12-15",
+ "issues": 222,
+ "stays": 312,
+ "medianDays": 2.3,
+ "meanDays": 8.4,
+ "p75Days": 13.8,
+ "under1Day": 130
+}

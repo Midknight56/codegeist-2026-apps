@@ -1,0 +1,13 @@
+A wake on a service project, run on the app's development site on 10 December 2026 (05:21 UTC). ITO is a service project
+there. Read back through the Jira REST API. Words from the run, not a picture.
+
+1. Work item ITO-9689 was made in ITO (Jira answers projectTypeKey "service_desk").
+2. An internal comment with a "Workaround:" line was added (Jira answers jsdPublic false).
+3. A public comment with another "Workaround:" line was added (jsdPublic true).
+4. "Blocked by https://github.com/pydantic/pydantic/issues/13993" was written in the description. That fix had arrived.
+5. 40 seconds later the work item held one comment by the app:
+   - jsdPublic false (an internal note)
+   - it quotes the public workaround line
+   - it does not quote the internal one
+
+The log of the run said "links ITO-9689: 1 new" and no error.

@@ -1,0 +1,26 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+*.local.*
+*.log
+.forge/
+static/*/build/
+package-lock.json
+!packages/kit/dist/
+static/*/build-live/
+apps/*/static/ui/build-live/
+docs/evidence/cold-verdict/live-files/*
+# made up by docs/evidence/cold-verdict/make-live-files.mjs, and read by a browser walk
+!docs/evidence/cold-verdict/live-files/truck_report.pdf
+docs/evidence/cold-verdict/.run-*.mjs
+docs/evidence/cold-verdict/.write-*.mjs
+
+# walk failure screenshots are never committed
+apps/*/round*-fail.png
+# the walks also write names such as loan-fail.png and cold-fail.png
+apps/*/*fail*.png
+# Python writes these beside the film tools when they run
+__pycache__/

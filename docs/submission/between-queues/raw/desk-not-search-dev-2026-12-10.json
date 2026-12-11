@@ -1,0 +1,79 @@
+{
+  "readOn": "2026-12-10",
+  "site": "one-atlas-jxyk.atlassian.net (development site, version 8.2.0)",
+  "readBy": "the project lead, signed in, in the browser; the REST count agreed (approximate-count 14)",
+  "desk": "FAC Facilities",
+  "teamQueues": {
+    "Questions for facilities": 0,
+    "AMER Team": 0,
+    "EMEA Team": 0,
+    "APAC Team": 0,
+    "Maintenance Requests": 5
+  },
+  "allOpen": 21,
+  "jira": {
+    "jql": "project = FAC AND resolution = Unresolved AND NOT (issuetype = \"Questions for facilities\" OR Region in iqlFunction(\"Name = AMER\") OR Region in iqlFunction(\"Name = EMEA\") OR Region in iqlFunction(\"Name = APAC\") OR \"request type\" in (\"Report a maintenance issue (FAC)\", \"Routine maintenance (FAC)\"))",
+    "footer": "14 of 14",
+    "count": 14,
+    "keys": [
+      "FAC-268",
+      "FAC-242",
+      "FAC-188",
+      "FAC-187",
+      "FAC-186",
+      "FAC-185",
+      "FAC-180",
+      "FAC-179",
+      "FAC-177",
+      "FAC-172",
+      "FAC-169",
+      "FAC-167",
+      "FAC-165",
+      "FAC-163"
+    ],
+    "still": "stills/35-jira-desk-not-search-live.png (three strips of one screen: the rule box, the Work column only, the footer; names cut out)"
+  },
+  "app": {
+    "headline": "21 open requests. 16 reach no team queue.",
+    "inNoTeamQueue": 16,
+    "keys": [
+      "FAC-268",
+      "FAC-247",
+      "FAC-242",
+      "FAC-188",
+      "FAC-187",
+      "FAC-186",
+      "FAC-185",
+      "FAC-183",
+      "FAC-180",
+      "FAC-179",
+      "FAC-177",
+      "FAC-172",
+      "FAC-169",
+      "FAC-167",
+      "FAC-165",
+      "FAC-163"
+    ],
+    "repairLine": "With the new queue: 21 open requests. 0 are in no queue. 0 are in two queues.",
+    "kindsNotMadeYet": 4,
+    "still": "stills/36-app-desk-repair-live.png (nothing saved, no button that writes pressed)"
+  },
+  "jiraLeavesOut": [
+    "FAC-183",
+    "FAC-247"
+  ],
+  "regionEmpty": {
+    "jql": "project = FAC AND resolution = Unresolved AND region is EMPTY",
+    "keys": [
+      "FAC-247",
+      "FAC-183"
+    ],
+    "readBy": "the project lead, signed in, on the development site, about 1:15 PM Jamaica time, 10 Dec 2026"
+  },
+  "regionNotEmpty": {
+    "jql": "project = FAC AND resolution = Unresolved AND region is not EMPTY",
+    "count": 14,
+    "note": "the other 14 of the 16; both region empty requests have a request type set and are not \"Questions for facilities\""
+  },
+  "why": "Jira's NOT search drops exactly the 2 requests with an empty Region: NOT never matches an empty field. The other 14 fall out because the 3 region queues hold 0 open requests on this test desk."
+}

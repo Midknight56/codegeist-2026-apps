@@ -1,0 +1,23 @@
+Before Install, run on the real Jira site midknight-dev, 9 Dec 2026.
+The test project BIVAL has the rule on its Done transition. BIVAL-1 is "Approve yargs 18.0.0", BIVAL-2 is "Approve yargs 18.1.0".
+The Approve button was pressed in the app by a person, for yargs 18.0.0 only (not by a REST call).
+
+Read the approval record on BIVAL-1 (written by the Approve button)
+  GET /rest/api/3/issue/BIVAL-1/properties/bi.approval -> HTTP 200
+  state=approved, name=yargs, version=18.0.0, fingerprint=sha512-4UEqdc2RYGHZc7Doy..., reasons=3, recorded by the app
+
+BIVAL-2 (yargs 18.1.0, not approved): move to Done
+  POST /rest/api/3/issue/BIVAL-2/transitions -> HTTP 400
+  Jira said: This package version is not approved in Before Install. Open the request there and approve it first.
+
+BIVAL-2 status after the refusal
+  GET /rest/api/3/issue/BIVAL-2?fields=status -> HTTP 200
+  status: Backlog
+
+BIVAL-1 (yargs 18.0.0, approved by the button): move to Done
+  POST /rest/api/3/issue/BIVAL-1/transitions -> HTTP 204
+  (no body)
+
+BIVAL-1 status
+  GET /rest/api/3/issue/BIVAL-1?fields=status -> HTTP 200
+  status: Done

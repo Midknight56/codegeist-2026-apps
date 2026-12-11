@@ -1,0 +1,124 @@
+Copy of docs/reports/out-for-delivery/studies/S5-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T14:18:01.438Z",
+ "windowDays": 30,
+ "pairs": 1894,
+ "judged": 920,
+ "skipped": {
+  "started under 30 days ago: the outcome is not seen yet": 485,
+  "upstream item reported after the wait began": 408,
+  "already out on that day: no prediction": 55,
+  "reopened: its stops on that day cannot be told": 26
+ },
+ "wait": {
+  "count": 12,
+  "by": {
+   "S3": 10,
+   "S1": 2
+  },
+  "right": 9,
+  "share": "75%",
+  "dueVsActualMedianDaysOff": 4.8,
+  "withDue": 10
+ },
+ "workAround": {
+  "count": 242,
+  "by": {
+   "S3": 74,
+   "S1": 168
+  },
+  "right": 236,
+  "share": "98%"
+ },
+ "notSure": {
+  "count": 666,
+  "by": {
+   "S3": 262,
+   "S1": 404
+  },
+  "fixedIn30": 78,
+  "share": "12%"
+ },
+ "notSureOnAFix": {
+  "count": 83,
+  "outIn30": 14,
+  "share": "17%"
+ },
+ "notSureOnAnOpenIssue": {
+  "count": 583,
+  "fixedIn30": 78,
+  "share": "13%"
+ },
+ "gapLimits": {
+  "7": {
+   "count": 9,
+   "outIn30": 6,
+   "share": "67%"
+  },
+  "10": {
+   "count": 12,
+   "outIn30": 9,
+   "share": "75%"
+  },
+  "14": {
+   "count": 19,
+   "outIn30": 11,
+   "share": "58%"
+  },
+  "21": {
+   "count": 20,
+   "outIn30": 11,
+   "share": "55%"
+  },
+  "30": {
+   "count": 31,
+   "outIn30": 12,
+   "share": "39%"
+  },
+  "45": {
+   "count": 41,
+   "outIn30": 18,
+   "share": "44%"
+  }
+ },
+ "workAroundByAge": {
+  "new, open 30 days or less": {
+   "workAround": {
+    "count": 30,
+    "fixedIn30": 2,
+    "share": "7%"
+   },
+   "notSureOddsKnown": {
+    "count": 170,
+    "fixedIn30": 48,
+    "share": "28%"
+   },
+   "everyOpenIssue": {
+    "count": 326,
+    "fixedIn30": 71,
+    "share": "22%"
+   }
+  },
+  "old, open over 30 days": {
+   "workAround": {
+    "count": 212,
+    "fixedIn30": 4,
+    "share": "2%"
+   },
+   "notSureOddsKnown": {
+    "count": 24,
+    "fixedIn30": 3,
+    "share": "13%"
+   },
+   "everyOpenIssue": {
+    "count": 499,
+    "fixedIn30": 13,
+    "share": "3%"
+   }
+  }
+ },
+ "lookFirst": 0,
+ "reads": 0,
+ "fromCache": 7102
+}

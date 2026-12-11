@@ -1,0 +1,118 @@
+Copy of docs/reports/out-for-delivery/silent-chart-rows.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "from": "S4-cases.json and S7-leftout-cases.json, by scripts/headline.mjs",
+ "median": 32.4,
+ "rows": [
+  {
+   "key": "MNG-8632",
+   "jira": "https://issues.apache.org/jira/browse/MNG-8632",
+   "upstream": "https://github.com/eclipse-sisu/sisu-project/issues/174",
+   "study": "S4",
+   "since": "2026-02-07",
+   "silent": true,
+   "days": 304.6,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "OOM-3360",
+   "jira": "https://lf-onap.atlassian.net/browse/OOM-3360",
+   "upstream": "https://github.com/chartmuseum/helm-push/issues/225",
+   "study": "S4",
+   "since": "2026-02-09",
+   "silent": true,
+   "days": 303.4,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "JAMES-3979",
+   "jira": "https://issues.apache.org/jira/browse/JAMES-3979",
+   "upstream": "https://github.com/linagora/tmail-backend/pull/1438",
+   "study": "S4",
+   "since": "2026-02-25",
+   "silent": true,
+   "days": 286.8,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "MDL-88018",
+   "jira": "https://moodle.atlassian.net/browse/MDL-88018",
+   "upstream": "https://github.com/firebase/php-jwt/issues/561",
+   "study": "S7",
+   "since": "2026-06-11",
+   "silent": true,
+   "days": 180.9,
+   "readAt": "2026-12-09T15:45:48.471Z"
+  },
+  {
+   "key": "MDEV-41376",
+   "jira": "https://jira.mariadb.org/browse/MDEV-41376",
+   "upstream": "https://github.com/mroonga/mroonga/pull/1262",
+   "study": "S4",
+   "since": "2026-10-23",
+   "silent": true,
+   "days": 46.9,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "MON-4725",
+   "jira": "https://redhat.atlassian.net/browse/MON-4725",
+   "upstream": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52252 https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52224",
+   "study": "S4",
+   "since": "2026-11-07",
+   "silent": true,
+   "days": 32.4,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "ENTMQSTPR-196",
+   "jira": "https://redhat.atlassian.net/browse/ENTMQSTPR-196",
+   "upstream": "https://github.com/kroxylicious/kroxylicious/pull/5289",
+   "study": "S4",
+   "since": "2026-11-19",
+   "silent": true,
+   "days": 19.8,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "QTBUG-152258",
+   "jira": "https://qt-project.atlassian.net/browse/QTBUG-152258",
+   "upstream": "https://github.com/spdx/ntia-conformance-checker/issues/481 https://github.com/spdx/ntia-conformance-checker/issues/482",
+   "study": "S4",
+   "since": "2026-11-27",
+   "silent": true,
+   "days": 12.2,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  },
+  {
+   "key": "OCPSTRAT-3982",
+   "jira": "https://redhat.atlassian.net/browse/OCPSTRAT-3982",
+   "upstream": "https://github.com/kubernetes-sigs/kueue/pull/17500 https://github.com/kubernetes-sigs/kueue/pull/17675",
+   "study": "S7",
+   "since": "2026-11-30",
+   "silent": true,
+   "days": 9.2,
+   "readAt": "2026-12-09T15:45:48.471Z"
+  },
+  {
+   "key": "RHEL-316022",
+   "jira": "https://redhat.atlassian.net/browse/RHEL-316022",
+   "upstream": "https://github.com/cockpit-project/cockpit-podman/pull/2685",
+   "study": "S7",
+   "since": "2026-12-04",
+   "silent": true,
+   "days": 5.2,
+   "readAt": "2026-12-09T15:45:48.471Z"
+  },
+  {
+   "key": "RHCLOUD-53997",
+   "jira": "https://redhat.atlassian.net/browse/RHCLOUD-53997",
+   "upstream": "https://github.com/RedHatInsights/insights-schemas-java/pull/249",
+   "study": "S4",
+   "since": "2026-12-04",
+   "silent": true,
+   "days": 5.1,
+   "readAt": "2026-12-09T10:04:29.743Z"
+  }
+ ]
+}

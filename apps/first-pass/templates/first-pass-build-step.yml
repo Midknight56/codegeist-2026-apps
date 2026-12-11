@@ -1,0 +1,23 @@
+# GitHub Actions: read the build on the build machine and keep only its facts, as a file the First Pass "Build check" accepts.
+# Setup, once: copy read-build.mjs (from apps/first-pass/tools in the public repo) to .first-pass/read-build.mjs.
+# After a run: download the artifact first-pass-facts and drop first-pass-facts.json on "Build check". The build file itself stays on the runner.
+name: first-pass-facts
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+jobs:
+  facts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # your own build steps go here and make app-release.apk (or .aab, .ipa)
+      - name: Read the build
+        run: node .first-pass/read-build.mjs app-release.apk > first-pass-facts.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: first-pass-facts
+          path: first-pass-facts.json

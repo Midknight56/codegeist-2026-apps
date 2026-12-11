@@ -1,0 +1,13 @@
+{
+  "files": 93,
+  "judged": 268,
+  "wrong": 0,
+  "readableMin": 58.7,
+  "readableMax": 690,
+  "blurredMin": 1.4,
+  "blurredMax": 5.1,
+  "blankMax": 0.00001,
+  "contentMin": 0.00684,
+  "copyMax": 17,
+  "otherMin": 25
+}

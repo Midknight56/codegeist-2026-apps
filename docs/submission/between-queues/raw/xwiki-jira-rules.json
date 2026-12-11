@@ -1,0 +1,2062 @@
+{
+ "site": "jira.xwiki.org",
+ "read": "2026-12-09",
+ "scope": "resolution = Fixed AND project in (XCOMMONS, XRENDERING, XWIKI) AND fixVersion in (17.4.6, 17.7.0-rc-1, 17.7.0, 17.9.0-rc-1, 17.9.0)",
+ "tickets": [
+  {
+   "key": "XWIKI-23630",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23628",
+   "type": "Bug",
+   "components": [
+    "Jetty resources (Tool)"
+   ]
+  },
+  {
+   "key": "XWIKI-23624",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23622",
+   "type": "Bug",
+   "components": [
+    "CKEditor"
+   ]
+  },
+  {
+   "key": "XWIKI-23613",
+   "type": "Bug",
+   "components": [
+    "Observation"
+   ]
+  },
+  {
+   "key": "XWIKI-23612",
+   "type": "Bug",
+   "components": [
+    "Observation"
+   ]
+  },
+  {
+   "key": "XWIKI-23607",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23604",
+   "type": "Bug",
+   "components": [
+    "Live Data"
+   ]
+  },
+  {
+   "key": "XWIKI-23600",
+   "type": "Bug",
+   "components": [
+    "Distribution - Debian"
+   ]
+  },
+  {
+   "key": "XWIKI-23599",
+   "type": "Bug",
+   "components": [
+    "Export - PDF"
+   ]
+  },
+  {
+   "key": "XWIKI-23598",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23595",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23589",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23588",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-23587",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23586",
+   "type": "Bug",
+   "components": [
+    "User"
+   ]
+  },
+  {
+   "key": "XWIKI-23584",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23583",
+   "type": "Improvement",
+   "components": [
+    "Test Framework"
+   ]
+  },
+  {
+   "key": "XWIKI-23581",
+   "type": "Bug",
+   "components": [
+    "Annotations"
+   ]
+  },
+  {
+   "key": "XWIKI-23577",
+   "type": "Bug",
+   "components": [
+    "Repository"
+   ]
+  },
+  {
+   "key": "XWIKI-23574",
+   "type": "Improvement",
+   "components": [
+    "Repository"
+   ]
+  },
+  {
+   "key": "XWIKI-23571",
+   "type": "Bug",
+   "components": [
+    "Jetty resources (Tool)"
+   ]
+  },
+  {
+   "key": "XWIKI-23570",
+   "type": "Bug",
+   "components": [
+    "Distribution - Debian"
+   ]
+  },
+  {
+   "key": "XWIKI-23569",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23568",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23567",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23566",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23565",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23564",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23563",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23562",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23559",
+   "type": "Improvement",
+   "components": [
+    "Repository"
+   ]
+  },
+  {
+   "key": "XWIKI-23558",
+   "type": "Bug",
+   "components": [
+    "CKEditor"
+   ]
+  },
+  {
+   "key": "XWIKI-23556",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23555",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23552",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-23549",
+   "type": "Improvement",
+   "components": [
+    "Icon - Icon Themes"
+   ]
+  },
+  {
+   "key": "XWIKI-23547",
+   "type": "Bug",
+   "components": [
+    "Logging"
+   ]
+  },
+  {
+   "key": "XWIKI-23546",
+   "type": "Improvement",
+   "components": [
+    "Index"
+   ]
+  },
+  {
+   "key": "XWIKI-23528",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23523",
+   "type": "Bug",
+   "components": [
+    "Live Data"
+   ]
+  },
+  {
+   "key": "XWIKI-23522",
+   "type": "Task",
+   "components": [
+    "Search - Solr"
+   ]
+  },
+  {
+   "key": "XWIKI-23521",
+   "type": "New Feature",
+   "components": [
+    "Observation"
+   ]
+  },
+  {
+   "key": "XWIKI-23520",
+   "type": "New Feature",
+   "components": [
+    "Observation"
+   ]
+  },
+  {
+   "key": "XWIKI-23518",
+   "type": "Bug",
+   "components": [
+    "Distribution - Flavor"
+   ]
+  },
+  {
+   "key": "XWIKI-23482",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23474",
+   "type": "New Feature",
+   "components": [
+    "Observation"
+   ]
+  },
+  {
+   "key": "XWIKI-23467",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23463",
+   "type": "Bug",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23453",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23451",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-23449",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23446",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23443",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-23442",
+   "type": "Bug",
+   "components": [
+    "Image"
+   ]
+  },
+  {
+   "key": "XWIKI-23441",
+   "type": "Bug",
+   "components": [
+    "Storage - Merge"
+   ]
+  },
+  {
+   "key": "XWIKI-23440",
+   "type": "Bug",
+   "components": [
+    "Storage - Merge"
+   ]
+  },
+  {
+   "key": "XWIKI-23438",
+   "type": "Bug",
+   "components": [
+    "Jetty resources (Tool)"
+   ]
+  },
+  {
+   "key": "XWIKI-23437",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23436",
+   "type": "Bug",
+   "components": [
+    "Realtime"
+   ]
+  },
+  {
+   "key": "XWIKI-23433",
+   "type": "Bug",
+   "components": [
+    "CKEditor"
+   ]
+  },
+  {
+   "key": "XWIKI-23432",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23431",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23430",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23425",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23424",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23422",
+   "type": "Bug",
+   "components": [
+    "WYSIWYG Editor"
+   ]
+  },
+  {
+   "key": "XWIKI-23419",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-23415",
+   "type": "Bug",
+   "components": [
+    "Live Data"
+   ]
+  },
+  {
+   "key": "XWIKI-23413",
+   "type": "Bug",
+   "components": [
+    "Bootstrap"
+   ]
+  },
+  {
+   "key": "XWIKI-23410",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23409",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23408",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-23406",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-23402",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-23400",
+   "type": "Bug",
+   "components": [
+    "Administration"
+   ]
+  },
+  {
+   "key": "XWIKI-23399",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-23396",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23394",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23390",
+   "type": "Bug",
+   "components": [
+    "Tree"
+   ]
+  },
+  {
+   "key": "XWIKI-23384",
+   "type": "Bug",
+   "components": [
+    "WYSIWYG Editor"
+   ]
+  },
+  {
+   "key": "XWIKI-23365",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-23361",
+   "type": "Bug",
+   "components": [
+    "Wiki"
+   ]
+  },
+  {
+   "key": "XWIKI-23360",
+   "type": "Bug",
+   "components": [
+    "Wiki"
+   ]
+  },
+  {
+   "key": "XWIKI-23359",
+   "type": "Bug",
+   "components": [
+    "Wiki"
+   ]
+  },
+  {
+   "key": "XWIKI-23355",
+   "type": "Bug",
+   "components": [
+    "REST"
+   ]
+  },
+  {
+   "key": "XWIKI-23345",
+   "type": "Improvement",
+   "components": [
+    "WYSIWYG Editor"
+   ]
+  },
+  {
+   "key": "XWIKI-23337",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-23333",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-23273",
+   "type": "Bug",
+   "components": [
+    "Invitation"
+   ]
+  },
+  {
+   "key": "XWIKI-23262",
+   "type": "Bug",
+   "components": [
+    "CKEditor",
+    "Realtime"
+   ]
+  },
+  {
+   "key": "XWIKI-23254",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-23212",
+   "type": "Bug",
+   "components": [
+    "CKEditor",
+    "Realtime"
+   ]
+  },
+  {
+   "key": "XWIKI-23201",
+   "type": "Bug",
+   "components": [
+    "Icon - Icon Themes"
+   ]
+  },
+  {
+   "key": "XWIKI-23196",
+   "type": "Improvement",
+   "components": [
+    "Office"
+   ]
+  },
+  {
+   "key": "XWIKI-23190",
+   "type": "Bug",
+   "components": [
+    "Live Data"
+   ]
+  },
+  {
+   "key": "XWIKI-23141",
+   "type": "Improvement",
+   "components": [
+    "Realtime"
+   ]
+  },
+  {
+   "key": "XWIKI-23080",
+   "type": "Improvement",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-22982",
+   "type": "Bug",
+   "components": [
+    "Notifications"
+   ]
+  },
+  {
+   "key": "XWIKI-22817",
+   "type": "Bug",
+   "components": [
+    "Dashboard"
+   ]
+  },
+  {
+   "key": "XWIKI-22806",
+   "type": "Improvement",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22408",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22407",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22406",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22405",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22191",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-21782",
+   "type": "Improvement",
+   "components": [
+    "WYSIWYG Editor"
+   ]
+  },
+  {
+   "key": "XWIKI-21417",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-20945",
+   "type": "Bug",
+   "components": [
+    "Rendering"
+   ]
+  },
+  {
+   "key": "XWIKI-20944",
+   "type": "Bug",
+   "components": [
+    "Rendering",
+    "Rendering - Include Macro"
+   ]
+  },
+  {
+   "key": "XWIKI-20630",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-19331",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-18826",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-18770",
+   "type": "Bug",
+   "components": [
+    "Refactoring"
+   ]
+  },
+  {
+   "key": "XWIKI-18337",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-17431",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-17011",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-14136",
+   "type": "Improvement",
+   "components": [
+    "Repository"
+   ]
+  },
+  {
+   "key": "XWIKI-2470",
+   "type": "Improvement",
+   "components": [
+    "Old Core",
+    "Realtime",
+    "WYSIWYG Editor"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3453",
+   "type": "Improvement",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3452",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3450",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3448",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3447",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3446",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3445",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3444",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3443",
+   "type": "Task",
+   "components": [
+    "Development Issues only - Test"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3442",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3441",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3440",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3439",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3438",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3437",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3436",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3435",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3434",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3433",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3432",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3431",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3430",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3429",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3428",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3426",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3423",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3422",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3421",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3404",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3403",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3402",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3401",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3400",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3399",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3398",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3397",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3396",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3395",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3394",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3393",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3392",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3391",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3390",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3389",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3388",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3387",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3386",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "rule": "component = \"Development Issues only\"",
+   "keys": [
+    "XCOMMONS-3391",
+    "XCOMMONS-3394",
+    "XCOMMONS-3395",
+    "XCOMMONS-3402",
+    "XCOMMONS-3403",
+    "XCOMMONS-3422",
+    "XCOMMONS-3426",
+    "XCOMMONS-3428",
+    "XCOMMONS-3429",
+    "XCOMMONS-3432",
+    "XCOMMONS-3435",
+    "XCOMMONS-3436",
+    "XCOMMONS-3440",
+    "XCOMMONS-3441",
+    "XCOMMONS-3442",
+    "XCOMMONS-3444",
+    "XCOMMONS-3447",
+    "XCOMMONS-3452",
+    "XCOMMONS-3453",
+    "XWIKI-18337",
+    "XWIKI-18826",
+    "XWIKI-19331",
+    "XWIKI-22405",
+    "XWIKI-22406",
+    "XWIKI-22407",
+    "XWIKI-22408",
+    "XWIKI-22806",
+    "XWIKI-23337",
+    "XWIKI-23394",
+    "XWIKI-23396",
+    "XWIKI-23431",
+    "XWIKI-23449",
+    "XWIKI-23463",
+    "XWIKI-23482",
+    "XWIKI-23565",
+    "XWIKI-23569",
+    "XWIKI-23624"
+   ]
+  },
+  {
+   "rule": "component != \"Development Issues only\"",
+   "keys": [
+    "XCOMMONS-3386",
+    "XCOMMONS-3387",
+    "XCOMMONS-3388",
+    "XCOMMONS-3389",
+    "XCOMMONS-3390",
+    "XCOMMONS-3392",
+    "XCOMMONS-3393",
+    "XCOMMONS-3396",
+    "XCOMMONS-3397",
+    "XCOMMONS-3398",
+    "XCOMMONS-3399",
+    "XCOMMONS-3400",
+    "XCOMMONS-3401",
+    "XCOMMONS-3404",
+    "XCOMMONS-3421",
+    "XCOMMONS-3423",
+    "XCOMMONS-3430",
+    "XCOMMONS-3431",
+    "XCOMMONS-3433",
+    "XCOMMONS-3434",
+    "XCOMMONS-3437",
+    "XCOMMONS-3438",
+    "XCOMMONS-3439",
+    "XCOMMONS-3443",
+    "XCOMMONS-3445",
+    "XCOMMONS-3446",
+    "XCOMMONS-3448",
+    "XCOMMONS-3450",
+    "XWIKI-14136",
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18770",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21417",
+    "XWIKI-21782",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23080",
+    "XWIKI-23141",
+    "XWIKI-23190",
+    "XWIKI-23196",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23345",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23365",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23399",
+    "XWIKI-23400",
+    "XWIKI-23402",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23409",
+    "XWIKI-23410",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23424",
+    "XWIKI-23425",
+    "XWIKI-23430",
+    "XWIKI-23432",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23443",
+    "XWIKI-23446",
+    "XWIKI-23451",
+    "XWIKI-23453",
+    "XWIKI-23467",
+    "XWIKI-23474",
+    "XWIKI-23518",
+    "XWIKI-23520",
+    "XWIKI-23521",
+    "XWIKI-23522",
+    "XWIKI-23523",
+    "XWIKI-23528",
+    "XWIKI-23546",
+    "XWIKI-23547",
+    "XWIKI-23549",
+    "XWIKI-23555",
+    "XWIKI-23556",
+    "XWIKI-23558",
+    "XWIKI-23559",
+    "XWIKI-23562",
+    "XWIKI-23563",
+    "XWIKI-23564",
+    "XWIKI-23566",
+    "XWIKI-23567",
+    "XWIKI-23568",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23574",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23583",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23587",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23598",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23607",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23628",
+    "XWIKI-23630",
+    "XWIKI-2470"
+   ]
+  },
+  {
+   "rule": "component != \"Development Issues only\" OR component is EMPTY",
+   "keys": [
+    "XCOMMONS-3386",
+    "XCOMMONS-3387",
+    "XCOMMONS-3388",
+    "XCOMMONS-3389",
+    "XCOMMONS-3390",
+    "XCOMMONS-3392",
+    "XCOMMONS-3393",
+    "XCOMMONS-3396",
+    "XCOMMONS-3397",
+    "XCOMMONS-3398",
+    "XCOMMONS-3399",
+    "XCOMMONS-3400",
+    "XCOMMONS-3401",
+    "XCOMMONS-3404",
+    "XCOMMONS-3421",
+    "XCOMMONS-3423",
+    "XCOMMONS-3430",
+    "XCOMMONS-3431",
+    "XCOMMONS-3433",
+    "XCOMMONS-3434",
+    "XCOMMONS-3437",
+    "XCOMMONS-3438",
+    "XCOMMONS-3439",
+    "XCOMMONS-3443",
+    "XCOMMONS-3445",
+    "XCOMMONS-3446",
+    "XCOMMONS-3448",
+    "XCOMMONS-3450",
+    "XWIKI-14136",
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18770",
+    "XWIKI-20630",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21417",
+    "XWIKI-21782",
+    "XWIKI-22191",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23080",
+    "XWIKI-23141",
+    "XWIKI-23190",
+    "XWIKI-23196",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23345",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23365",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23399",
+    "XWIKI-23400",
+    "XWIKI-23402",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23409",
+    "XWIKI-23410",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23424",
+    "XWIKI-23425",
+    "XWIKI-23430",
+    "XWIKI-23432",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23443",
+    "XWIKI-23446",
+    "XWIKI-23451",
+    "XWIKI-23453",
+    "XWIKI-23467",
+    "XWIKI-23474",
+    "XWIKI-23518",
+    "XWIKI-23520",
+    "XWIKI-23521",
+    "XWIKI-23522",
+    "XWIKI-23523",
+    "XWIKI-23528",
+    "XWIKI-23546",
+    "XWIKI-23547",
+    "XWIKI-23549",
+    "XWIKI-23552",
+    "XWIKI-23555",
+    "XWIKI-23556",
+    "XWIKI-23558",
+    "XWIKI-23559",
+    "XWIKI-23562",
+    "XWIKI-23563",
+    "XWIKI-23564",
+    "XWIKI-23566",
+    "XWIKI-23567",
+    "XWIKI-23568",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23574",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23583",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23587",
+    "XWIKI-23588",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23598",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23607",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23628",
+    "XWIKI-23630",
+    "XWIKI-2470"
+   ]
+  },
+  {
+   "rule": "component is EMPTY",
+   "keys": [
+    "XWIKI-20630",
+    "XWIKI-22191",
+    "XWIKI-23552",
+    "XWIKI-23588"
+   ]
+  },
+  {
+   "rule": "component is not EMPTY",
+   "keys": [
+    "XCOMMONS-3386",
+    "XCOMMONS-3387",
+    "XCOMMONS-3388",
+    "XCOMMONS-3389",
+    "XCOMMONS-3390",
+    "XCOMMONS-3391",
+    "XCOMMONS-3392",
+    "XCOMMONS-3393",
+    "XCOMMONS-3394",
+    "XCOMMONS-3395",
+    "XCOMMONS-3396",
+    "XCOMMONS-3397",
+    "XCOMMONS-3398",
+    "XCOMMONS-3399",
+    "XCOMMONS-3400",
+    "XCOMMONS-3401",
+    "XCOMMONS-3402",
+    "XCOMMONS-3403",
+    "XCOMMONS-3404",
+    "XCOMMONS-3421",
+    "XCOMMONS-3422",
+    "XCOMMONS-3423",
+    "XCOMMONS-3426",
+    "XCOMMONS-3428",
+    "XCOMMONS-3429",
+    "XCOMMONS-3430",
+    "XCOMMONS-3431",
+    "XCOMMONS-3432",
+    "XCOMMONS-3433",
+    "XCOMMONS-3434",
+    "XCOMMONS-3435",
+    "XCOMMONS-3436",
+    "XCOMMONS-3437",
+    "XCOMMONS-3438",
+    "XCOMMONS-3439",
+    "XCOMMONS-3440",
+    "XCOMMONS-3441",
+    "XCOMMONS-3442",
+    "XCOMMONS-3443",
+    "XCOMMONS-3444",
+    "XCOMMONS-3445",
+    "XCOMMONS-3446",
+    "XCOMMONS-3447",
+    "XCOMMONS-3448",
+    "XCOMMONS-3450",
+    "XCOMMONS-3452",
+    "XCOMMONS-3453",
+    "XWIKI-14136",
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18337",
+    "XWIKI-18770",
+    "XWIKI-18826",
+    "XWIKI-19331",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21417",
+    "XWIKI-21782",
+    "XWIKI-22405",
+    "XWIKI-22406",
+    "XWIKI-22407",
+    "XWIKI-22408",
+    "XWIKI-22806",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23080",
+    "XWIKI-23141",
+    "XWIKI-23190",
+    "XWIKI-23196",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23337",
+    "XWIKI-23345",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23365",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23394",
+    "XWIKI-23396",
+    "XWIKI-23399",
+    "XWIKI-23400",
+    "XWIKI-23402",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23409",
+    "XWIKI-23410",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23424",
+    "XWIKI-23425",
+    "XWIKI-23430",
+    "XWIKI-23431",
+    "XWIKI-23432",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23443",
+    "XWIKI-23446",
+    "XWIKI-23449",
+    "XWIKI-23451",
+    "XWIKI-23453",
+    "XWIKI-23463",
+    "XWIKI-23467",
+    "XWIKI-23474",
+    "XWIKI-23482",
+    "XWIKI-23518",
+    "XWIKI-23520",
+    "XWIKI-23521",
+    "XWIKI-23522",
+    "XWIKI-23523",
+    "XWIKI-23528",
+    "XWIKI-23546",
+    "XWIKI-23547",
+    "XWIKI-23549",
+    "XWIKI-23555",
+    "XWIKI-23556",
+    "XWIKI-23558",
+    "XWIKI-23559",
+    "XWIKI-23562",
+    "XWIKI-23563",
+    "XWIKI-23564",
+    "XWIKI-23565",
+    "XWIKI-23566",
+    "XWIKI-23567",
+    "XWIKI-23568",
+    "XWIKI-23569",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23574",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23583",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23587",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23598",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23607",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23624",
+    "XWIKI-23628",
+    "XWIKI-23630",
+    "XWIKI-2470"
+   ]
+  },
+  {
+   "rule": "component in (\"Development Issues only\", \"Old Core\")",
+   "keys": [
+    "XCOMMONS-3391",
+    "XCOMMONS-3394",
+    "XCOMMONS-3395",
+    "XCOMMONS-3402",
+    "XCOMMONS-3403",
+    "XCOMMONS-3422",
+    "XCOMMONS-3426",
+    "XCOMMONS-3428",
+    "XCOMMONS-3429",
+    "XCOMMONS-3432",
+    "XCOMMONS-3435",
+    "XCOMMONS-3436",
+    "XCOMMONS-3440",
+    "XCOMMONS-3441",
+    "XCOMMONS-3442",
+    "XCOMMONS-3444",
+    "XCOMMONS-3447",
+    "XCOMMONS-3452",
+    "XCOMMONS-3453",
+    "XWIKI-18337",
+    "XWIKI-18826",
+    "XWIKI-19331",
+    "XWIKI-21417",
+    "XWIKI-22405",
+    "XWIKI-22406",
+    "XWIKI-22407",
+    "XWIKI-22408",
+    "XWIKI-22806",
+    "XWIKI-23337",
+    "XWIKI-23365",
+    "XWIKI-23394",
+    "XWIKI-23396",
+    "XWIKI-23399",
+    "XWIKI-23431",
+    "XWIKI-23443",
+    "XWIKI-23449",
+    "XWIKI-23463",
+    "XWIKI-23482",
+    "XWIKI-23565",
+    "XWIKI-23569",
+    "XWIKI-23624",
+    "XWIKI-2470"
+   ]
+  },
+  {
+   "rule": "component not in (\"Development Issues only\", \"Old Core\")",
+   "keys": [
+    "XCOMMONS-3386",
+    "XCOMMONS-3387",
+    "XCOMMONS-3388",
+    "XCOMMONS-3389",
+    "XCOMMONS-3390",
+    "XCOMMONS-3392",
+    "XCOMMONS-3393",
+    "XCOMMONS-3396",
+    "XCOMMONS-3397",
+    "XCOMMONS-3398",
+    "XCOMMONS-3399",
+    "XCOMMONS-3400",
+    "XCOMMONS-3401",
+    "XCOMMONS-3404",
+    "XCOMMONS-3421",
+    "XCOMMONS-3423",
+    "XCOMMONS-3430",
+    "XCOMMONS-3431",
+    "XCOMMONS-3433",
+    "XCOMMONS-3434",
+    "XCOMMONS-3437",
+    "XCOMMONS-3438",
+    "XCOMMONS-3439",
+    "XCOMMONS-3443",
+    "XCOMMONS-3445",
+    "XCOMMONS-3446",
+    "XCOMMONS-3448",
+    "XCOMMONS-3450",
+    "XWIKI-14136",
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18770",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21782",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23080",
+    "XWIKI-23141",
+    "XWIKI-23190",
+    "XWIKI-23196",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23345",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23400",
+    "XWIKI-23402",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23409",
+    "XWIKI-23410",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23424",
+    "XWIKI-23425",
+    "XWIKI-23430",
+    "XWIKI-23432",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23446",
+    "XWIKI-23451",
+    "XWIKI-23453",
+    "XWIKI-23467",
+    "XWIKI-23474",
+    "XWIKI-23518",
+    "XWIKI-23520",
+    "XWIKI-23521",
+    "XWIKI-23522",
+    "XWIKI-23523",
+    "XWIKI-23528",
+    "XWIKI-23546",
+    "XWIKI-23547",
+    "XWIKI-23549",
+    "XWIKI-23555",
+    "XWIKI-23556",
+    "XWIKI-23558",
+    "XWIKI-23559",
+    "XWIKI-23562",
+    "XWIKI-23563",
+    "XWIKI-23564",
+    "XWIKI-23566",
+    "XWIKI-23567",
+    "XWIKI-23568",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23574",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23583",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23587",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23598",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23607",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23628",
+    "XWIKI-23630"
+   ]
+  },
+  {
+   "rule": "component = \"Development Issues only\" OR issuetype = Task",
+   "keys": [
+    "XCOMMONS-3386",
+    "XCOMMONS-3387",
+    "XCOMMONS-3388",
+    "XCOMMONS-3389",
+    "XCOMMONS-3390",
+    "XCOMMONS-3391",
+    "XCOMMONS-3392",
+    "XCOMMONS-3393",
+    "XCOMMONS-3394",
+    "XCOMMONS-3395",
+    "XCOMMONS-3396",
+    "XCOMMONS-3397",
+    "XCOMMONS-3398",
+    "XCOMMONS-3399",
+    "XCOMMONS-3400",
+    "XCOMMONS-3401",
+    "XCOMMONS-3402",
+    "XCOMMONS-3403",
+    "XCOMMONS-3404",
+    "XCOMMONS-3421",
+    "XCOMMONS-3422",
+    "XCOMMONS-3423",
+    "XCOMMONS-3426",
+    "XCOMMONS-3428",
+    "XCOMMONS-3429",
+    "XCOMMONS-3430",
+    "XCOMMONS-3431",
+    "XCOMMONS-3432",
+    "XCOMMONS-3433",
+    "XCOMMONS-3434",
+    "XCOMMONS-3435",
+    "XCOMMONS-3436",
+    "XCOMMONS-3437",
+    "XCOMMONS-3438",
+    "XCOMMONS-3439",
+    "XCOMMONS-3440",
+    "XCOMMONS-3441",
+    "XCOMMONS-3442",
+    "XCOMMONS-3443",
+    "XCOMMONS-3444",
+    "XCOMMONS-3445",
+    "XCOMMONS-3446",
+    "XCOMMONS-3447",
+    "XCOMMONS-3448",
+    "XCOMMONS-3450",
+    "XCOMMONS-3452",
+    "XCOMMONS-3453",
+    "XWIKI-18337",
+    "XWIKI-18826",
+    "XWIKI-19331",
+    "XWIKI-22405",
+    "XWIKI-22406",
+    "XWIKI-22407",
+    "XWIKI-22408",
+    "XWIKI-22806",
+    "XWIKI-23337",
+    "XWIKI-23394",
+    "XWIKI-23396",
+    "XWIKI-23402",
+    "XWIKI-23409",
+    "XWIKI-23410",
+    "XWIKI-23424",
+    "XWIKI-23425",
+    "XWIKI-23430",
+    "XWIKI-23431",
+    "XWIKI-23432",
+    "XWIKI-23446",
+    "XWIKI-23449",
+    "XWIKI-23453",
+    "XWIKI-23463",
+    "XWIKI-23467",
+    "XWIKI-23482",
+    "XWIKI-23522",
+    "XWIKI-23528",
+    "XWIKI-23555",
+    "XWIKI-23556",
+    "XWIKI-23562",
+    "XWIKI-23563",
+    "XWIKI-23564",
+    "XWIKI-23565",
+    "XWIKI-23566",
+    "XWIKI-23567",
+    "XWIKI-23568",
+    "XWIKI-23569",
+    "XWIKI-23587",
+    "XWIKI-23598",
+    "XWIKI-23607",
+    "XWIKI-23624"
+   ]
+  },
+  {
+   "rule": "component != \"Development Issues only\" AND issuetype != Task",
+   "keys": [
+    "XWIKI-14136",
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18770",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21417",
+    "XWIKI-21782",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23080",
+    "XWIKI-23141",
+    "XWIKI-23190",
+    "XWIKI-23196",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23345",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23365",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23399",
+    "XWIKI-23400",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23443",
+    "XWIKI-23451",
+    "XWIKI-23474",
+    "XWIKI-23518",
+    "XWIKI-23520",
+    "XWIKI-23521",
+    "XWIKI-23523",
+    "XWIKI-23546",
+    "XWIKI-23547",
+    "XWIKI-23549",
+    "XWIKI-23558",
+    "XWIKI-23559",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23574",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23583",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23628",
+    "XWIKI-23630",
+    "XWIKI-2470"
+   ]
+  },
+  {
+   "rule": "issuetype = Bug AND component != \"Development Issues only\" OR component is EMPTY",
+   "keys": [
+    "XWIKI-17011",
+    "XWIKI-17431",
+    "XWIKI-18770",
+    "XWIKI-20630",
+    "XWIKI-20944",
+    "XWIKI-20945",
+    "XWIKI-21417",
+    "XWIKI-22191",
+    "XWIKI-22817",
+    "XWIKI-22982",
+    "XWIKI-23190",
+    "XWIKI-23201",
+    "XWIKI-23212",
+    "XWIKI-23254",
+    "XWIKI-23262",
+    "XWIKI-23273",
+    "XWIKI-23333",
+    "XWIKI-23355",
+    "XWIKI-23359",
+    "XWIKI-23360",
+    "XWIKI-23361",
+    "XWIKI-23365",
+    "XWIKI-23384",
+    "XWIKI-23390",
+    "XWIKI-23399",
+    "XWIKI-23400",
+    "XWIKI-23406",
+    "XWIKI-23408",
+    "XWIKI-23413",
+    "XWIKI-23415",
+    "XWIKI-23419",
+    "XWIKI-23422",
+    "XWIKI-23433",
+    "XWIKI-23436",
+    "XWIKI-23437",
+    "XWIKI-23438",
+    "XWIKI-23440",
+    "XWIKI-23441",
+    "XWIKI-23442",
+    "XWIKI-23443",
+    "XWIKI-23451",
+    "XWIKI-23518",
+    "XWIKI-23523",
+    "XWIKI-23547",
+    "XWIKI-23552",
+    "XWIKI-23558",
+    "XWIKI-23570",
+    "XWIKI-23571",
+    "XWIKI-23577",
+    "XWIKI-23581",
+    "XWIKI-23584",
+    "XWIKI-23586",
+    "XWIKI-23588",
+    "XWIKI-23589",
+    "XWIKI-23595",
+    "XWIKI-23599",
+    "XWIKI-23600",
+    "XWIKI-23604",
+    "XWIKI-23612",
+    "XWIKI-23613",
+    "XWIKI-23622",
+    "XWIKI-23628",
+    "XWIKI-23630"
+   ]
+  }
+ ]
+}

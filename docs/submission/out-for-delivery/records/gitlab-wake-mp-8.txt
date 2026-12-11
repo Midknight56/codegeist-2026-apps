@@ -1,0 +1,26 @@
+Copy of docs/reports/out-for-delivery/gitlab-wake-mp-8.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+  "readAt": "2026-12-09T15:28:08Z",
+  "note": "Rule 36 on the development site. A test work item MP-8 was made in the ordinary project MP with a gitlab.com link, ASE issue 2056 (self check what=livewake, no assignee). The app read gitlab.com through Forge, followed the fix to merge request 4325, tag 3.30.0 and ase 3.30.0 on PyPI, and woke the work item at once. Below: the time to wake, the field and the comment as Jira rendered it.",
+  "workItem": "MP-8",
+  "linksFound": 1,
+  "msToWake": 8563,
+  "record": {
+    "key": "MP-8",
+    "status": "Backlog",
+    "upstreamFix": "On the registry",
+    "labels": [
+      "od-livewake"
+    ],
+    "flaggedNow": null,
+    "created": "2026-12-09T10:27:50.069-0500"
+  },
+  "comment": {
+    "at": "2026-12-09T10:27:56.519-0500",
+    "by": "out-for-delivery",
+    "accountType": "app",
+    "text": "The fix this work item waits for can be installed now.\nReported 29 Oct 2026Fixed 11 Nov 2026 (merge request 4325)Released 3.30.0 on 27 Nov 2026On the registry as 3.30.0 since 27 Nov 2026, 3:00 PM UTC\nInstall: pip install ase==3.30.0\nFrom: https://gitlab.com/ase/ase/-/work_items/2056\nOut for Delivery read this on 9 Dec 2026.",
+    "renderedHtml": "<p>The fix this work item waits for can be installed now.</p>\n\n<ul>\n\t<li>Reported 29 Oct 2026</li>\n\t<li>Fixed 11 Nov 2026 (merge request 4325)</li>\n\t<li>Released 3.30.0 on 27 Nov 2026</li>\n\t<li>On the registry as 3.30.0 since 27 Nov 2026, 3:00 PM UTC</li>\n</ul>\n\n\n<p>Install: <tt>pip install ase==3.30.0</tt></p>\n\n<p>From: <a href=\"https://gitlab.com/ase/ase/-/work_items/2056\" class=\"external-link\" rel=\"nofollow noreferrer\">https://gitlab.com/ase/ase/-/work_items/2056</a></p>\n\n<p>Out for Delivery read this on 9 Dec 2026.</p>"
+  }
+}

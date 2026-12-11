@@ -1,0 +1,738 @@
+{
+ "id": "xwiki",
+ "project": "XWIKI",
+ "release": "16.10.0",
+ "asOf": "2025-02-11T17:00:00Z",
+ "read": "2026-12-09",
+ "filter": {
+  "id": "16837",
+  "name": "Issues fixed in XWiki 16.10.0",
+  "jql": "resolution = Fixed AND component != \"Development Issues only\" AND project in (XCOMMONS, XRENDERING, XWIKI) AND fixVersion in (16.10.0, 16.10.0-rc-1)",
+  "url": "https://jira.xwiki.org/rest/api/2/filter/16837"
+ },
+ "dashboard": "https://jira.xwiki.org/secure/Dashboard.jspa?selectPageId=15815",
+ "thread": "https://forum.xwiki.org/t/issues-fixed-with-no-component-arent-counted-or-listed-in-release-dashboards/16442",
+ "from": "2015-09-29",
+ "to": "2024-11-27",
+ "tickets": [
+  {
+   "key": "XCOMMONS-2387",
+   "created": "2022-03-25",
+   "type": "Bug",
+   "components": [
+    "Job"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3095",
+   "created": "2024-07-25",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3102",
+   "created": "2024-07-26",
+   "type": "Improvement",
+   "components": [
+    "Filter"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3157",
+   "created": "2024-09-26",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3176",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3177",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3178",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3179",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3180",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3181",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3182",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3183",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3184",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3185",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3186",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3187",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3188",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3189",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3190",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3191",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3192",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3193",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3194",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3195",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3196",
+   "created": "2024-11-04",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3197",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "components": [
+    "Extension",
+    "Repository"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3198",
+   "created": "2024-11-08",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3199",
+   "created": "2024-11-08",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3200",
+   "created": "2024-11-12",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XCOMMONS-3201",
+   "created": "2024-11-14",
+   "type": "Bug",
+   "components": [
+    "Development Issues only - Test"
+   ]
+  },
+  {
+   "key": "XRENDERING-759",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "components": [
+    "Macro"
+   ]
+  },
+  {
+   "key": "XWIKI-12629",
+   "created": "2015-09-29",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-12987",
+   "created": "2016-01-12",
+   "type": "Bug",
+   "components": [
+    "Old Core",
+    "Refactoring"
+   ]
+  },
+  {
+   "key": "XWIKI-14073",
+   "created": "2017-03-08",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin",
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-20907",
+   "created": "2023-05-10",
+   "type": "Improvement",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-21115",
+   "created": "2023-07-05",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-21116",
+   "created": "2023-07-05",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-21387",
+   "created": "2023-10-02",
+   "type": "Bug",
+   "components": [
+    "Rendering - Code Macro"
+   ]
+  },
+  {
+   "key": "XWIKI-21631",
+   "created": "2016-02-23",
+   "type": "Bug",
+   "components": [
+    "Tour"
+   ]
+  },
+  {
+   "key": "XWIKI-21729",
+   "created": "2023-12-22",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-21770",
+   "created": "2024-01-09",
+   "type": "Bug",
+   "components": [
+    "Administration",
+    "Mentions"
+   ]
+  },
+  {
+   "key": "XWIKI-21833",
+   "created": "2024-01-26",
+   "type": "Improvement",
+   "components": [
+    "User - User Profile"
+   ]
+  },
+  {
+   "key": "XWIKI-22070",
+   "created": "2024-04-11",
+   "type": "Improvement",
+   "components": [
+    "Export - PDF"
+   ]
+  },
+  {
+   "key": "XWIKI-22121",
+   "created": "2024-04-24",
+   "type": "Improvement",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22170",
+   "created": "2024-05-16",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-22205",
+   "created": "2024-05-31",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22293",
+   "created": "2024-06-21",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22484",
+   "created": "2024-09-05",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-22510",
+   "created": "2024-09-17",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22523",
+   "created": "2024-09-22",
+   "type": "Bug",
+   "components": [
+    "Flavor"
+   ]
+  },
+  {
+   "key": "XWIKI-22537",
+   "created": "2024-09-30",
+   "type": "Bug",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22577",
+   "created": "2024-10-15",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22589",
+   "created": "2024-10-22",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22590",
+   "created": "2024-10-22",
+   "type": "Bug",
+   "components": [
+    "Flamingo Skin"
+   ]
+  },
+  {
+   "key": "XWIKI-22592",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22594",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22597",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22598",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22599",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22600",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22601",
+   "created": "2024-10-23",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22605",
+   "created": "2024-10-24",
+   "type": "Bug",
+   "components": [
+    "Search - Solr"
+   ]
+  },
+  {
+   "key": "XWIKI-22608",
+   "created": "2024-10-24",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22615",
+   "created": "2024-10-29",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22618",
+   "created": "2024-10-30",
+   "type": "Bug",
+   "components": [
+    "REST"
+   ]
+  },
+  {
+   "key": "XWIKI-22620",
+   "created": "2024-10-30",
+   "type": "Bug",
+   "components": [
+    "Search - Solr"
+   ]
+  },
+  {
+   "key": "XWIKI-22622",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22623",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22624",
+   "created": "2024-10-30",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22625",
+   "created": "2024-10-31",
+   "type": "Bug",
+   "components": [
+    "Test Framework"
+   ]
+  },
+  {
+   "key": "XWIKI-22627",
+   "created": "2024-11-01",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-22629",
+   "created": "2024-11-04",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22633",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "components": [
+    "Search - Solr"
+   ]
+  },
+  {
+   "key": "XWIKI-22635",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "components": [
+    "Search - Solr"
+   ]
+  },
+  {
+   "key": "XWIKI-22636",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "components": [
+    "Rendering - Box Macro"
+   ]
+  },
+  {
+   "key": "XWIKI-22637",
+   "created": "2024-11-05",
+   "type": "Bug",
+   "components": [
+    "Old Core"
+   ]
+  },
+  {
+   "key": "XWIKI-22638",
+   "created": "2024-11-06",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22639",
+   "created": "2024-11-07",
+   "type": "Bug",
+   "components": [
+    "REST"
+   ]
+  },
+  {
+   "key": "XWIKI-22646",
+   "created": "2024-11-08",
+   "type": "Task",
+   "components": [
+    "Jetty resources (Tool)"
+   ]
+  },
+  {
+   "key": "XWIKI-22649",
+   "created": "2024-11-08",
+   "type": "Bug",
+   "components": []
+  },
+  {
+   "key": "XWIKI-22651",
+   "created": "2024-11-12",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  },
+  {
+   "key": "XWIKI-22652",
+   "created": "2024-11-12",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22659",
+   "created": "2024-11-14",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22662",
+   "created": "2024-11-16",
+   "type": "Bug",
+   "components": [
+    "Security - Required Rights"
+   ]
+  },
+  {
+   "key": "XWIKI-22673",
+   "created": "2024-11-19",
+   "type": "Bug",
+   "components": [
+    "Rendering - XWiki"
+   ]
+  },
+  {
+   "key": "XWIKI-22679",
+   "created": "2024-11-21",
+   "type": "Bug",
+   "components": [
+    "Security"
+   ]
+  },
+  {
+   "key": "XWIKI-22680",
+   "created": "2024-11-21",
+   "type": "Bug",
+   "components": [
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22693",
+   "created": "2024-11-25",
+   "type": "Task",
+   "components": [
+    "Dependency Upgrades"
+   ]
+  },
+  {
+   "key": "XWIKI-22695",
+   "created": "2024-11-25",
+   "type": "Bug",
+   "components": [
+    "Old Core",
+    "Web - Templates & Resources"
+   ]
+  },
+  {
+   "key": "XWIKI-22697",
+   "created": "2024-11-27",
+   "type": "Task",
+   "components": [
+    "Development Issues only"
+   ]
+  }
+ ]
+}

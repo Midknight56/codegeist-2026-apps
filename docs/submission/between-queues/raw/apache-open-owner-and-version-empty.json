@@ -1,0 +1,29 @@
+{
+ "read": "2026-12-09T17:56:46Z",
+ "source": "https://issues.apache.org/jira/rest/api/2/search",
+ "how": "anonymous REST search, maxResults=0. A ticket with an empty field is outside every queue whose rule is field != X or field NOT IN (...). WithComponent: those that also have a component, so a check on component is EMPTY does not see them.",
+ "rows": [
+  {
+   "project": "HADOOP",
+   "scope": "project = HADOOP AND resolution = Unresolved",
+   "open": 3004,
+   "assigneeEmpty": 1799,
+   "assigneeEmptyWithComponent": 1234,
+   "assigneeJql": "project = HADOOP AND resolution = Unresolved AND assignee is EMPTY",
+   "fixVersionEmpty": 2952,
+   "fixVersionEmptyWithComponent": 1987,
+   "fixVersionJql": "project = HADOOP AND resolution = Unresolved AND fixVersion is EMPTY"
+  },
+  {
+   "project": "HBASE",
+   "scope": "project = HBASE AND resolution = Unresolved",
+   "open": 2840,
+   "assigneeEmpty": 1533,
+   "assigneeEmptyWithComponent": 958,
+   "assigneeJql": "project = HBASE AND resolution = Unresolved AND assignee is EMPTY",
+   "fixVersionEmpty": 2663,
+   "fixVersionEmptyWithComponent": 1591,
+   "fixVersionJql": "project = HBASE AND resolution = Unresolved AND fixVersion is EMPTY"
+  }
+ ]
+}

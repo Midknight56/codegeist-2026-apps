@@ -1,0 +1,12 @@
+{
+ "asked": "https://github.com/nobody-xyz-missing-owner/none/issues/1",
+ "readAt": "2026-12-08T18:30:45.248Z",
+ "answers": {
+  "https://api.github.com/repos/nobody-xyz-missing-owner/none/issues/1": {
+   "status": 404,
+   "json": {
+    "message": "Not Found"
+   }
+  }
+ }
+}

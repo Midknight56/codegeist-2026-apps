@@ -1,0 +1,24 @@
+Copy of docs/reports/out-for-delivery/github-rate-limit.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "what": "GitHub's own rate limit answer (GET https://api.github.com/rate_limit) for the app's reads from Forge, on the development site, with the app's OAuth keys set. Read with the development self check what=ratelimit.",
+ "readAt": "2026-12-09T17:52:00Z",
+ "answer": {
+  "status": 200,
+  "keysSet": true,
+  "appCapPerHour": 1200,
+  "core": {
+   "limit": 5000,
+   "remaining": 4979,
+   "used": 21,
+   "resetAt": "2026-12-09T18:16:33.000Z"
+  },
+  "search": {
+   "limit": 30,
+   "remaining": 30,
+   "used": 0,
+   "resetAt": "2026-12-09T17:53:14.000Z"
+  }
+ },
+ "meaning": "GitHub allows 5,000 reads an hour for the app's keys, shared by every site that installs the app. The app keeps each site to its own cap of 1,200 an hour (server/reader.ts hourlyCap), so 4 busy sites fit inside GitHub's limit at once. An unchanged answer (304 with a saved tag) does not count against GitHub's limit."
+}

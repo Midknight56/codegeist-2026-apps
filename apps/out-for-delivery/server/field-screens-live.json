@@ -1,0 +1,31 @@
+{
+ "readAt": "2026-12-09T11:12:50Z",
+ "source": "docs/reports/out-for-delivery/field-on-screens-mobl.json: the development site answer for project MOBL, from the same two calls Settings makes",
+ "seen": {
+  "ok": true,
+  "key": "MOBL",
+  "screens": [
+   {
+    "id": "10092",
+    "name": "MOBL: Scrum Default Issue Screen",
+    "has": false
+   },
+   {
+    "id": "10093",
+    "name": "MOBL: Scrum Bug Screen",
+    "has": false
+   }
+  ],
+  "otherProjects": 0,
+  "message": "MOBL uses 2 screens. \"Upstream fix\" is missing from 2."
+ },
+ "added": {
+  "ok": true,
+  "key": "MOBL",
+  "placed": [
+   "10092",
+   "10093"
+  ],
+  "message": "Added \"Upstream fix\" to 2 screens of MOBL. Its work items show the field now."
+ }
+}

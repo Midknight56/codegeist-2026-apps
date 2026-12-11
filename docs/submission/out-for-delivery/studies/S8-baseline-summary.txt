@@ -1,0 +1,44 @@
+Copy of docs/reports/out-for-delivery/studies/S8-baseline-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+  "readFrom": [
+    "S5-S4-heldout-cases.json",
+    "S5-heldout-cases.json"
+  ],
+  "workAround": {
+    "cases": 108,
+    "app": {
+      "said": 23,
+      "right": 22,
+      "share": 95.7
+    },
+    "plain rule: open over 30 days": {
+      "said": 63,
+      "right": 61,
+      "share": 96.8
+    },
+    "plain rule: every open issue": {
+      "said": 108,
+      "right": 91,
+      "share": 84.3
+    }
+  },
+  "wait": {
+    "cases": 280,
+    "app": {
+      "said": 124,
+      "right": 99,
+      "share": 79.8
+    },
+    "plain rule: every merged fix": {
+      "said": 280,
+      "right": 173,
+      "share": 61.8
+    },
+    "plain rule: the project releases at least once a month (median gap 30 days or less)": {
+      "said": 214,
+      "right": 151,
+      "share": 70.6
+    }
+  }
+}

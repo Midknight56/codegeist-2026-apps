@@ -1,0 +1,7 @@
+{
+ "answers": [
+  "Do not start anything new on it. Dana Okafor signed for Node.js 20 on the billing service only, until 2027-03-15: \"The vendor ships the fix in March\". Use 22 (long-term support, supported until 2027-04-30).",
+  "Do not use. Support ended 2025-11-13 and nobody has signed for it. Use 15 (supported until 2027-11-11)."
+ ],
+ "note": "The check answers the pictures were made from. The test pictures-match-the-code.test.ts fails when the code answers differently."
+}

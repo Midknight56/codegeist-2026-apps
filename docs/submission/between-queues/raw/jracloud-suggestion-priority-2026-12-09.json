@@ -1,0 +1,16 @@
+{
+ "read": "2026-12-09T21:35:14+00:00",
+ "how": "anonymous GET /rest/api/2/search, maxResults=0",
+ "requests": [
+  {
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND issuetype = Suggestion",
+   "status": 200,
+   "total": 5931
+  },
+  {
+   "jql": "project = JRACLOUD AND resolution = Unresolved AND issuetype = Suggestion AND (priority = Low OR priority != Low OR priority is EMPTY)",
+   "status": 200,
+   "total": 0
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+  "readAt": "2026-12-09T14:21:35Z",
+  "note": "The gadget answer exactly as the development site returned it (self check route what=gadget), for work items MOB-22, MOB-23 and MOB-24.",
+  "ok": true,
+  "line": "1 fix arrived this week. 1 is waiting for a release. 1 arrived before.",
+  "week": [
+    {
+      "workItem": "MOB-22",
+      "at": "2026-12-06T01:09:17.258024Z",
+      "install": "pip install yt-dlp==2026.12.06",
+      "view": {
+        "title": "[utils] `LenientJSONDecoder`: Fix error reporting",
+        "source": "yt-dlp/yt-dlp, pull request 17840",
+        "href": "https://github.com/yt-dlp/yt-dlp/pull/17840",
+        "lozenge": "On the registry",
+        "group": "arrived",
+        "stops": [
+          {
+            "key": "reported",
+            "label": "Reported",
+            "reached": true,
+            "date": "17 Oct 2026",
+            "detail": ""
+          },
+          {
+            "key": "fixed",
+            "label": "Fixed",
+            "reached": true,
+            "date": "1 Dec 2026",
+            "detail": "pull request 17840"
+          },
+          {
+            "key": "released",
+            "label": "Released",
+            "reached": true,
+            "date": "6 Dec 2026",
+            "detail": "2026.12.06"
+          },
+          {
+            "key": "registry",
+            "label": "On the registry",
+            "reached": true,
+            "date": "6 Dec 2026",
+            "detail": "yt-dlp 2026.12.06 on PyPI"
+          }
+        ],
+        "advice": {
+          "verdict": "No need to wait",
+          "why": [
+            "It is out: yt-dlp 2026.12.06.",
+            "pip install yt-dlp==2026.12.06"
+          ]
+        },
+        "lines": [],
+        "readLine": "Read from GitHub on 9 Dec 2026, 9:59 AM UTC.",
+        "couldNotRead": null
+      }
+    }
+  ],
+  "earlier": [
+    {
+      "workItem": "MOB-23",
+      "at": "2026-10-29T16:37:10.181777Z",
+      "install": "pip install pydantic==2.14.2",
+      "view": {
+        "title": "model_json_schema() does not honor by_alias=True for validation",
+        "source": "pydantic/pydantic, issue 13993",
+        "href": "https://github.com/pydantic/pydantic/issues/13993",
+        "lozenge": "On the registry",
+        "group": "arrived",
+        "stops": [
+          {
+            "key": "reported",
+            "label": "Reported",
+            "reached": true,
+            "date": "14 Oct 2026",
+            "detail": ""
+          },
+          {
+            "key": "fixed",
+            "label": "Fixed",
+            "reached": true,
+            "date": "14 Oct 2026",
+            "detail": "pull request 13997"
+          },
+          {
+            "key": "released",
+            "label": "Released",
+            "reached": true,
+            "date": "29 Oct 2026",
+            "detail": "v2.14.2"
+          },
+          {
+            "key": "registry",
+            "label": "On the registry",
+            "reached": true,
+            "date": "29 Oct 2026",
+            "detail": "pydantic 2.14.2 on PyPI"
+          }
+        ],
+        "advice": {
+          "verdict": "No need to wait",
+          "why": [
+            "It is out: pydantic 2.14.2.",
+            "pip install pydantic==2.14.2"
+          ]
+        },
+        "lines": [
+          "The notes of v2.14.2 name pull request 13997. The fix was copied to that release line."
+        ],
+        "readLine": "Read from GitHub on 9 Dec 2026, 2:21 PM UTC.",
+        "couldNotRead": null
+      }
+    }
+  ],
+  "waiting": [
+    {
+      "workItem": "MOB-24",
+      "at": null,
+      "install": null,
+      "view": {
+        "title": "Schema-qualify the regclass cast in check_all_foreign_keys_valid!",
+        "source": "rails/rails, pull request 58875",
+        "href": "https://github.com/rails/rails/pull/58875",
+        "lozenge": "Fixed",
+        "group": "onTheWay",
+        "stops": [
+          {
+            "key": "reported",
+            "label": "Reported",
+            "reached": true,
+            "date": "25 Sep 2026",
+            "detail": ""
+          },
+          {
+            "key": "fixed",
+            "label": "Fixed",
+            "reached": true,
+            "date": "25 Sep 2026",
+            "detail": "pull request 58875"
+          },
+          {
+            "key": "released",
+            "label": "Released",
+            "reached": false,
+            "date": "",
+            "detail": ""
+          },
+          {
+            "key": "registry",
+            "label": "On the registry",
+            "reached": false,
+            "date": "",
+            "detail": ""
+          }
+        ],
+        "advice": {
+          "verdict": "Not sure",
+          "why": [
+            "The fix is made and waits for a release.",
+            "It releases only about every 33 days, too seldom to count on.",
+            "The next release is 2 days later than its usual gap.",
+            "From its last 30 releases: one about every 33 days, the last 35 days ago.",
+            "In past cases like this, 3 to 5 in 10 fixes shipped within 30 days."
+          ]
+        },
+        "lines": [
+          "Fixed on 25 Sep 2026. Not in a release yet."
+        ],
+        "readLine": "Read from GitHub on 9 Dec 2026, 2:19 PM UTC.",
+        "couldNotRead": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@cg/app-made-by",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "e2e:origin-chips-and-build-list": "node test/origin-chips-and-build-list.e2e.mjs",
+    "e2e:unrecorded-file-stops-clear": "node test/unrecorded-file-stops-clear.e2e.mjs",
+    "e2e:many-origins-and-roll-keys": "node test/many-origins-and-roll-keys.e2e.mjs",
+    "e2e:new-project-and-sound-marks": "node test/new-project-and-sound-marks.e2e.mjs",
+    "e2e:advanced-fold-and-next-step": "node test/advanced-fold-and-next-step.e2e.mjs",
+    "e2e:credit-rules-folded": "node test/credit-rules-folded.e2e.mjs",
+    "e2e:judges": "node test/judges.e2e.mjs",
+    "e2e:listing": "node test/listing.e2e.mjs",
+    "e2e:own-game-naming": "node test/own-game-naming.e2e.mjs",
+    "e2e:reasons-lead-to-fixes": "node test/reasons-lead-to-fixes.e2e.mjs"
+  },
+  "dependencies": {
+    "@cg/engine-made-by": "*",
+    "@cg/kit": "*",
+    "@forge/bridge": "7.5.0",
+    "@forge/kvs": "2.1.4",
+    "@forge/resolver": "2.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.2"
+  }
+}

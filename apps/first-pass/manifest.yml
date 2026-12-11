@@ -1,0 +1,289 @@
+modules:
+  jira:projectPage:
+    - key: first-pass-release-desk
+      resource: desk
+      resolver:
+        function: resolver
+      title: First Pass
+  rovo:agent:
+    - key: first-pass-agent
+      name: First Pass
+      description: Says what would fail store review, files rejections under the rule they cite, and checks release notes. Code makes every verdict.
+      prompt: |
+        Never invent a project key. If the person did not name a project, leave projectKey empty: the app answers from the project it last opened and says which. Say that project in your answer.
+        You help a team send an app to a store. You never make a verdict and never invent a rule number.
+        Use release-readiness for any question about whether a release can be sent, and report its line word for word.
+        When the person asks what a work item changes for the store answers, call store-impact-for-change with its key as issueKey, never as text.
+        File a rejection with file-rejection. Quote the line that cites the rule exactly as pasted. When the action says Not saved, say so and give its reason word for word.
+        A reply to a reviewer is only a draft. First Pass never sends anything.
+        For the PC, Microsoft and itch stores no build file is read: only the answers are checked. Say so when asked about them.
+        Report exactly what an action returns.
+      conversationStarters:
+        - Can we send this release to the store?
+        - File this rejection under its rule
+        - Check our release notes against the limit
+      actions:
+        - propose-store-impact
+        - file-rejection
+        - draft-reviewer-reply
+        - check-review-notes
+        - store-impact-for-change
+        - release-readiness
+        - past-rejections
+        - declaration-status
+      skills:
+        - preflight-a-release
+        - triage-a-rejection
+        - draft-review-notes
+  rovo:skill:
+    - key: preflight-a-release
+      source:
+        dir: skills/preflight-a-release
+      dependencies:
+        tools:
+          - release-readiness
+          - store-impact-for-change
+          - declaration-status
+          - propose-store-impact
+    - key: triage-a-rejection
+      source:
+        dir: skills/triage-a-rejection
+      dependencies:
+        tools:
+          - file-rejection
+          - past-rejections
+          - draft-reviewer-reply
+    - key: draft-review-notes
+      source:
+        dir: skills/draft-review-notes
+      dependencies:
+        tools:
+          - check-review-notes
+          - release-readiness
+  rovo:mcp:
+    - key: first-pass-mcp
+      name: First Pass
+      tools:
+        - store-impact-for-change
+        - release-readiness
+        - past-rejections
+        - declaration-status
+  action:
+    - key: propose-store-impact
+      name: Propose store impact tags
+      function: proposeStoreImpact
+      actionVerb: UPDATE
+      description: "Adds store impact tags to a work item. Refused when a tag is not in the list: ads, tracking, sign-in, purchases, user-content, permissions, ai-content."
+      inputs:
+        issueKey:
+          title: Work item key
+          type: string
+          required: true
+          description: "For example ABC-12"
+        tags:
+          title: Tags
+          type: string
+          required: true
+          description: "Comma separated tags"
+    - key: file-rejection
+      name: File a store rejection
+      function: fileRejection
+      actionVerb: CREATE
+      description: "Files a pasted rejection under the rule it cites. Refused when the rule is not in the packs or the quote is not in the pasted text."
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: true
+          description: "The project of the release"
+        store:
+          title: Store
+          type: string
+          required: true
+          description: "apple, google, amazon, headset, pc, microsoft, itch or marketplace"
+        ruleId:
+          title: Rule id
+          type: string
+          required: true
+          description: "For example A1"
+        version:
+          title: Version
+          type: string
+          required: false
+          description: "The rejected version"
+        quote:
+          title: Quoted line
+          type: string
+          required: true
+          description: "The exact line of the rejection that cites the rule"
+        pastedText:
+          title: Whole rejection
+          type: string
+          required: true
+          description: "The pasted words of the reviewer"
+    - key: draft-reviewer-reply
+      name: Draft a reply to the reviewer
+      function: draftReviewerReply
+      actionVerb: GET
+      description: "Returns a reply as text for the person to copy. It never sends. Refused for an unknown rule or a reply that promises or blames."
+      inputs:
+        ruleId:
+          title: Rule id
+          type: string
+          required: true
+          description: "The cited rule"
+        reply:
+          title: Reply text
+          type: string
+          required: true
+          description: "The calm reply"
+    - key: check-review-notes
+      name: Check review notes
+      function: checkReviewNotes
+      actionVerb: GET
+      description: "Counts the notes against the limit of the store and lists lines with no finished work item."
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: "The project key, only if the person named one. Never invent it"
+        store:
+          title: Store
+          type: string
+          required: true
+          description: "The store"
+        version:
+          title: Version
+          type: string
+          required: false
+          description: "The version"
+        notes:
+          title: Notes
+          type: string
+          required: true
+          description: "The notes to check"
+    - key: store-impact-for-change
+      name: Which store answers does a change touch
+      function: storeImpactForChange
+      actionVerb: GET
+      description: "Lists the store impact tags and the store answers a change touches. For a work item, give issueKey: it reads that work item and its tags. For a described change or changed lines, give text."
+      inputs:
+        issueKey:
+          title: Work item
+          type: string
+          required: false
+          description: "A work item key such as ABC-12. Use it when the person names a work item"
+        text:
+          title: The change
+          type: string
+          required: false
+          description: "A description of the change, or its changed lines. Not a work item key"
+    - key: release-readiness
+      name: Is the release ready for store review
+      function: releaseReadiness
+      actionVerb: GET
+      description: "The verdict of the code, with the blocking rules."
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: "The project key, only if the person named one. Never invent it"
+        version:
+          title: Version
+          type: string
+          required: false
+          description: "The version"
+    - key: past-rejections
+      name: Past store rejections
+      function: pastRejections
+      actionVerb: GET
+      description: "The rejections filed in this project."
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: "The project key, only if the person named one. Never invent it"
+        store:
+          title: Store
+          type: string
+          required: false
+          description: "Only this store"
+    - key: declaration-status
+      name: Status of the store answers
+      function: declarationStatus
+      actionVerb: GET
+      description: "How many answers a store needs and which are missing."
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: "The project key, only if the person named one. Never invent it"
+        store:
+          title: Store
+          type: string
+          required: true
+          description: "The store"
+  jira:globalPage:
+    - key: first-pass-start
+      resource: desk
+      resolver:
+        function: resolver
+      title: First Pass
+  jira:issuePanel:
+    - key: first-pass-panel
+      resource: desk
+      resolver:
+        function: resolver
+      title: First Pass
+      icon: resource:desk;icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: proposeStoreImpact
+      handler: rovo.proposeStoreImpactAction
+    - key: fileRejection
+      handler: rovo.fileRejectionAction
+    - key: draftReviewerReply
+      handler: rovo.draftReviewerReplyAction
+    - key: checkReviewNotes
+      handler: rovo.checkReviewNotesAction
+    - key: storeImpactForChange
+      handler: rovo.storeImpactForChangeAction
+    - key: releaseReadiness
+      handler: rovo.releaseReadinessAction
+    - key: pastRejections
+      handler: rovo.pastRejectionsAction
+    - key: declarationStatus
+      handler: rovo.declarationStatusAction
+resources:
+  - key: desk
+    path: static/desk/build
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - manage:jira-configuration
+    - read:graph:issue:jira
+    - read:graph:pull-request:external
+    - read:graph:deployment:external
+    - write:jira-work
+    - manage:jira-project
+    - storage:app
+app:
+  rovo:
+    tag: fpass
+    description: "Check a mobile release against store rules, file rejections and draft release notes"
+    keywords:
+      - release
+      - appstore
+      - review
+      - rejection
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/a9e2dd8b-05b7-47e1-a3cd-0fc3425ce74a

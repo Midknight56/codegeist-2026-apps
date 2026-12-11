@@ -1,0 +1,13 @@
+{
+  "read": "2026-12-09",
+  "source": "https://jira.xwiki.org/rest/api/2/project/XWIKI/versions and https://jira.xwiki.org/rest/api/2/issue/<key>",
+  "release": { "name": "16.10.0", "releaseDate": "2024-11-28", "rc1": "2024-11-19" },
+  "tickets": [
+    { "key": "XWIKI-22484", "type": "Bug", "priority": "Major", "resolved": "2024-11-06", "fixVersions": ["16.10.0-rc-1", "16.4.6"], "summary": "The alternative for the home link on the logo does not mean anything" },
+    { "key": "XWIKI-22627", "type": "Bug", "priority": "Major", "resolved": "2024-11-21", "fixVersions": ["16.10.0", "16.4.6"], "summary": "Pinned Pages are lost on space move" },
+    { "key": "XWIKI-22649", "type": "Bug", "priority": "Blocker", "resolved": "2024-11-13", "fixVersions": ["16.10.0-rc-1", "16.4.6"], "summary": "Error while rendering template [htmlheader.vm] when clicking on 'Forgot...'" }
+  ],
+  "setByHand": "2025-02-11 (forum thread 16442)",
+  "daysOutOfReleaseLists": 75,
+  "how": "From the release date, 28 Nov 2024, to the day the components were set by hand, 11 Feb 2025."
+}

@@ -1,0 +1,92 @@
+Copy of docs/reports/out-for-delivery/studies/S5-heldout-summary.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "readAt": "2026-12-09T14:18:02.154Z",
+ "windowDays": 30,
+ "source": "S2-cases.json (merged 2026-05-01..2026-09-30)",
+ "fixes": 280,
+ "judged": 280,
+ "skipped": {},
+ "everyFix": {
+  "count": 280,
+  "outIn30": 173,
+  "share": "62%"
+ },
+ "wait": {
+  "count": 124,
+  "outIn30": 99,
+  "share": "80%",
+  "dueVsActualMedianDaysOff": 5.1
+ },
+ "notSure": {
+  "count": 156,
+  "outIn30": 74,
+  "share": "47%"
+ },
+ "notSureTooFewReleases": {
+  "count": 13,
+  "outIn30": 1,
+  "share": "8%"
+ },
+ "notSureSlowReleases": {
+  "count": 143,
+  "outIn30": 73,
+  "share": "51%"
+ },
+ "gapLimits": {
+  "7": {
+   "count": 98,
+   "outIn30": 80,
+   "share": "82%"
+  },
+  "10": {
+   "count": 124,
+   "outIn30": 99,
+   "share": "80%"
+  },
+  "14": {
+   "count": 164,
+   "outIn30": 123,
+   "share": "75%"
+  },
+  "21": {
+   "count": 197,
+   "outIn30": 144,
+   "share": "73%"
+  },
+  "30": {
+   "count": 214,
+   "outIn30": 151,
+   "share": "71%"
+  },
+  "45": {
+   "count": 247,
+   "outIn30": 166,
+   "share": "67%"
+  }
+ },
+ "waitUnderOldLateLimits": {
+  "2": {
+   "count": 190,
+   "outIn30": 125,
+   "share": "66%"
+  },
+  "3": {
+   "count": 218,
+   "outIn30": 146,
+   "share": "67%"
+  },
+  "4": {
+   "count": 230,
+   "outIn30": 154,
+   "share": "67%"
+  },
+  "1.5": {
+   "count": 177,
+   "outIn30": 117,
+   "share": "66%"
+  }
+ },
+ "reads": 0,
+ "fromCache": 91
+}

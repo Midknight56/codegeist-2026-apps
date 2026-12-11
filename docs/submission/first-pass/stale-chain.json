@@ -1,0 +1,52 @@
+{
+ "key": "FPDEMO-24",
+ "description": "Backup to the cloud: add sign in with a third party login so people can keep their garden on a new phone. The app uses Firebase Auth and shows a button for the login.",
+ "tagsFound": [
+  "sign-in"
+ ],
+ "saved": "Saved. FPDEMO-24 is tagged sign-in. The answers these tags touch will be asked again when it is done.",
+ "labels": [
+  "feature",
+  "si-sign-in"
+ ],
+ "newlyStale": [
+  {
+   "question": "Does the app have a login?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Is a demo login filled in under the reviewer notes?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Does the app offer a third party login?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Does it also offer the store's own login?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Can a user create an account in the app?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Can a user delete the account inside the app?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Can a user create an account in the app?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Can a user start account deletion in the app?",
+   "because": "FPDEMO-24 (sign in)"
+  },
+  {
+   "question": "Web link to ask for account deletion",
+   "because": "FPDEMO-24 (sign in)"
+  }
+ ],
+ "staleBefore": 2,
+ "staleAfter": 11
+}

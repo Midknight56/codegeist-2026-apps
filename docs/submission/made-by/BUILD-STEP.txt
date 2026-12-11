@@ -1,0 +1,9 @@
+A build step run against Made By's own web trigger code on the maker's computer, with build 0.41 of the example game.
+The address was a local one. The key is not written here. Made by apps/made-by/test/pipeline.mjs.
+
+# build.json: the game, build 0.41 and its 208 file names
+$ curl --fail-with-body -sS -X POST "$MADE_BY_URL" \
+    -H "Authorization: Bearer $MADE_BY_KEY" --data-binary @build.json
+curl: (22) The requested URL returned error: 409
+STOP. Open the gate in Made By for the reasons.
+step failed: exit code 22

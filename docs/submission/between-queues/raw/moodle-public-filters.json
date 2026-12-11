@@ -1,0 +1,57 @@
+{
+ "site": "moodle.atlassian.net",
+ "read": "2026-12-09",
+ "publicFilters": 61,
+ "excludeAFieldThatCanBeEmpty": [
+  {
+   "id": "10039",
+   "name": "Filter for Community sites tickets",
+   "jql": "project = MDLSITE AND component != Integration AND component != tracker.moodle.org AND component != \"Coding style\" AND component != messages.moodle.net OR project = MDL AND component = Language OR component = \"Site registration\" OR project = Plugins AND component = \"Plugins reviews\" ORDER BY Rank ASC",
+   "guarded": false
+  },
+  {
+   "id": "10404",
+   "name": "Filter for Integration prioritisation",
+   "jql": "project = MDL AND status = \"Waiting for integration review\" AND (labels is EMPTY OR labels not in (integration_held, security_held)) ORDER BY Rank ASC",
+   "guarded": true
+  },
+  {
+   "id": "10040",
+   "name": "Filter for Moode.org revamp project",
+   "jql": "project = MDLSITE AND component != Integration AND component != tracker.moodle.org AND component != \"Coding style\" AND component != messages.moodle.net OR project = MDL AND component = Language OR component = \"Site registration\" OR project = Plugins AND component = \"Plugins reviews\" ORDER BY Rank ASC",
+   "guarded": false
+  },
+  {
+   "id": "10403",
+   "name": "Filter for Team Alpha - Merge review prioritization 2",
+   "jql": "project = MDL AND status in (\"Waiting for integration review\", \"Waiting for component lead review\", \"Integration review in progress\", \"Component lead review in progress\", \"Waiting for feedback\", \"Waiting for feedback (CLR)\", \"Waiting for push\", \"Security testing in progress\", \"Testing in progress\", \"Waiting for testing\", \"Waiting for security testing\", \"Security test failed\", \"Problem during testing\", Tested) AND (labels = EMPTY OR labels not in (integration_held, security_held)) AND filter = \"Education - Alpha Team components\" ORDER BY Rank ASC",
+   "guarded": true
+  },
+  {
+   "id": "10534",
+   "name": "Filter for Team Alpha - Merge review prioritization",
+   "jql": "project = MDL AND status in (\"Waiting for integration review\", \"Waiting for component lead review\") OR \"Currently in integration\" = Yes AND status != Reopened AND (labels is EMPTY OR labels not in (integration_held, security_held)) AND filter = \"Education - Alpha Team components\" ORDER BY Rank ASC",
+   "guarded": true
+  },
+  {
+   "id": "10400",
+   "name": "Integration backlog",
+   "jql": "project = MDL AND status in (\"Problem during testing\", \"Waiting for integration review\", \"Integration review in progress\", \"Waiting for testing\", \"Testing in progress\", Tested, \"Waiting for security testing\", \"Security testing in progress\", \"Security test failed\", \"Waiting for release\", \"Waiting for feedback\", \"Waiting for push\") AND labels not in (integration_held) ORDER BY Rank ASC",
+   "guarded": false
+  },
+  {
+   "id": "10043",
+   "name": "MDLSITE-old-issues",
+   "jql": "project = \"Moodle Community Sites\" AND component != Integration AND (component = tracker.moodle.org AND assignee in (5dfb7cf3f680930cb05b7e65, 635527b0fe5ff37523595b58, 5b4e1b8cb84bc45fea9605e4) OR component != tracker.moodle.org) AND component != \"Coding style\" AND component != messages.moodle.net AND created <= startOfYear(-5) AND updated <= startOfMonth(-6) AND status not in (Resolved, Closed)",
+   "guarded": false
+  },
+  {
+   "id": "28897",
+   "name": "Thom's Filter for Docs required",
+   "jql": "project = MDL AND labels = \"docs_required\" AND (fixVersion in (5.3) OR ((affectedVersion IN (5.3, \"Future Dev\") OR type IN (improvement, \"new feature\")) AND status IN (\"waiting for integration review\", \"integration review in progress\", \"waiting for feedback\", \"waiting for component lead review\", \"component lead review in progress\", \"waiting for feedback (clr)\", \"waiting for testing\", \"problem during testing\", \"tested\", \"waiting for push\"))) AND (labels IS EMPTY OR labels NOT IN (integration_held)) AND level IS EMPTY ORDER BY priority DESC",
+   "guarded": true
+  }
+ ],
+ "guarded": 4,
+ "unguarded": 4
+}

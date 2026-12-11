@@ -1,0 +1,14 @@
+{
+  "readAt": "2026-12-09T16:45:03Z",
+  "site": "one-atlas-jxyk.atlassian.net (development site, version 7)",
+  "how": "Jira's own search as the signed in person, the same minute as still 24. The sample was added by 'Add sample tickets' into the empty project BQL, after 'Let go of the sample, keep its tickets' released the version 6 sample in BQ.",
+  "filters": [
+    { "id": "10318", "name": "BQL common", "jql": "project = BQL AND labels = common" },
+    { "id": "10319", "name": "BQL every other label", "jql": "project = BQL AND labels != common" }
+  ],
+  "scope": ["BQL-10", "BQL-9", "BQL-8", "BQL-7", "BQL-6", "BQL-5", "BQL-4", "BQL-3", "BQL-2", "BQL-1"],
+  "first": ["BQL-8", "BQL-6"],
+  "second": ["BQL-10", "BQL-9", "BQL-7", "BQL-4"],
+  "neither": ["BQL-5", "BQL-3", "BQL-2", "BQL-1"],
+  "both": []
+}

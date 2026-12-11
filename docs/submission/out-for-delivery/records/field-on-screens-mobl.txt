@@ -1,0 +1,49 @@
+Copy of docs/reports/out-for-delivery/field-on-screens-mobl.json (made by apps/out-for-delivery/scripts/judge-files.mjs).
+
+{
+ "seen": {
+  "ok": true,
+  "key": "MOBL",
+  "screens": [
+   {
+    "id": "10092",
+    "name": "MOBL: Scrum Default Issue Screen",
+    "has": false
+   },
+   {
+    "id": "10093",
+    "name": "MOBL: Scrum Bug Screen",
+    "has": false
+   }
+  ],
+  "otherProjects": 0,
+  "message": "MOBL uses 2 screens. \"Upstream fix\" is missing from 2."
+ },
+ "added": {
+  "ok": true,
+  "key": "MOBL",
+  "placed": [
+   "10092",
+   "10093"
+  ],
+  "message": "Added \"Upstream fix\" to 2 screens of MOBL. Its work items show the field now."
+ },
+ "after": {
+  "ok": true,
+  "key": "MOBL",
+  "screens": [
+   {
+    "id": "10092",
+    "name": "MOBL: Scrum Default Issue Screen",
+    "has": true
+   },
+   {
+    "id": "10093",
+    "name": "MOBL: Scrum Bug Screen",
+    "has": true
+   }
+  ],
+  "otherProjects": 0,
+  "message": "\"Upstream fix\" is already on every screen of MOBL."
+ }
+}

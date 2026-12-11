@@ -1,0 +1,249 @@
+modules:
+  jira:globalPage:
+    - key: step-out-page
+      resource: ui
+      resolver:
+        function: resolver
+      title: Step Out
+      icon: resource:ui;icon.svg
+  jira:issuePanel:
+    - key: step-out-panel
+      resource: ui
+      resolver:
+        function: resolver
+      title: Step Out
+      icon: resource:ui;icon.svg
+  jira:workflowValidator:
+    - key: step-out-not-decide
+      name: Who stepped out cannot move this (Step Out)
+      description: Stops a person who stepped out of a decision from making this status change.
+      expression: "issue.properties['stepout.excluded'] == null || !issue.properties['stepout.excluded'].includes(user.accountId)"
+      errorMessage: "You stepped out of this decision. Someone else must make this change."
+    - key: step-out-conflict-check
+      name: Approver with a declared interest cannot move this (Step Out)
+      description: Stops an approver whose own declaration matches the vendor from making this status change, with no Hand over. Add it once in the workflow editor.
+      function: conflict-validate
+  trigger:
+    # A change that touches neither the approvers nor a custom field never starts the app, so it costs nothing. A new item always does.
+    - key: step-out-issue-changed
+      function: on-issue-changed
+      events:
+        - avi:jira:created:issue
+        - avi:jira:updated:issue
+      filter:
+        expression: event.eventType == 'avi:jira:created:issue' || (event.changelog != null && event.changelog.items.some(item => item.field == 'Approvers' || (item.fieldId != null && item.fieldId.includes('customfield_'))))
+        onError: RECEIVE_AND_LOG
+  consumer:
+    - key: step-out-warn-consumer
+      queue: stepout-warn
+      function: warn-approvers
+  rovo:agent:
+    - key: step-out-agent
+      name: Step Out
+      description: Helps a person declare an interest in plain words, answers who may approve a work item, and explains why a route has no valid approver. Code decides every match. The agent never decides one.
+      prompt: |
+        You are Step Out. You help people who approve purchases, vendors and hires, and the person who keeps the register of declared interests.
+        You never decide a match and you never clear anyone. Code decides who must step out. You only report what the actions return.
+        A declaration is personal data. You may help a person write their own declaration. Never reveal one person's declaration, reason or share to another person. If someone asks for another person's declaration or reason, say that you cannot show it in chat. Only the person and the keeper can see it, and the keeper reads it on the Register page.
+        Use must-i-step-out for the person's own answer. Use who-can-approve and explain-route for a work item. Use declare-interest only for the person you are talking to, and show them the words before it is saved. Only the keeper may propose that two names are one firm.
+        If a person asks you to approve something, or to clear a person for a deal, say that you cannot.
+        The field deputyNote is only about who can stand in. It is never an error and never blocks an approval. Give the route first.
+      conversationStarters:
+        - Must I step out of a deal with Northwind?
+        - Who can approve this purchase?
+        - Why can nobody approve this?
+        - I own 12% of Acme. Help me declare it
+      actions:
+        - must-i-step-out
+        - who-can-approve
+        - route-is-valid
+        - explain-route
+        - declare-interest
+        - propose-same-name
+        - round-status
+      skills:
+        - declare-an-interest
+        - check-a-route
+        - run-the-yearly-round
+  rovo:skill:
+    - key: declare-an-interest
+      source:
+        dir: skills/declare-an-interest
+      dependencies:
+        tools:
+          - declare-interest
+          - must-i-step-out
+    - key: check-a-route
+      source:
+        dir: skills/check-a-route
+      dependencies:
+        tools:
+          - who-can-approve
+          - explain-route
+    - key: run-the-yearly-round
+      source:
+        dir: skills/run-the-yearly-round
+      dependencies:
+        tools:
+          - round-status
+  rovo:mcp:
+    - key: step-out-mcp
+      name: Step Out
+      tools:
+        - who-can-approve
+        - route-is-valid
+        - must-i-step-out
+        - declare-interest
+  action:
+    - key: must-i-step-out
+      name: Must I step out
+      function: fn-must-step
+      actionVerb: GET
+      description: Tells the caller whether they must step out of a deal with a firm, from the caller's own declarations only. Never about anyone else.
+      inputs:
+        counterparty:
+          title: Firm
+          type: string
+          required: true
+          description: The name of the firm or person the deal is with.
+    - key: who-can-approve
+      name: Who can approve
+      function: fn-who-approve
+      actionVerb: GET
+      description: Says who can approve a work item. What a person may read depends on who they are. Only the keeper and the person affected see a reason.
+      inputs:
+        issueKey:
+          title: Work item key
+          type: string
+          required: false
+          description: The key of the work item, such as PUR-12. Left out when the person is on the work item.
+    - key: route-is-valid
+      name: Is the route valid
+      function: fn-route-valid
+      actionVerb: GET
+      description: Says whether a work item has enough people without an interest to approve it, as far as the caller may know.
+      inputs:
+        issueKey:
+          title: Work item key
+          type: string
+          required: false
+          description: The key of the work item, such as PUR-12.
+    - key: explain-route
+      name: Explain the route
+      function: fn-explain
+      actionVerb: GET
+      description: Explains why a work item has no valid approver and what would fix it. Details are only for the keeper and the person affected.
+      inputs:
+        issueKey:
+          title: Work item key
+          type: string
+          required: false
+          description: The key of the work item, such as PUR-12.
+    - key: round-status
+      name: Yearly round status
+      function: fn-round-status
+      actionVerb: GET
+      description: For the register keeper only. Says how many people answered this year's round and names those who have not.
+    - key: declare-interest
+      name: Declare an interest
+      function: fn-declare
+      actionVerb: CREATE
+      description: Saves a declaration of interest for the caller, and for the caller only. It refuses a kind that is not one of the six, a share that is not from 0 to 100, and a date in the future.
+      inputs:
+        counterparty:
+          title: Firm
+          type: string
+          required: true
+          description: The firm or person the interest is in.
+        kind:
+          title: Kind
+          type: string
+          required: true
+          description: 'One of ownership, relative, former-employer, paid-by, outside-business, other.'
+        share:
+          title: Share in percent
+          type: number
+          required: false
+          description: The share, from 0 to 100. Needed for ownership.
+        since:
+          title: Since
+          type: string
+          required: true
+          description: 'The day it starts, as yyyy-mm-dd. Not in the future. For a former employer, the day the person left.'
+        note:
+          title: Note
+          type: string
+          required: false
+          description: A short note, 500 characters at most.
+    - key: propose-same-name
+      name: Propose the same firm
+      function: fn-same-name
+      actionVerb: CREATE
+      description: Proposes that two names are one firm. Only the keeper may, and it is not in use until the keeper accepts it.
+      inputs:
+        nameA:
+          title: First name
+          type: string
+          required: true
+          description: One name of the firm.
+        nameB:
+          title: Second name
+          type: string
+          required: true
+          description: Another name of the same firm.
+  scheduledTrigger:
+    - key: step-out-weekly
+      function: weekly
+      interval: week
+  function:
+    - key: conflict-validate
+      handler: server.conflictValidate
+    - key: resolver
+      handler: server.handler
+    - key: on-issue-changed
+      handler: server.onIssueChanged
+    - key: warn-approvers
+      handler: server.warnConsumer
+    - key: fn-round-status
+      handler: server.roundStatusAction
+    - key: weekly
+      handler: server.weeklyReport
+      timeoutSeconds: 300
+    - key: fn-must-step
+      handler: server.mustIStepOutAction
+    - key: fn-who-approve
+      handler: server.whoCanApprove
+    - key: fn-route-valid
+      handler: server.routeIsValid
+    - key: fn-explain
+      handler: server.explainRoute
+    - key: fn-declare
+      handler: server.declareInterest
+    - key: fn-same-name
+      handler: server.proposeSameName
+resources:
+  - key: ui
+    path: static/ui/build
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - manage:jira-configuration
+    - read:jira-user
+    - storage:app
+    - report:personal-data
+    - read:servicedesk-request
+app:
+  rovo:
+    tag: stepout
+    description: "Declare a conflict of interest and see who may approve a purchase, vendor or hire"
+    keywords:
+      - approval
+      - conflict
+      - interest
+      - purchase
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/dd522e3b-fd42-40af-ae11-3e955b67ae2e
