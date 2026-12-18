@@ -1,0 +1,14 @@
+{
+  "readOn": "2026-12-18",
+  "source": "https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv (first 1,500,001 bytes), CC0",
+  "sha256": "b5e68d1f1299f25030c3479e10bb24a2499dcefddb48190da285c6dae2630e56",
+  "answersBy": "Python 3.12.10 csv module",
+  "summary": {
+    "total": 2784,
+    "matched": 2784,
+    "refused": 0,
+    "wrong": 0
+  },
+  "problems": [],
+  "notMatched": []
+}
