@@ -71,7 +71,7 @@ Find the tickets two queues miss, repair the rule, and catch the edit that break
 | Scope | Why |
 | --- | --- |
 | `read:jira-work` | Run the queue rules and the scope as you, and read your saved filters and the projects you may see. When you remove the sample, read the title of each ticket the sample made, to check it is still a sample ticket before it is deleted |
-| `read:jira-user` | Know who you are, so your saved checks are yours only, and read the display name of the person who edited a saved filter, for the saved check's card |
+| `read:jira-user` | Know who you are, so your saved checks are yours only, and read the display name of the person who edited a saved filter when the card is shown. Only the account id is stored |
 | `read:servicedesk-request` | Read service desk queues and their rules |
 | `read:filter:jira`, `read:jql:jira` | Receive Jira's event when a saved filter is edited, so a saved check that reads it runs at once |
 | `write:jira-work` | Write a repair you confirm into a saved filter you own, with undo, and add the sample's 10 work items and two saved filters to an empty project you made |

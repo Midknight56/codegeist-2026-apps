@@ -265,8 +265,10 @@ export interface Watch {
   lastPassed?: { at: string; rules: { first: string; second: string } };
   change?: { side: 'first' | 'second'; from: string; to: string; passedAt: string };
   /** set when the run came from a filter edit, not the daily clock: which filter, who edited it, and the kinds of
-   *  ticket not made yet that the edited pair would put in neither queue or in both */
-  guard?: { filterId: string; filterName: string; by: string | null; future: string[]; deleted?: true };
+   *  ticket not made yet that the edited pair would put in neither queue or in both. Storage keeps only the editor's
+   *  account id (byAccount; '' for an editor known only from an older record). The name (by) is read from Jira as the
+   *  app on the way to a screen and is never stored. */
+  guard?: { filterId: string; filterName: string; byAccount?: string | null; by?: string | null; future: string[]; deleted?: true };
   /** tickets not in the saved check (made or changed since) that now fall between the queues, only ones the owner may see */
   newGaps?: { key: string; got: 'neither' | 'both' }[];
   /** set when there were such tickets but Jira would not say whether the owner may see them: none is named */

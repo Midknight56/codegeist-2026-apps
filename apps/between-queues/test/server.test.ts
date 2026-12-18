@@ -29,6 +29,8 @@ const fake = vi.hoisted(() => ({
   permStatus: 0,
   deleteIssueStatus: 0,
   desks: [] as { id: string; projectKey: string; projectName: string; queues: { id: string; name: string; jql: string }[] }[],
+  // people Jira will name when the app asks (GET /rest/api/3/user?accountId=); any other account id gets 404
+  users: { 'acct-7': 'Dana Editor' } as Record<string, string>,
 }));
 
 vi.mock('@forge/kvs', () => ({
@@ -112,6 +114,10 @@ vi.mock('@forge/api', () => {
       }
       if (p.startsWith('/rest/api/3/mypermissions')) return res({ permissions: { ADMINISTER: { havePermission: fake.isAdmin } } });
       if (p === '/rest/api/3/myself') return res({ accountId: fake.me });
+      if (p.startsWith('/rest/api/3/user?accountId=')) {
+        const id = decodeURIComponent(p.slice('/rest/api/3/user?accountId='.length));
+        return fake.users[id] ? res({ accountId: id, displayName: fake.users[id] }) : res({ errorMessages: ['Specified user does not exist or you do not have required permissions'] }, 404);
+      }
       if ((m = /^\/rest\/api\/3\/project\/([A-Z0-9]+)(\?.*)?$/.exec(p))) {
         const pr = fake.projects.get(m[1]);
         if (method === 'DELETE') { if (!pr) return res({}, 404); fake.projects.delete(m[1]); fake.issues = fake.issues.filter((i) => i.fields.project !== m![1]); return res(undefined, 204); }
@@ -1276,5 +1282,56 @@ describe('the queue rules of a saved service desk are shown only to a person who
     expect(d).toMatchObject({ rulesHidden: true, queues: [] });
     expect([d.last.changed, d.last.future]).toEqual([[], []]);
     expect(JSON.stringify(d)).not.toContain(rule);
+  });
+});
+
+// The Marketplace personal data question: only account ids may be stored. The editor's name is read when the card is shown.
+describe('the filter editor: storage keeps the account id, never a name', () => {
+  const guard = (ev: unknown) => (mod as any).guardFilter('', ev);
+  const edit = (who?: string) => ({ eventType: 'avi:jira:updated:filter', filter: { id: '2', name: 'Estimated', jql: 'project = LIVE AND assignee is EMPTY' }, ...(who ? { atlassianId: who } : {}) });
+  const stored = () => JSON.stringify([...fake.kv.values()]);
+  const card = async () => (await call('getState')).checks[0];
+  const edited = async (who?: string) => {
+    sprintProject();
+    await call('saveCheck', { ...liveInput(), keep: 'first', name: 'split' });
+    fake.filters.get('2')!.jql = 'project = LIVE AND assignee is EMPTY';
+    await guard(edit(who));
+  };
+  it('after a filter edit, storage holds the account id and no display name', async () => {
+    await edited('acct-7');
+    expect(stored()).not.toContain('Dana Editor');
+    const rec = (fake.kv.get('bq:checks:acct-1') as any[])[0];
+    expect(rec.watch.guard.byAccount).toBe('acct-7');
+    expect('by' in rec.watch.guard).toBe(false);
+  });
+  it('the card still shows the editor by name, read as the app when the card is shown, and carries no account id', async () => {
+    await edited('acct-7');
+    fake.calls = [];
+    const c = await card();
+    expect(c.watch.guard.by).toBe('Dana Editor');
+    expect(c.watch.guard.byAccount).toBeUndefined();
+    const asked = fake.calls.filter((x) => x.path.startsWith('/rest/api/3/user?'));
+    expect(asked.length).toBeGreaterThan(0);
+    expect(asked.every((x) => x.who === 'app')).toBe(true);
+    expect(stored()).not.toContain('Dana Editor');
+  });
+  it('an editor Jira will not name shows as "someone on the site"; an edit with no account shows no editor', async () => {
+    await edited('acct-gone');
+    expect((await card()).watch.guard.by).toBe('someone on the site');
+    await guard(edit());
+    expect((await card()).watch.guard.by).toBeNull();
+  });
+  it('an old record that holds a name: the name never reaches the page, and the next write drops it from storage', async () => {
+    await edited('acct-7');
+    const list = fake.kv.get('bq:checks:acct-1') as any[];
+    const { byAccount: _gone, ...rest } = list[0].watch.guard;
+    list[0].watch.guard = { ...rest, by: 'Old Name' };
+    fake.kv.set('bq:checks:acct-1', list);
+    const c = await card();
+    expect(JSON.stringify(c)).not.toContain('Old Name');
+    expect(c.watch.guard.by).toBe('someone on the site');
+    expect(stored()).toContain('Old Name');
+    expect(await call('runCheck', { id: list[0].id })).toMatchObject({ ok: true });
+    expect(stored()).not.toContain('Old Name');
   });
 });

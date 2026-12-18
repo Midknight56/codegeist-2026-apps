@@ -15,7 +15,7 @@ When you run a check, the keys of the tickets in your scope and in each queue, a
 
 It reads ticket text in one place only. When you press "Remove the sample", it reads the title of each ticket the sample made, to check that the ticket is still a sample ticket before it deletes it. It does not store that title. It reads no other ticket title, description or comment.
 
-When someone edits or deletes a saved filter that a saved check reads, Jira sends the app the filter's id, name and rule, and the account id of the person who edited it. The app then reads the display name of the person who edited it, as the app.
+When someone edits or deletes a saved filter that a saved check reads, Jira sends the app the filter's id, name and rule, and the account id of the person who edited it. The app keeps only that account id. When it shows the check's card, it reads that person's display name from Jira, as the app, and does not store it.
 
 ## What it stores
 
@@ -23,10 +23,12 @@ All of it sits in Atlassian's Forge storage for your site:
 
 1. Your saved checks, up to 20: a name, the scope, the two rules or filter ids, the keys of the tickets that went wrong and the queue each belongs in, and the last result. Only you can see or run them.
 2. Your settings.
-3. The result of the daily run of each saved check: when, Passed or Failed, which of the check's own remembered tickets failed, up to 12 other tickets now in neither queue or in both that Jira says you may see, the text of the two rules it read, and the rules at the last daily pass. After a filter edit it also keeps the filter's name and rule, the display name of the person who edited it, and the kinds of ticket not made yet that the edited rule would put in neither queue or in both.
+3. The result of the daily run of each saved check: when, Passed or Failed, which of the check's own remembered tickets failed, up to 12 other tickets now in neither queue or in both that Jira says you may see, the text of the two rules it read, and the rules at the last daily pass. After a filter edit it also keeps the filter's name and rule, the account id of the person who edited it, never their name, and the kinds of ticket not made yet that the edited rule would put in neither queue or in both.
 4. Your saved service desks, up to 10: the desk name, each team queue's name and rule, the last result (when, Passed or Failed, up to 50 keys of requests in no team queue that you may see, and which queues changed), and the rules at the last pass.
 5. If someone makes the sample (no admin is needed), a list of what the sample made, so it can be removed.
 6. A list of the account ids that have saved checks or service desks, so the daily run can find them.
+
+It stores no display name, email address or user name. The only people data it stores are account ids.
 
 A typed rule is stored as you wrote it. If it names a person by account id, that id is stored too.
 

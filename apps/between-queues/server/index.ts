@@ -76,8 +76,19 @@ async function forScreen(who: Who, out: Record<string, any>) {
   };
   const filter = (id: string) => reads(`f${id}`, route`/rest/api/3/filter/${id}`);
   const queues = (id: string) => reads(`d${id}`, route`/rest/servicedeskapi/servicedesk/${id}/queue?includeCount=false&limit=1`);
+  // the filter editor: storage holds the account id only; the name is read from Jira as the app, once per account, here
+  const names = new Map<string, Promise<string>>();
+  const editor = (acct: string | null | undefined): Promise<string | null> => {
+    if (acct === undefined || acct === null) return Promise.resolve(null);
+    if (!acct || !ask) return Promise.resolve(SOMEONE);
+    if (!names.has(acct)) names.set(acct, nameOf(acct));
+    return names.get(acct)!;
+  };
   const check = async (c: SavedRecord) => {
-    const { known: _known, ...card } = c;
+    const { known: _known, ...stored } = c;
+    const g = stored.watch?.guard;
+    const by = g ? await editor(g.byAccount) : null;
+    const card = g ? (() => { const { byAccount: _id, ...rest } = g; return { ...stored, watch: { ...stored.watch!, guard: { ...rest, by } } }; })() : stored;
     const w = card.watch;
     if (!w || !(w.rules || w.lastPassed || w.change || w.guard)) return card;
     const gone = w.guard?.deleted ? w.guard.filterId : null;
@@ -86,7 +97,7 @@ async function forScreen(who: Who, out: Record<string, any>) {
     // the card still says which of its filters was edited or deleted, by the name it was saved with; a deleted one also says
     // by whom. Nothing of any rule goes with it.
     const savedAs = [card.first, card.second].map((x) => (x.kind === 'filter' && x.id === w.guard?.filterId ? x.name : undefined)).find(Boolean);
-    const guard = w.guard ? { ...w.guard, filterName: gone ? w.guard.filterName : savedAs ?? '', by: gone ? w.guard.by : null, future: [] } : undefined;
+    const guard = w.guard ? { ...w.guard, filterName: gone ? w.guard.filterName : savedAs ?? '', by: gone ? by : null, future: [] } : undefined;
     return { ...card, watch: { ...w, rules: undefined, lastPassed: undefined, change: undefined, guard, rulesHidden: true as const } };
   };
   const desk = async (d: DeskRecord) => ((await queues(d.serviceDeskId)) ? d : { ...d, queues: [], rulesHidden: true as const, ...(d.last ? { last: { ...d.last, changed: [], future: [] } } : {}) });
@@ -169,7 +180,18 @@ async function setOwner(ns: string, account: string, has: boolean) {
   if (next.length !== owners.length) await kvs.set(OK(ns), next);
 }
 const prefsOf = async (ns: string, account: string) => ((await kvs.get(PK(ns, account))) ?? {}) as { presentation?: boolean };
-const checksOf = async (ns: string, account: string) => ((await kvs.get(CK(ns, account))) ?? []) as SavedRecord[];
+const checksOf = async (ns: string, account: string) => (((await kvs.get(CK(ns, account))) ?? []) as SavedRecord[]).map(noName);
+/**
+ * Older records kept the filter editor's display name (guard.by). Storage now keeps only account ids, so the name is
+ * dropped on every read: it never reaches a screen, and the next write of the list leaves it out of storage. The card
+ * then says "someone on the site" ('' below), as it does when Jira will not name an editor.
+ */
+function noName(c: SavedRecord): SavedRecord {
+  const g = c.watch?.guard;
+  if (!g || !('by' in g)) return c;
+  const { by, ...rest } = g;
+  return { ...c, watch: { ...c.watch!, guard: { ...rest, byAccount: rest.byAccount ?? (by ? '' : null) } } };
+}
 /** A person's service desks saved as checks. */
 const DK = (ns: string, account: string) => `${ns}bq:desks:${account}`;
 const desksOf = async (ns: string, account: string) => ((await kvs.get(DK(ns, account))) ?? []) as DeskRecord[];
@@ -616,6 +638,7 @@ async function guardNotRun(ns: string, event: any, at: Date) {
   const gone = String(event?.eventType ?? '') === 'avi:jira:deleted:filter';
   const jql = String(event?.filter?.jql ?? '').slice(0, 4000);
   const name = String(event?.filter?.name ?? '').slice(0, 120);
+  const acct = String(event?.atlassianId ?? '').slice(0, 128);
   const fresh: Record<string, { jql: string; name?: string; at: string; gone?: true }> = gone ? { [id]: { jql: '', at: at.toISOString(), gone: true } }
     : jql ? { [id]: { jql, name: name || undefined, at: at.toISOString() } } : {};
   const owners = ((await kvs.get(OK(ns))) ?? []) as string[];
@@ -626,7 +649,7 @@ async function guardNotRun(ns: string, event: any, at: Date) {
     for (let i = 0; i < list.length; i++) {
       const c = list[i];
       if (![c.first, c.second].some((s) => s.kind === 'filter' && s.id === id)) continue;
-      list[i] = { ...c, known: { ...(c.known ?? {}), ...fresh }, watch: { ...notRunWatch(c.watch, at.toISOString()), guard: { filterId: id, filterName: name, by: null, future: [], ...(gone ? { deleted: true as const } : {}) } } };
+      list[i] = { ...c, known: { ...(c.known ?? {}), ...fresh }, watch: { ...notRunWatch(c.watch, at.toISOString()), guard: { filterId: id, filterName: name, byAccount: acct || null, future: [], ...(gone ? { deleted: true as const } : {}) } } };
       notRun++; touched = true;
     }
     if (touched) await kvs.set(CK(ns, account), list);
@@ -640,7 +663,6 @@ async function guardWork(ns: string, event: any, at: Date) {
   if (!id || event?.selfGenerated) return { filter: id, checked: 0, warned: 0, self: !!event?.selfGenerated };
   const owners = ((await kvs.get(OK(ns))) ?? []) as string[];
   const acct = String(event?.atlassianId ?? '').slice(0, 128);
-  let by: string | null | undefined;
   let checked = 0, warned = 0;
   for (const account of owners) {
     const list = await checksOf(ns, account);
@@ -657,9 +679,8 @@ async function guardWork(ns: string, event: any, at: Date) {
       const r = await runRecord(withKnown(readerFor('app'), c.known, fresh), c, await prefsOf(ns, account)).catch(() => null);
       const cands = newCandidates(r, c);
       const w = withNew(watchOf(r, c, at), cands, await visibleTo(account, cands.map((t) => t.key)));
-      if (by === undefined) by = acct ? await nameOf(acct) : null;
       const future = w.rules ? futureGaps(w.rules.first, w.rules.second, c.scope.source === 'live' ? c.scope.jql : '') : [];
-      list[i] = { ...c, known: { ...(c.known ?? {}), ...fresh }, watch: { ...w, guard: { filterId: id, filterName: String(event?.filter?.name ?? '').slice(0, 120), by, future, ...(gone ? { deleted: true as const } : {}) } } };
+      list[i] = { ...c, known: { ...(c.known ?? {}), ...fresh }, watch: { ...w, guard: { filterId: id, filterName: String(event?.filter?.name ?? '').slice(0, 120), byAccount: acct || null, future, ...(gone ? { deleted: true as const } : {}) } } };
       checked++;
       if (w.pass === false || future.length) warned++;
       touched = true;
@@ -689,10 +710,11 @@ async function visibleTo(accountId: string, keys: string[]): Promise<Set<string>
   if (!ok) return null;
   return new Set((ok.issues ?? []).map((id: unknown) => keyOf.get(String(id))).filter(Boolean) as string[]);
 }
-/** A person's display name for the card, read as the app; the account id if Jira will not say. */
+/** A person's display name for a card on its way to the screen, read as the app; never stored. */
+const SOMEONE = 'someone on the site';
 async function nameOf(accountId: string): Promise<string> {
   const r = await call('app', 'GET', route`/rest/api/3/user?accountId=${accountId}`).catch(() => null);
-  return r && r.status === 200 && r.json?.displayName ? String(r.json.displayName).slice(0, 80) : 'someone on the site';
+  return r && r.status === 200 && r.json?.displayName ? String(r.json.displayName).slice(0, 80) : SOMEONE;
 }
 export const filterGuardHandler = async (event: any) => { await guardFilter('', event); };
 

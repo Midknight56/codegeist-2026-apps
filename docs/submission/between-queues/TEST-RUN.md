@@ -1,20 +1,20 @@
 # Between Queues: test run and live record
 
-Made by `apps/between-queues/tools/test-run.mjs` on 2026-12-11 17:38 UTC. Nothing is written when a test fails.
+Made by `apps/between-queues/tools/test-run.mjs` on 2026-12-12 04:10 UTC. Nothing is written when a test fails.
 
 ## Tests, run fresh
 
 | Package | Folder | Passed | Failed |
 | --- | --- | --- | --- |
 | Engine (rule reader, possible tickets, split, repair, set repair, saved check, pairs) | `packages/engines/between-queues` | 126 | 0 |
-| App (Jira reads, write and undo, filter edit guard, scheduled watch, set repair, Rovo actions and MCP tools, page helpers) | `apps/between-queues` | 437 | 0 |
-| **All** | | **563** | **0** |
+| App (Jira reads, write and undo, filter edit guard, scheduled watch, set repair, Rovo actions and MCP tools, page helpers) | `apps/between-queues` | 441 | 0 |
+| **All** | | **567** | **0** |
 
 What they test:
 
 | Kind | Passed |
 | --- | --- |
-| Product logic: the engine, the server and the page code | 397 |
+| Product logic: the engine, the server and the page code | 401 |
 | The write-up, the judge files, captions, picture counts and the public copy's rules | 166 |
 
 The shared kit (`packages/kit`, used by every app in this repository) has its own tests. They are not in these counts.
@@ -62,7 +62,7 @@ Per file:
 | `apps/between-queues/test/round-49.test.ts` | 2 | write-up or pictures |
 | `apps/between-queues/test/scope-predict.test.ts` | 2 | product logic |
 | `apps/between-queues/test/scopes.test.ts` | 2 | product logic |
-| `apps/between-queues/test/server.test.ts` | 98 | product logic |
+| `apps/between-queues/test/server.test.ts` | 102 | product logic |
 | `apps/between-queues/test/unread-card.test.ts` | 13 | product logic |
 | `apps/between-queues/test/watch-words.test.ts` | 3 | write-up or pictures |
 

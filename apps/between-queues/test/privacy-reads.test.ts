@@ -24,11 +24,16 @@ describe('round 39: the privacy page matches the ticket text the app reads', () 
     expect(privacy).toContain('the title of each ticket the sample made');
     expect(privacy).toContain('It does not store that title.');
   });
-  it('privacy.md names what a filter edit run keeps: the filter name and the editor\'s display name', () => {
-    expect(privacy).toMatch(/display name of the person who edited/);
+  // the Marketplace personal data answer: the app stores account ids only (server.test.ts, "storage keeps the account id")
+  it('privacy.md: a filter edit run keeps the editor\'s account id, never the name, and the name is read only to show the card', () => {
+    const stores = privacy.slice(privacy.indexOf('## What it stores'), privacy.indexOf('## What leaves Atlassian'));
+    expect(stores).toMatch(/the account id of the person who edited it, never their name/);
+    expect(stores).not.toMatch(/display name of the person who edited/);
+    expect(stores).toMatch(/It stores no display name, email address or user name\. The only people data it stores are account ids\./);
+    expect(privacy).toMatch(/reads that person's display name from Jira, as the app, and does not store it/);
   });
   it('the listing permission rows say the same reads', () => {
     expect(listing).toMatch(/\| `read:jira-work` \|[^\n]*title of each ticket the sample made/);
-    expect(listing).toMatch(/\| `read:jira-user` \|[^\n]*display name of the person who edited/);
+    expect(listing).toMatch(/\| `read:jira-user` \|[^\n]*display name of the person who edited a saved filter when the card is shown\. Only the account id is stored/);
   });
 });
