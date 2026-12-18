@@ -114,4 +114,4 @@ Atlassian Forge, Jira, Confluence, Rovo agent, Rovo actions, Rovo skills, Rovo M
 
 ## Category and bonus prizes
 
-Category: Apps for Business Teams. Bonus prize: Best Marketplace published app. It also uses a Rovo agent and the Rovo MCP module. The listing copy is submitted for Marketplace review.
+Category: Apps for Business Teams. Bonus prize: Best Agents. Its Rovo agent drafts a review section with a proof mark on each sentence (5 actions, 3 skills, and 4 read tools through the Rovo MCP module).
